@@ -1,0 +1,863 @@
+{
+  "alpha": [
+    0.8,
+    0.8,
+    0.8
+  ],
+  "sizes": [
+    100,
+    1000,
+    5000
+  ],
+  "quantile_ranks": [
+    80,
+    800,
+    4000
+  ],
+  "search_budget": 5000,
+  "population": 250,
+  "optimization_scenarios": 100,
+  "reference": [
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_divisor": 1.331,
+  "wtl_absolute_tolerance": 0.01,
+  "release_commit": "f28ee3d5cc8040d6a8f9f32f046e1814682553fd",
+  "models": {
+    "shared": "models/shared",
+    "independent": "models/independent",
+    "ppo": "models/ppo"
+  },
+  "normalization": {
+    "source": "training-only",
+    "minimum": [
+      2271.0307127845235,
+      1753565.5951083412,
+      0.3598377271326078
+    ],
+    "maximum": [
+      5190.436130235733,
+      5880118.022203964,
+      2.2356404992659735
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "objective_divisor": "total quantity,total quantity,instance horizon",
+    "objective_clipping": false,
+    "outside_reference": "points outside reference contribute no HV; objective coordinates are not clipped",
+    "sources": [
+      {
+        "instance": "b20-training-S0-001",
+        "sha256": "8835bafef021e0be6b03b00f82b09d16a3a1995a8ea794cd4480f9fc7a4e656b"
+      },
+      {
+        "instance": "b20-training-S0-001",
+        "sha256": "023d6242288fcfda769086fdaf6bad42a79fd359501f56a1344e92eeb7da2a09"
+      },
+      {
+        "instance": "b20-training-S0-002",
+        "sha256": "2f08281e13ca0e2af458d865ef5283348fec92c7e0f4f9847b063b15ac411db6"
+      },
+      {
+        "instance": "b20-training-S0-002",
+        "sha256": "3e231256027af0569f4db4d86f9da7de021f238b446a25c807dd74c02792be2c"
+      },
+      {
+        "instance": "b20-training-S0-003",
+        "sha256": "9f30e19f6228c6ae8bf5a9c7a9def4c96a7496d9fe3eedba562eec095036af9c"
+      },
+      {
+        "instance": "b20-training-S0-003",
+        "sha256": "ed59dd5aaf8f60edea7560327fdcbd92ef292b86d685ee5873a7c746025cca97"
+      },
+      {
+        "instance": "b20-training-S0-004",
+        "sha256": "c0c8f0b8a0d1eff5afd2698af219cf2069926ce75a4d50a5ee4ebd8fa6520290"
+      },
+      {
+        "instance": "b20-training-S0-004",
+        "sha256": "298606dee7a540d3240140ec40a8f9dfc23dc39233db6b69431567a4b151e2cb"
+      },
+      {
+        "instance": "b20-training-S0-005",
+        "sha256": "bb4b6f65cb90f821aa2beb2449e4f8e6872b65db4a4496479bdcacef02a013c5"
+      },
+      {
+        "instance": "b20-training-S0-005",
+        "sha256": "f6f3a30161f56a7e3ac0c0e8135faa6379a3c2baf743a2b52d2aafc6bab2b629"
+      },
+      {
+        "instance": "b20-training-S0-006",
+        "sha256": "097d2e52ebc8487b14ecd4bbdf5c75c0ad46215262e916895481df2501d35bfb"
+      },
+      {
+        "instance": "b20-training-S0-006",
+        "sha256": "89f6c381c3ff4542e053310ccdac92e565c2b16ee20d60710bac8ffa9bc14f48"
+      },
+      {
+        "instance": "b20-training-S1-001",
+        "sha256": "fe660a55ab8e68b378401bf63840aa669a991c4574f4918d59b36756e72f27cb"
+      },
+      {
+        "instance": "b20-training-S1-001",
+        "sha256": "fe9b980c45039e34091e28780836ca5bdcdf16495b63e8056bd10f406b56c6d7"
+      },
+      {
+        "instance": "b20-training-S1-002",
+        "sha256": "c373ed6756a4ce2e7b5a2cc13880e43408b3731417fea0616fee1fe16a44c923"
+      },
+      {
+        "instance": "b20-training-S1-002",
+        "sha256": "bf2e68cb7ecf6aa46a7b867d48b9229d22721aa69fcc5b861933696b0d210dc8"
+      },
+      {
+        "instance": "b20-training-S1-003",
+        "sha256": "1a5934ce5ab74ee6c5229611d847bbfad14eba2b301c7c46cfb87633cd10f6b9"
+      },
+      {
+        "instance": "b20-training-S1-003",
+        "sha256": "bf1d50b3334d459cb921389800e8db290409ce062f5c8acde68228959f516c9a"
+      },
+      {
+        "instance": "b20-training-S1-004",
+        "sha256": "64dfc2892c15b60c18f267540adcb8dc13b2e285dcb6a2a9c9290402c775b3aa"
+      },
+      {
+        "instance": "b20-training-S1-004",
+        "sha256": "03f1fc9bf85a1b53dbc959e227835fa5c16113f869528abf38b8ba50b9fe77a7"
+      },
+      {
+        "instance": "b20-training-S1-005",
+        "sha256": "58c9dd090a91cac421e1f67a4d9ed435ec393308fd3983adee9f31b09b634098"
+      },
+      {
+        "instance": "b20-training-S1-005",
+        "sha256": "4311cbc263d0ee035f011960350916a1770e3a8beebf6785cb4d5a3b8c340735"
+      },
+      {
+        "instance": "b20-training-S1-006",
+        "sha256": "9cd1dc9c032d89343a7a83c01c0d0571e0c149c46c078adf5db55f7e7a0ec65d"
+      },
+      {
+        "instance": "b20-training-S1-006",
+        "sha256": "f0987812f41c801585757a2be3b1408d8665c9003df2d6f4d91294234b786cc8"
+      },
+      {
+        "instance": "b20-training-S2-001",
+        "sha256": "c53b1153ff412ea12e1d1cbf409af26717f5e2d472e3cefabe8ed2b984c63a57"
+      },
+      {
+        "instance": "b20-training-S2-001",
+        "sha256": "5d5672a08268934251d5d27e8bdbc01e9457a78b5cbbb2a040b3f31d8bdb437c"
+      },
+      {
+        "instance": "b20-training-S2-002",
+        "sha256": "68b74135fc198a5d28a751e0dbd6538061e1ba69ce63fa9f24ae38f95b79ae49"
+      },
+      {
+        "instance": "b20-training-S2-002",
+        "sha256": "557e936438ec3629bea28540aeaa63fe49a75b421c4176bf5e01afff618c5159"
+      },
+      {
+        "instance": "b20-training-S2-003",
+        "sha256": "fd21fc2d09b3848c5666d41783fc46334d9de6fb457ccec7a630faa74b8a6f73"
+      },
+      {
+        "instance": "b20-training-S2-003",
+        "sha256": "acd3520a991be6e88412a6fd425ed5a0c928e71e22b8b9fd39e2b8dd5e011d20"
+      },
+      {
+        "instance": "b20-training-S2-004",
+        "sha256": "f7a932a124819221c33e579fdcf4b1e3a1379e605cbec27d6426457e987d60ef"
+      },
+      {
+        "instance": "b20-training-S2-004",
+        "sha256": "d68ebeaaab1a7c7cd849bb176d51a49d910a73449c426ae1530f985f0557e54a"
+      },
+      {
+        "instance": "b20-training-S2-005",
+        "sha256": "bc149b2a0fd73bf595a1cd24d9f65d5844940bbcb291b30302b997d20c3f7c98"
+      },
+      {
+        "instance": "b20-training-S2-005",
+        "sha256": "f8197b1c03ade29d3de04634df86440af66c9b200e7a73a88d44cda7f3f9dbcb"
+      },
+      {
+        "instance": "b20-training-S2-006",
+        "sha256": "ecdce13e87aa90a435146922abf31db709cd5d0f172bfa19cd15c445b1a6a2da"
+      },
+      {
+        "instance": "b20-training-S2-006",
+        "sha256": "6919431158c0f01cadf0a9c33f21ae3329983de754fb6128a05aa635e637aaa1"
+      },
+      {
+        "instance": "b20-training-S3-001",
+        "sha256": "8b6ce31e4cfe0264df6561d501da83de14491605ad2f6b4a1e0c80ab25f31bbc"
+      },
+      {
+        "instance": "b20-training-S3-001",
+        "sha256": "74a517ac977491ddd587fed30c886071bc0242b28bc243dd48fe80d896f545ac"
+      },
+      {
+        "instance": "b20-training-S3-002",
+        "sha256": "0fd1105e25c20026946a685d328cd674a66a216ab1334891307e6291b68300f1"
+      },
+      {
+        "instance": "b20-training-S3-002",
+        "sha256": "abac3f583bc8ccf887be475e8a496113fed1a85324df8d97b797a5e41a941a7c"
+      },
+      {
+        "instance": "b20-training-S3-003",
+        "sha256": "3dbc5dd4aa22b5d45282974ac559eedd0d5f56b51f2b67b6815365185ecdac4e"
+      },
+      {
+        "instance": "b20-training-S3-003",
+        "sha256": "cc16b76a33924da5a29872a8746825af3041be954367baa39690b9857639a533"
+      },
+      {
+        "instance": "b20-training-S3-004",
+        "sha256": "50ac30b37eb347968fd97cf39a38da4cd3662686cd33ebfc5f05e78adf9a848c"
+      },
+      {
+        "instance": "b20-training-S3-004",
+        "sha256": "cf9dc5be3f6616d2dbe1d0200ed1d9af6814f402d599d0811ca0d5693a4452c6"
+      },
+      {
+        "instance": "b20-training-S3-005",
+        "sha256": "a88e7d85b6ac86e20b749687435a61adec486ff21ece0a3e54830053fe5d4bee"
+      },
+      {
+        "instance": "b20-training-S3-005",
+        "sha256": "4d197f9a998af634d894f893814f7683ce940194bf3cc2ada28c95fd07978adc"
+      },
+      {
+        "instance": "b20-training-S3-006",
+        "sha256": "2165ab257c5405f7586319a8e885bfc4f3a736844ba4a898b90ef706e887e8f2"
+      },
+      {
+        "instance": "b20-training-S3-006",
+        "sha256": "5ffc45c3f3bf96c54807a716699ad59441ba540c2b6f6a5f8bd833326a264132"
+      },
+      {
+        "instance": "b20-training-S4-001",
+        "sha256": "795cdd6d91cd8e1962f0ed8e1653944cac1fed9b6d2a75df9143cbe717b0d722"
+      },
+      {
+        "instance": "b20-training-S4-001",
+        "sha256": "b209b742970f8f8d2b0f4b6feca5971acde8af7b2cbbf911d3d4ebf49a00105a"
+      },
+      {
+        "instance": "b20-training-S4-002",
+        "sha256": "2f4fbc20fb6f15b226639b07c793473dd81743ea0465d574e85402d61b7ea2c3"
+      },
+      {
+        "instance": "b20-training-S4-002",
+        "sha256": "680eafaf5a77917ce687f18b966f679933b0817a3ee378b5c19843d5c923531e"
+      },
+      {
+        "instance": "b20-training-S4-003",
+        "sha256": "9418a8600ded83ab58da5008c668cf8af098457d04f65e5a4247b94f6055a6d4"
+      },
+      {
+        "instance": "b20-training-S4-003",
+        "sha256": "687baa9eb2ba376479a809617ad4cd45bc41b528ed83e488865be6ed4fd7c1e6"
+      },
+      {
+        "instance": "b20-training-S4-004",
+        "sha256": "06b19f7db897d94bd575b3d667d5610369d98f49c32d7232f79b069b3097117f"
+      },
+      {
+        "instance": "b20-training-S4-004",
+        "sha256": "e723790dfd02671fbb8ec5f84122673ecd719b27b6abdca3226122440ed1c2fd"
+      },
+      {
+        "instance": "b20-training-S4-005",
+        "sha256": "081ca7fb01132bb5e1b24012ec795b3e750c51eae4e8a3cf9c28a6334fd48dd3"
+      },
+      {
+        "instance": "b20-training-S4-005",
+        "sha256": "4d1ee3b2d2d04841c9da58e645efabc8688c959ed24370e87e040623ca2a8a7f"
+      },
+      {
+        "instance": "b20-training-S4-006",
+        "sha256": "f4eb22056be7bd24a8f1424742484ad08261210e36c90f32fdc082ff961ef8df"
+      },
+      {
+        "instance": "b20-training-S4-006",
+        "sha256": "3e284900714492bc7a6487bc6eaa648766ecc83fead3418c4206ae691563704b"
+      },
+      {
+        "instance": "b20-training-S5-001",
+        "sha256": "e88d361af2f307a3fe45e00d4873ac6db0d7bcb4f2bb7d9734244c637199eec3"
+      },
+      {
+        "instance": "b20-training-S5-001",
+        "sha256": "a694f1686a51401fe5856a81bbf1d28f3c93b519107d24b244da4354b45b5430"
+      },
+      {
+        "instance": "b20-training-S5-002",
+        "sha256": "d34993d6ae1d9117a278025ceff6a084a60457ecdf71cd4d2d3a1b75d60e9815"
+      },
+      {
+        "instance": "b20-training-S5-002",
+        "sha256": "6713d66061e8e0a8e2f13bb215a687b711170e1ed3b7a429b0d453f0c9f52a29"
+      },
+      {
+        "instance": "b20-training-S5-003",
+        "sha256": "97e0ca4644bec6420e29033745273a0f049be113998f4fa20906482a2b9a3c9e"
+      },
+      {
+        "instance": "b20-training-S5-003",
+        "sha256": "7ec89f709ac2de302608df4a4cb8eeef5eca3d86f96395ff42dac3141a17b0e4"
+      },
+      {
+        "instance": "b20-training-S5-004",
+        "sha256": "2cb857d66b1ad1ccece8154f45dd51737abe7800c714b1bad9f7f9f141dbc772"
+      },
+      {
+        "instance": "b20-training-S5-004",
+        "sha256": "2c58b2d5c808fce479a1ec3187bb273d1e4594c751d495e0976521af9dfd0491"
+      },
+      {
+        "instance": "b20-training-S5-005",
+        "sha256": "11c3ff8e5c579704be348a1cefa3094b07dcc83ff51f40d774423ad5d92fc347"
+      },
+      {
+        "instance": "b20-training-S5-005",
+        "sha256": "b0530fe8764b65890e919e40d66e16a6f45c34b3ab21d7b61d8dbb76c0a00ce9"
+      },
+      {
+        "instance": "b20-training-S5-006",
+        "sha256": "3096965be3644dde6051af820590e1655ba46b20f228afe5260413bd7d6923d7"
+      },
+      {
+        "instance": "b20-training-S5-006",
+        "sha256": "e7bf4529b5923f43cf502ebcf378c40ef0286a4a56e448c6dff56e029452a823"
+      },
+      {
+        "instance": "b20-training-S6-001",
+        "sha256": "cd4b27f85c1a74c29e874e1eeac6d5687118eb85d6d63bbd440d6b36926b8c01"
+      },
+      {
+        "instance": "b20-training-S6-001",
+        "sha256": "2f7db42ec99e816ff4f14d7988491a1c3e2d910364b1f050b88e5fef9e7237e0"
+      },
+      {
+        "instance": "b20-training-S6-002",
+        "sha256": "2e177e5d2b5fff5a1fb0a3192eddf5f2abaac2363e100cd716539cc788ba41d4"
+      },
+      {
+        "instance": "b20-training-S6-002",
+        "sha256": "834e36670429f1f42d1829093210bffa0d35842c7657eca0c2500ab529d96c58"
+      },
+      {
+        "instance": "b20-training-S6-003",
+        "sha256": "ab8ede82d0e576bc003f55653b1fd01b02561439e64d42c54a755898d64176d7"
+      },
+      {
+        "instance": "b20-training-S6-003",
+        "sha256": "55957baadd81004fa8a4e4421725120e97c47418c80b5309d2ba561de33b1a2a"
+      },
+      {
+        "instance": "b20-training-S6-004",
+        "sha256": "69b21d4f29f0202f1d068873421795d267f11f88fa8babb4a44e69e5b5263341"
+      },
+      {
+        "instance": "b20-training-S6-004",
+        "sha256": "cc591dfb0e40f235bce1a3f66650957233385cc06c1d152c62f0e93b119c7e77"
+      },
+      {
+        "instance": "b20-training-S6-005",
+        "sha256": "37e5025054dc0d8efc2578116196eeab51159fb232e93b784b47d2723e0d58f6"
+      },
+      {
+        "instance": "b20-training-S6-005",
+        "sha256": "75f32d47f5fe60540d70f937ab2c10482758d88485d4ae72267fa820018f1a91"
+      },
+      {
+        "instance": "b20-training-S6-006",
+        "sha256": "be1025a7cfc173e703498443e2a6a7d4624311eb945d23b1c414f2c43f3734cf"
+      },
+      {
+        "instance": "b20-training-S6-006",
+        "sha256": "3c02ac79bd91660df0dd58ec915e9e0890c6b02a1781b38b18f7a80bd0dc0bad"
+      },
+      {
+        "instance": "b20-training-S7-001",
+        "sha256": "0e8fa8170b8712740a23937af0035de5024a208cbb1d394b15abf91c39cf52ac"
+      },
+      {
+        "instance": "b20-training-S7-001",
+        "sha256": "68b4d841c49da6042d8430ed2e851e3bbd997500776d1e8df5f8c1bdbda6ff2f"
+      },
+      {
+        "instance": "b20-training-S7-002",
+        "sha256": "71d664d89c6f245a0fb0bde33625551f7c793a0ead37cc508c50199654fc5fa0"
+      },
+      {
+        "instance": "b20-training-S7-002",
+        "sha256": "b3decb4988e9409c4d7ea4a900ddee0ead4e3951b6c1eb9d968861378c8e313a"
+      },
+      {
+        "instance": "b20-training-S7-003",
+        "sha256": "263b9a607e8036053686d1bbb7ea333214430fed434de3aab46b401d89397710"
+      },
+      {
+        "instance": "b20-training-S7-003",
+        "sha256": "fffb54240e5e9555301b03c6834f38ff34f4578461bceeb706dc49e78dc5bf5f"
+      },
+      {
+        "instance": "b20-training-S7-004",
+        "sha256": "589ee46c76d1cd7a719a2433fdb379fd8fa1ccbd619e3497095d4202d4cb4d13"
+      },
+      {
+        "instance": "b20-training-S7-004",
+        "sha256": "9e1d8619f84a6b64cf25fa4192ca318db7dc2ec1e28b616991aba591fde04b00"
+      },
+      {
+        "instance": "b20-training-S7-005",
+        "sha256": "6686817be303b1e66949c4037a04fa5f74cb5591da55a0656e6941193c9840f1"
+      },
+      {
+        "instance": "b20-training-S7-005",
+        "sha256": "428942c9888861801ef11de7823b0438d0b7540c2cef572c933aa1a0e979d14d"
+      },
+      {
+        "instance": "b20-training-S7-006",
+        "sha256": "725da009b417db205922d1a2d68cd1b0090e63132c6cf85f208a3846eb3ab76a"
+      },
+      {
+        "instance": "b20-training-S7-006",
+        "sha256": "a7ecc48fda87b2ec8fa6f6453d3de21b6297faff37b01080baa79ee824b5ee7e"
+      },
+      {
+        "instance": "b20-training-S8-001",
+        "sha256": "2e7fb5ba49c0c875308bd8c4dc454fbb2f62927d67a42a3215bab707059bad63"
+      },
+      {
+        "instance": "b20-training-S8-001",
+        "sha256": "c4dccf9bba4bd9a020f8c372ec654453135c6bcdc133f72d4c641965c940b956"
+      },
+      {
+        "instance": "b20-training-S8-002",
+        "sha256": "ec3d89d3d431f48b1bee0517d3be88eaf15171b1a30a305954f79fb430334fc2"
+      },
+      {
+        "instance": "b20-training-S8-002",
+        "sha256": "f3442ccd8e4d01839e4a44a8600b21fa31fd5038093cf53d49c91b209b975251"
+      },
+      {
+        "instance": "b20-training-S8-003",
+        "sha256": "4993ef4c3d3678248eaafe7d5369f50a7028ddc848b62ccbf3cd5336e6966870"
+      },
+      {
+        "instance": "b20-training-S8-003",
+        "sha256": "a059e79b82ed12ed3ca46e90395c28d06ef9fa4340cdc2ec86eb5fd1e333cf87"
+      },
+      {
+        "instance": "b20-training-S8-004",
+        "sha256": "988638c6a0567600d274154f52144e80232b8ebeb97fca37b9473cd54504ae74"
+      },
+      {
+        "instance": "b20-training-S8-004",
+        "sha256": "cdf01fb89bcd75e79adee901e9434b893dfaf9452a1f13b4bc6a43eb6df441d4"
+      },
+      {
+        "instance": "b20-training-S8-005",
+        "sha256": "a9683d25811ca73f762216f18d54f5d0356a220fcf0ad6e1c656012978ec459d"
+      },
+      {
+        "instance": "b20-training-S8-005",
+        "sha256": "8403385c8527cd7cc6a4641a2ddfd9a69ee71b5701ca36edea22f981a2b05762"
+      },
+      {
+        "instance": "b20-training-S8-006",
+        "sha256": "bfb70f6f9188034688c003d59431ec60a913654978cf1450a7ce814fd0aa0d7c"
+      },
+      {
+        "instance": "b20-training-S8-006",
+        "sha256": "962747f5458f23a46276e9bb3cd41973ceef554a4ea191cdf70ab7a4c933b6f8"
+      }
+    ],
+    "feasible_point_count": 2461494
+  },
+  "random_targets": {
+    "I": 0.92739898989899,
+    "C": 0.42268322423308946,
+    "M": 0.0
+  },
+  "standard_protocol": {
+    "name": "standard-nsga2-transport-encoding-v1",
+    "population": 250,
+    "budget": 5000,
+    "confidence": 0.8,
+    "scenario_count": 100,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.15,
+    "max_initial_paths": 3,
+    "initialization": "Random paths and normalised random shares; no heuristic seeds",
+    "crossover": "Uniform crossover of complete batch allocations",
+    "mutation": "Per offspring 0.15; uniform batch; equal-probability add/delete/replace path or share perturbation; no objective guidance; no path-count cap",
+    "selection": "Deb fast nondominated sorting, crowded binary tournament, parent+offspring elitism",
+    "constraint_handling": "Feasible dominates infeasible; among infeasible smaller dimensionless aggregate violation wins",
+    "repair": "Representation validity only; no capacity optimisation or feasibility boost",
+    "reference": "Deb et al. (2002), IEEE TEC 6(2):182-197, doi:10.1109/4235.996017",
+    "qualification": "Standard NSGA-II framework; transport encoding/operators are explicit problem adaptations, not claimed to be supplied by Deb et al."
+  },
+  "main_alpha08": {
+    "settings": {
+      "protocol": "component-joint-b5000-v1",
+      "baseline_commit": "909315deea0f071cf4a9de1e0e921364519ee53e",
+      "configurations": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "train_per_configuration": 6,
+      "validation_per_configuration": 2,
+      "population": 250,
+      "budget": 5000,
+      "progress_denominator": 50000,
+      "scenario_count": 100,
+      "confidence": 0.8,
+      "pool_size": 8,
+      "extra_label_budget_per_component_instance": 384,
+      "states": {
+        "I": 48,
+        "C": 24,
+        "M": 48
+      },
+      "m_start_generation": 10,
+      "epochs": 30,
+      "batch_size": 64,
+      "width": 16,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "training_seeds": [
+        991001,
+        991002,
+        991003
+      ],
+      "checkpoint_epochs": [
+        10,
+        20,
+        30
+      ],
+      "gate_lambda": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "gate_threshold_scaled": [
+        0.0,
+        0.02,
+        0.05
+      ],
+      "checkpoint_rule": "one shared epoch; per-component validation-only gate; task-normalized gain averaged equally across components and configurations; ties fewer switches then earlier epoch",
+      "milestones": [
+        5000
+      ],
+      "workers": 2,
+      "task_timeout_seconds": 14400,
+      "invocation_seconds": 172800,
+      "max_stalled_generations": 20,
+      "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+      "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
+      "ppo": {
+        "protocol": "alpha08-single-ppo-all9-v1",
+        "configurations": [
+          "S0",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "population": 250,
+        "budget": 5000,
+        "milestones": [
+          5000
+        ],
+        "updates": 3,
+        "episodes_per_update": 9,
+        "training_seed_base": 270100000,
+        "optimizer_seed_base": 270200000,
+        "optimizer_steps": 48,
+        "minibatch_per_component": 32,
+        "learning_rate": 3e-05,
+        "critic_learning_rate": 0.001,
+        "clip_ratio": 0.2,
+        "target_kl": 0.03,
+        "reference_kl_coefficient": 0.02,
+        "value_coefficient": 0.5,
+        "max_grad_norm": 1.0,
+        "temperature_grid": [
+          0.01,
+          0.025,
+          0.05,
+          0.1,
+          0.25,
+          0.5,
+          1.0
+        ],
+        "calibration_states_per_component_per_configuration": 48,
+        "calibration_target_mean_top_probability": 0.75,
+        "uniform_exploration": 0.01,
+        "reward": "terminal HV(policy) minus terminal HV(frozen shared greedy), same training instance/algorithm seed/scenarios; frozen training normalization",
+        "advantage": "paired terminal return minus old critic, standardized per component with equal episode weights, fixed for this update",
+        "weighting": "each optimizer step averages I/C/M losses equally; episodes are sampled equally within each component",
+        "critic": "value head learns paired terminal return; critic gradient does not modify shared actor representation",
+        "tuning": "First validation instance of every S0-S8 configuration, three common seeds; frozen-training HV.",
+        "confirmation": "Second validation instance of every S0-S8 configuration, three common seeds; selected checkpoint and u0 greedy; no reselection.",
+        "selection": "Select among u0,u1,u2,u3 by configuration-equal mean paired final HV difference versus u0 on tuning; ties earlier; u0 is eligible.",
+        "new_searches": "198 if u0 selected, otherwise 225, excluding final evaluation panels",
+        "new_objective_evaluations_maximum": 1125000,
+        "first_preview": "Complete tuning panel after update 1; no outcome-based early stopping.",
+        "final_test_opened": false,
+        "qualification": "Single member from initialization through all updates and deployment. All S0-S8 covered every update. Reused validation and 54 development pairs are development evidence; no independent-test claim.",
+        "training_member": 991001,
+        "validation_seeds": [
+          996001,
+          996002,
+          996003
+        ],
+        "screen_seeds": [
+          993001,
+          993002,
+          993003
+        ],
+        "development": "New P80 final searches; no P90 models, labels or search results reused.",
+        "invocation_seconds": 172800,
+        "task_timeout_seconds": 14400
+      },
+      "independent_oos": false,
+      "final_test_opened": false,
+      "baseline_file_sha256": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+      "evaluation_cache": "reuse unchanged inherited individual when exact chromosome/scenario key is still valid; new constructed solutions are charged, even if an earlier unrelated individual had the same chromosome",
+      "training_balance": "each gradient update equally averages 3 components x 9 configurations; same batch-count per minibatch",
+      "loss": "legal-pair magnitude-weighted softplus ranking; no regression term",
+      "scope": "same nine S0-S8 development instances and three seeds as completed full-budget study; no independent-test claim",
+      "maximum_full_collection_search_evaluations": 3618000,
+      "maximum_extra_label_evaluations": 82944,
+      "historical_feedback_role": "quick pretraining diagnostic only; full model refits scaling and trains fresh using full-budget data",
+      "initialization": "preserve Base capacity and greedy seed slots; Directed/K8 only on remaining random slots",
+      "cm_collection": "one Base trajectory shared by C and M per instance; private audit randomness; rule candidate included",
+      "screen_instance_seed_base": 160000000,
+      "screen_scenario_seed_base": 162000000,
+      "screen_seeds": [
+        993001,
+        993002,
+        993003
+      ],
+      "screen_instances_per_configuration": 1,
+      "maximum_training_searches": 32,
+      "maximum_validation_searches": 162,
+      "maximum_screen_searches": 297,
+      "maximum_completed_search_evaluations": 2455000,
+      "training_schedule": "round-robin S0-S8; 32 trajectories give 3 or 4 per configuration; freeze order before outcomes",
+      "joint_c_m_order": "C previews paired Base-mutated candidates without evaluation, selects the pre-mutation pair; restores RNG; normal M stage executes once on selected children",
+      "reporting": "training-only frozen normalization for all three budgets; additional union normalization per instance and budget reported separately"
+    }
+  },
+  "network": {
+    "settings": {
+      "protocol": "component-joint-b5000-v1",
+      "baseline_commit": "909315deea0f071cf4a9de1e0e921364519ee53e",
+      "configurations": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "train_per_configuration": 6,
+      "validation_per_configuration": 2,
+      "population": 250,
+      "budget": 5000,
+      "progress_denominator": 50000,
+      "scenario_count": 100,
+      "confidence": 0.8,
+      "pool_size": 8,
+      "extra_label_budget_per_component_instance": 384,
+      "states": {
+        "I": 48,
+        "C": 24,
+        "M": 48
+      },
+      "m_start_generation": 10,
+      "epochs": 30,
+      "batch_size": 64,
+      "width": 16,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "training_seeds": [
+        991001,
+        991002,
+        991003
+      ],
+      "checkpoint_epochs": [
+        10,
+        20,
+        30
+      ],
+      "gate_lambda": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "gate_threshold_scaled": [
+        0.0,
+        0.02,
+        0.05
+      ],
+      "checkpoint_rule": "one shared epoch; per-component validation-only gate; task-normalized gain averaged equally across components and configurations; ties fewer switches then earlier epoch",
+      "milestones": [
+        5000
+      ],
+      "workers": 2,
+      "task_timeout_seconds": 14400,
+      "invocation_seconds": 172800,
+      "max_stalled_generations": 20,
+      "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+      "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
+      "ppo": {
+        "protocol": "alpha08-single-ppo-all9-v1",
+        "configurations": [
+          "S0",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "population": 250,
+        "budget": 5000,
+        "milestones": [
+          5000
+        ],
+        "updates": 3,
+        "episodes_per_update": 9,
+        "training_seed_base": 270100000,
+        "optimizer_seed_base": 270200000,
+        "optimizer_steps": 48,
+        "minibatch_per_component": 32,
+        "learning_rate": 3e-05,
+        "critic_learning_rate": 0.001,
+        "clip_ratio": 0.2,
+        "target_kl": 0.03,
+        "reference_kl_coefficient": 0.02,
+        "value_coefficient": 0.5,
+        "max_grad_norm": 1.0,
+        "temperature_grid": [
+          0.01,
+          0.025,
+          0.05,
+          0.1,
+          0.25,
+          0.5,
+          1.0
+        ],
+        "calibration_states_per_component_per_configuration": 48,
+        "calibration_target_mean_top_probability": 0.75,
+        "uniform_exploration": 0.01,
+        "reward": "terminal HV(policy) minus terminal HV(frozen shared greedy), same training instance/algorithm seed/scenarios; frozen training normalization",
+        "advantage": "paired terminal return minus old critic, standardized per component with equal episode weights, fixed for this update",
+        "weighting": "each optimizer step averages I/C/M losses equally; episodes are sampled equally within each component",
+        "critic": "value head learns paired terminal return; critic gradient does not modify shared actor representation",
+        "tuning": "First validation instance of every S0-S8 configuration, three common seeds; frozen-training HV.",
+        "confirmation": "Second validation instance of every S0-S8 configuration, three common seeds; selected checkpoint and u0 greedy; no reselection.",
+        "selection": "Select among u0,u1,u2,u3 by configuration-equal mean paired final HV difference versus u0 on tuning; ties earlier; u0 is eligible.",
+        "new_searches": "198 if u0 selected, otherwise 225, excluding final evaluation panels",
+        "new_objective_evaluations_maximum": 1125000,
+        "first_preview": "Complete tuning panel after update 1; no outcome-based early stopping.",
+        "final_test_opened": false,
+        "qualification": "Single member from initialization through all updates and deployment. All S0-S8 covered every update. Reused validation and 54 development pairs are development evidence; no independent-test claim.",
+        "training_member": 991001,
+        "validation_seeds": [
+          996001,
+          996002,
+          996003
+        ],
+        "screen_seeds": [
+          993001,
+          993002,
+          993003
+        ],
+        "development": "New P80 final searches; no P90 models, labels or search results reused.",
+        "invocation_seconds": 172800,
+        "task_timeout_seconds": 14400
+      },
+      "independent_oos": false,
+      "final_test_opened": false,
+      "baseline_file_sha256": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+      "evaluation_cache": "reuse unchanged inherited individual when exact chromosome/scenario key is still valid; new constructed solutions are charged, even if an earlier unrelated individual had the same chromosome",
+      "training_balance": "each gradient update equally averages 3 components x 9 configurations; same batch-count per minibatch",
+      "loss": "legal-pair magnitude-weighted softplus ranking; no regression term",
+      "scope": "same nine S0-S8 development instances and three seeds as completed full-budget study; no independent-test claim",
+      "maximum_full_collection_search_evaluations": 3618000,
+      "maximum_extra_label_evaluations": 82944,
+      "historical_feedback_role": "quick pretraining diagnostic only; full model refits scaling and trains fresh using full-budget data",
+      "initialization": "preserve Base capacity and greedy seed slots; Directed/K8 only on remaining random slots",
+      "cm_collection": "one Base trajectory shared by C and M per instance; private audit randomness; rule candidate included",
+      "screen_instance_seed_base": 160000000,
+      "screen_scenario_seed_base": 162000000,
+      "screen_seeds": [
+        993001,
+        993002,
+        993003
+      ],
+      "screen_instances_per_configuration": 1,
+      "maximum_training_searches": 32,
+      "maximum_validation_searches": 162,
+      "maximum_screen_searches": 297,
+      "maximum_completed_search_evaluations": 2455000,
+      "training_schedule": "round-robin S0-S8; 32 trajectories give 3 or 4 per configuration; freeze order before outcomes",
+      "joint_c_m_order": "C previews paired Base-mutated candidates without evaluation, selects the pre-mutation pair; restores RNG; normal M stage executes once on selected children",
+      "reporting": "training-only frozen normalization for all three budgets; additional union normalization per instance and budget reported separately"
+    },
+    "network_profile": {
+      "default_scenario_count": 200,
+      "mode_time_cv": {
+        "road": 0.15,
+        "rail": 0.1,
+        "water": 0.2
+      },
+      "mode_time_max_factor": {
+        "road": null,
+        "rail": null,
+        "water": null
+      },
+      "border_delay_cv": {
+        "road": 0.5,
+        "rail": 0.5,
+        "water": 0.5
+      },
+      "border_delay_max_factor": 3.5,
+      "border_mean_source": "node_border",
+      "border_include_customs": false,
+      "name": "transport_border_saa_v1",
+      "scenario_count": 100
+    }
+  }
+}
