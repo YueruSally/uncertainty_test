@@ -1,0 +1,11 @@
+{
+  "ast_and_imports": "passed",
+  "searches_run": 0,
+  "training_run": 0,
+  "evaluations_run": 0,
+  "authoritative_summary_values_checked": 1350,
+  "authoritative_summary_differences": 0,
+  "synthetic_P90_interface_values_checked": 216,
+  "synthetic_CV_settings_checked": 9,
+  "synthetic_data_in_published_results": false
+}

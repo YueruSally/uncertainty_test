@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "missing": [],
+  "new_searches": 0,
+  "new_training": 0,
+  "new_objective_evaluations": 0,
+  "new_hv_calculations": 0,
+  "tables_regenerated_from_per_run_HV": true,
+  "confidence_grid_included": false
+}

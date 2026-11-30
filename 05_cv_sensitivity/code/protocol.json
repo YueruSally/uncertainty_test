@@ -1,0 +1,21 @@
+{
+  "alpha": 0.8,
+  "raw_data_available": true,
+  "scenario_sizes": [
+    5000
+  ],
+  "source_report": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/reports_20261128T230254846931Z",
+  "source_plan": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/PLAN.json",
+  "source_plan_sha256": "456e739f3ad3d6cfa18fd7c55ac0cd996a14e8e01485ab694ba3a41605afe1f1",
+  "bootstrap_seeds": [
+    389600000,
+    389600001,
+    389600002,
+    389600003,
+    389600004,
+    389600005,
+    389600006,
+    389600007,
+    389600008
+  ]
+}

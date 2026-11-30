@@ -1,0 +1,542 @@
+{
+  "common/ENVIRONMENT.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/ENVIRONMENT.json",
+    "sha256": "292739c063dd06d1b9a4e4f3a91a39ea34ee323a7f4362d03d8bd387a58a3de2"
+  },
+  "common/REPRODUCE.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/REPRODUCE.json",
+    "sha256": "f07fd3c5da4744d95b51a5c5a3df5ed3b1f2240be751010ce843726fc15b91a3"
+  },
+  "common/configuration/RANDOM_TARGETS.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/configuration/RANDOM_TARGETS.json",
+    "sha256": "ad55f81ea4b3b45b1579d16c0f7a2e73ad88749974b001bc585d4b48e32f4647"
+  },
+  "common/configuration/SL_SELECTION.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/configuration/SL_SELECTION.json",
+    "sha256": "75d3407a200fbf758765e90a2433cadd0c6b3c77720fe6132cec2013fdc64bc3"
+  },
+  "common/configuration/ppo/SELECTION.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/configuration/ppo/SELECTION.json",
+    "sha256": "de0c54279aae4ad3837a5bffb16c8880c247a0a0e89d136db6909d04e0404db2"
+  },
+  "common/data/small_network.xlsx": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/data/small_network.xlsx",
+    "sha256": "eddaa07c8d81a9791b20a13352aa1228d57f52e5aa11f24c651243aa80e6225b"
+  },
+  "common/evaluation_adapter.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/evaluation_adapter.py",
+    "sha256": "b821ce714a9301f71a56cafb522ffe59143d2e6ad0c2b2bcc0e6410fe76ff599"
+  },
+  "common/expanda/alpha08_main_v1/common08.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/alpha08_main_v1/common08.py",
+    "sha256": "9bd39e649744076c5712ec04c7bc88f3ba6c33faaa6a3ada0891c2180f2181fc"
+  },
+  "common/expanda/alpha08_main_v1/worker08.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/alpha08_main_v1/worker08.py",
+    "sha256": "b95daf9a5bcf873deac6a01dcd59e7129c3e50946741dd016597177ea6e19fc8"
+  },
+  "common/expanda/component_joint_b5000_v1/search_b5000.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_joint_b5000_v1/search_b5000.py",
+    "sha256": "e4386f1411b85626e2a2360f3bb46a95ac1fc21809c3cfc768d06f12ffeb04bd"
+  },
+  "common/expanda/component_screen_b20_v1/common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_screen_b20_v1/common.py",
+    "sha256": "0cf59111ef8b7fdf4f55c5c88a1b8b8a8853a120af72a38dd6e74d6cff063aae"
+  },
+  "common/expanda/component_screen_b20_v1/controller.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_screen_b20_v1/controller.py",
+    "sha256": "edc953aefb606eb8537a16efaadda122edbb5ab35fb2f999dde392caf2640ab7"
+  },
+  "common/expanda/component_screen_b20_v1/learning.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_screen_b20_v1/learning.py",
+    "sha256": "914f6aec05a5951ea5aa09edfa73bfed6d248905fb293644f5c868f35526a10d"
+  },
+  "common/expanda/component_screen_b20_v1/run.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_screen_b20_v1/run.py",
+    "sha256": "acebe1e7bbffd42079ded9e9aa4b0a4c02b9e049008be14f7b9b998615e51838"
+  },
+  "common/expanda/component_screen_b20_v1/worker.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/component_screen_b20_v1/worker.py",
+    "sha256": "fea3e49d48dc680b4ee0c7ff19ba0d65e2b9774f3fce255e48018e82e1534305"
+  },
+  "common/expanda/final_front_oos_hv_v1/inventory.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/final_front_oos_hv_v1/inventory.py",
+    "sha256": "cad4024f559c16ed8f2c865c4130b27b30acd09530607a6349985eb0ed54ce54"
+  },
+  "common/expanda/fixed_q90_s0_s11_v1/common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/fixed_q90_s0_s11_v1/common.py",
+    "sha256": "49e2add89d72b055c94fbdf979a13acdced00aa08ffe9632c949ef4bc717d129"
+  },
+  "common/expanda/fixed_q90_s0_s11_v1/evaluate.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/fixed_q90_s0_s11_v1/evaluate.py",
+    "sha256": "e7a7f03d31a4259ebcdb356b2ce20c37e13b30b700726ef04cf87e712c29e4f4"
+  },
+  "common/expanda/formal_icm_s0_v1/assets/data/data_expanded.xlsx": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/assets/data/data_expanded.xlsx",
+    "sha256": "62515c3bb4aca8b88fd1bd287ef8eb804494dfff23d04f4e798efecab09d4b83"
+  },
+  "common/expanda/formal_icm_s0_v1/assets/reward_normalization.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/assets/reward_normalization.json",
+    "sha256": "de73404449c2b612609ad5248f815793f99b676e4260e2068ae403f043addbcd"
+  },
+  "common/expanda/formal_icm_s0_v1/src/baseline_uncertainty.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/baseline_uncertainty.py",
+    "sha256": "0c43cbc94459a55b9209dcd9f476046199a8164649cbdeba701cdc448a88f007"
+  },
+  "common/expanda/formal_icm_s0_v1/src/combined.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/combined.py",
+    "sha256": "a0b19cd62abaab04572792e7ec087ca0284c7ac61bd58853eb6043ded64a7264"
+  },
+  "common/expanda/formal_icm_s0_v1/src/crossover.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/crossover.py",
+    "sha256": "abb95dce9415fc41d0f41b0cdbbf05d42d4a8a795aa0ececb829bc8eb966239e"
+  },
+  "common/expanda/formal_icm_s0_v1/src/data/border_crossing_events.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/data/border_crossing_events.csv",
+    "sha256": "ba7c802ceacd2d37c9be722cfa49d0bb6b57d63a895fb7e6905de6e5fbc7ea8c"
+  },
+  "common/expanda/formal_icm_s0_v1/src/experiment.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/experiment.py",
+    "sha256": "3a8443ddf0756748e640220c6c0c40a8b764215807cca59cc2d8a6ffad02c60f"
+  },
+  "common/expanda/formal_icm_s0_v1/src/initialization.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/initialization.py",
+    "sha256": "4fb044f49dc5d7df98fedc04251d4c457b9d4f5938e93a825d5b10a90faa8b97"
+  },
+  "common/expanda/formal_icm_s0_v1/src/mutation.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/mutation.py",
+    "sha256": "f155d4b2b25043457991a5bae51f6c3d27bb93dac41b13bd7b568492d1d8a685"
+  },
+  "common/expanda/formal_icm_s0_v1/src/network.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/network.py",
+    "sha256": "585bf2727b91348ba1c6f766dcee027113b8e5c99f3ef154a9dd9b10470cfabe"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/formal_inputs.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/formal_inputs.py",
+    "sha256": "07017c56df923642eec78bd299bd8d3339269644619b8156a215d65e3e94681d"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/formal_oos.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/formal_oos.py",
+    "sha256": "3eb323d2f0cd96c6c5e42f0b02cccc940da5372109fb80dd9186f6572e2c3794"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/i_k8_surrogate.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/i_k8_surrogate.py",
+    "sha256": "658bfb21cc6466a696fbb69e6f9f51ea5bb832b307a2799314ba96a17f4ab0ad"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/learning_mutation.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/learning_mutation.py",
+    "sha256": "5ae7a47947bf1557be1bd0dc761413c67272aaee8e4e860c3e07baaf5d71c259"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/m_candidate_information.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/m_candidate_information.py",
+    "sha256": "e394e5cb491be88249610f85a29a5dddf4b04de50f568bb130978a123b474e12"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/m_operator_closed_loop.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/m_operator_closed_loop.py",
+    "sha256": "3a8d93d6d6c69a551760debfed2b8fe7b382b4199d2b909ba2597fb9fede7b44"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/m_operator_fixed_mix.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/m_operator_fixed_mix.py",
+    "sha256": "36635d5dfab028345e73a17030d9527d168c63023e8892dd92bbf71d848ee56e"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/multi_instance_catalog.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/multi_instance_catalog.py",
+    "sha256": "47570b6152ddcf1389d8f4b4e1a98fab821a151804221893a840ad70609860a1"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/multi_instance_features.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/multi_instance_features.py",
+    "sha256": "7bddcb7b0276399489db264f014f97291ed61826b7b7a3a121f2a649f5f5e4e4"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/multi_instance_logging.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/multi_instance_logging.py",
+    "sha256": "a77064da32588df2f6af9eea19315a56a5252a369cc99977dd880f113ed11b89"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/multi_instance_mutation.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/multi_instance_mutation.py",
+    "sha256": "377095535fddcae696e7ed59c9a8225f1185bd496f3a09a1d1649b84970093ab"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/multi_instance_policy.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/multi_instance_policy.py",
+    "sha256": "5073e3f90ab1a6081fe6cb0c73250e19b8f4d44af8462289c9d5ced670872b53"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/run_ccp_candidate_pool.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/run_ccp_candidate_pool.py",
+    "sha256": "a45295cdf290d57f3ae37b609859a6074821f815b46280ca229afc904d1672fa"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/run_ev_ccp_oos_pilot.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/run_ev_ccp_oos_pilot.py",
+    "sha256": "8fb4a6810270fa7003bcffbee53d070d328f660c8fbc014a32526a5b12eb491c"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/runtime_common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/runtime_common.py",
+    "sha256": "4e27b17c8b13b6acb9756c9fc6e617495399d83f32f42ba1e74e94dbfe60b12d"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/__init__.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/__init__.py",
+    "sha256": "afd2aacdb022f7ded40611fdb8a777bdc29b330a61c7aeb6756f3f809dfc2837"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/archive.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/archive.py",
+    "sha256": "1989ea8a04e5dd422ea250bf243e3f9d65dcfabc3c2a87f0b7c4bdd096218087"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/audit_sampling.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/audit_sampling.py",
+    "sha256": "ba1ed7d7e729c6a32949d6e78fb2ee203d94adc8fef001b92834b790f3ccb699"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/comparison_controllers.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/comparison_controllers.py",
+    "sha256": "22ad85618aa43893ebe9d2c05ef10bd8ddd4a09a442cef6da02191c29a3989c2"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/config.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/config.py",
+    "sha256": "226ca3299086d0b08bb059491e2319c660668c377b48f73577779b7d4eb572d2"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/controller.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/controller.py",
+    "sha256": "5bab5f6a71b97b85751a81b62720318086572c21af99b30449db475158b598d3"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover.py",
+    "sha256": "242359edc3bf3875b219424d7a61fbd4d0438bd9aaebbeb999a7a8e2b3eb5511"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_controller.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_controller.py",
+    "sha256": "7d1cf954408fbd5134ba26135b88f9d8d9855f8b4e21cb18aeddcff25a1c1e0e"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_observations.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_observations.py",
+    "sha256": "9899a78a58bf95357914b1a9ecde2fb6734cba18c344f868f884b69815fca872"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_rule.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_rule.py",
+    "sha256": "f5911fe81b9c975dfd6fa5c784e466b77f83fde9c930dfd05bd9d54b6c413aeb"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/episode.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/episode.py",
+    "sha256": "db9b1dc9f442d2379f37e9ba348893854775f4943e2ccdf4855e0c6253c1d448"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/graph_features.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/graph_features.py",
+    "sha256": "72f7ca20688dd73b4617cded8ee9871318d42e26ff7ff9e8e665a67bb2ecb757"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_controller.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_controller.py",
+    "sha256": "833b640eb7f5c8dbae9cfe4321ae98795d361867b5f695550319cf4423df8bb5"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_observations.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_observations.py",
+    "sha256": "d96f0c667b694dbdfe6124f4eaacbcfb2c434a49815d758fbdac19bdb21c006e"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule.py",
+    "sha256": "a828bd78612cb1729e881c1564f9c869cde7674797c1fab3d65cdd696fe90179"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule_features.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule_features.py",
+    "sha256": "b8f71b9aaba6674353ba407a99ea343838fc14a0bd818236fb5a2bc11144a086"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/instance_catalog.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/instance_catalog.py",
+    "sha256": "afffff3b69590d3e8da27dd7e580de58ce3749c422215e29ec3d74df7459ba0e"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/observations.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/observations.py",
+    "sha256": "0eba59ba14a510029e2c3c8f27b3d2446bab60ea72f1924c13cdcddb4fee054b"
+  },
+  "common/expanda/formal_icm_s0_v1/src/support/transformer_ppo/v2_controls.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/v2_controls.py",
+    "sha256": "a1b7aef1c0f24b027e4c436f3ce10747da130b7c28078718aa71c46eef4a8d9c"
+  },
+  "common/expanda/joint_icm_multiscale_terminal_v1/bridge.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_terminal_v1/bridge.py",
+    "sha256": "99ea02b8c44c3d7f8e50ba3f478715dc1b46bd518e390e4c3a49a2944d42e988"
+  },
+  "common/expanda/joint_icm_multiscale_terminal_v1/policy.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_terminal_v1/policy.py",
+    "sha256": "bbea6da588a6cca0259d6cf424d6172ac49c0d960b312dd8ed4e885f3fe7a352"
+  },
+  "common/expanda/joint_icm_multiscale_terminal_v1/search.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_terminal_v1/search.py",
+    "sha256": "0d579530b9d59127a65e2da5378a379772281979cb96c6e45ed4761eb4f35e78"
+  },
+  "common/expanda/joint_icm_multiscale_v1/bootstrap.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/bootstrap.py",
+    "sha256": "e1277985451db83ed3348b0ea9f56a60e49750427117a1b5a13a1487f3cbee94"
+  },
+  "common/expanda/joint_icm_multiscale_v1/collection.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/collection.py",
+    "sha256": "9596c9dc32dc2372aaf7fdbf6966296ab928b921b53eb3f55a18293a1eca0462"
+  },
+  "common/expanda/joint_icm_multiscale_v1/data.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/data.py",
+    "sha256": "117aca70596238a46d4bbe80b858bb7b2ff8185998e57d3959cc675b6a1a52d2"
+  },
+  "common/expanda/joint_icm_multiscale_v1/protocol.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/protocol.json",
+    "sha256": "1c90e4522ae0e0883dbc362c816e4d15cd0b50e94535c3ff21d03dc7370e7ae3"
+  },
+  "common/expanda/joint_icm_multiscale_v1/shared.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/shared.py",
+    "sha256": "7822d1b97b2a270309d940456740f257e0cf36c4f1482367e2692a4322d254f2"
+  },
+  "common/expanda/joint_icm_multiscale_v1/training.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/joint_icm_multiscale_v1/training.py",
+    "sha256": "26c1884c89771390f6082e6761503f68e2fa87185e0ceda778dd7c550e8c917b"
+  },
+  "common/expanda/network_transfer_b5000_v1/inputs.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/network_transfer_b5000_v1/inputs.py",
+    "sha256": "992b1316024a4d2538cfeac9ab06ad23cff25ba0be58984c28be6ea095dc2fac"
+  },
+  "common/expanda/ppo_joint_b5000_pilot_v2/policy_pilot.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/ppo_joint_b5000_pilot_v2/policy_pilot.py",
+    "sha256": "c5bb2778dd5b1b05e67f612ac421095d222e82a9c1d72149878c4a57a43fefa4"
+  },
+  "common/expanda/sensitivity_phase2_v1/SOURCE_VERSION.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/SOURCE_VERSION.json",
+    "sha256": "2c6def517dd4035f1e39af571e4323dc46762ef582efe9928e426e523f2e5aec"
+  },
+  "common/expanda/sensitivity_phase2_v1/adapter.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/adapter.py",
+    "sha256": "de1efd5a12f0b8066a413954392e6a28bd1a999067c3aa20b689e618037f14a9"
+  },
+  "common/expanda/sensitivity_phase2_v1/confidence_analysis.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/confidence_analysis.py",
+    "sha256": "61464662abf16ea27f500166ef965ab4138172991573f00bff222d1d6a44b841"
+  },
+  "common/expanda/sensitivity_phase2_v1/evaluation.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/evaluation.py",
+    "sha256": "cd349bd9e9d985c6304ad584ce14a2e2d0dc37dd0e8c99e61862bc5f26571b2e"
+  },
+  "common/expanda/sensitivity_phase2_v1/monitor.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/monitor.py",
+    "sha256": "e67b60668476654ea3843458cb80086d00003f4491a27d5f26f98078747dfa95"
+  },
+  "common/expanda/sensitivity_phase2_v1/phase2.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/phase2.py",
+    "sha256": "98029ec0130a8a1157558715cfe2ed8c22da739556ce4cf13a74bcfd463d0d81"
+  },
+  "common/expanda/sensitivity_phase2_v1/phase2_common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/phase2_common.py",
+    "sha256": "56db501ac63da2e88be4919b81c22953ace71f9cebe2c56c8efc88384e75d70f"
+  },
+  "common/expanda/sensitivity_phase2_v1/phase2_worker.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/phase2_worker.py",
+    "sha256": "f5b51bfc1571be46fa80c061127249adc1b387886ffaed5a61e9bbb5456406d2"
+  },
+  "common/expanda/sensitivity_phase2_v1/preparation.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/preparation.py",
+    "sha256": "703dd346de336e2a3208625c66baf1811645ca41782b28c351e0bbdb96c1b986"
+  },
+  "common/expanda/sensitivity_phase2_v1/reporting.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/sensitivity_phase2_v1/reporting.py",
+    "sha256": "8378a446f36986a5e437623cdbfc5a8b090115490e90839193b4a6c3b1541928"
+  },
+  "common/expanda/shared_sl_ablations_b5000_v2/policy_v2.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/shared_sl_ablations_b5000_v2/policy_v2.py",
+    "sha256": "c601b44ae61bd4c0742797ab279caef4ecfb37cfe934ae09b8c4743e40471056"
+  },
+  "common/expanda/standard_nsga2_alpha08_v1/kernel.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/expanda/standard_nsga2_alpha08_v1/kernel.py",
+    "sha256": "948e007ee3977209741e888effb5b6a6d035d23b2f76f06c463abbc12002cb91"
+  },
+  "common/models/independent/BUNDLE.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/independent/BUNDLE.json",
+    "sha256": "e48b6f072ad516352706f448e0a8bde937cfc81c5e317bce1f0a6273b92122d1"
+  },
+  "common/models/independent/seed_991001_epoch_30.pt": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/independent/seed_991001_epoch_30.pt",
+    "sha256": "1eab866d004aa0b79df7f5844332387d38aaf74560aab87bc903d1d13ce3ee6e"
+  },
+  "common/models/ppo/BUNDLE.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/ppo/BUNDLE.json",
+    "sha256": "39ae253775e58e2d70b34932895beaa61b3c57c1e91dd6723c8daec4f758eab9"
+  },
+  "common/models/ppo/member_0.pt": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/ppo/member_0.pt",
+    "sha256": "c88fb2d19f42ffdf92e6b2521c2cf4723588fe3e3127bb731253f85b9a609504"
+  },
+  "common/models/shared/BUNDLE.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/shared/BUNDLE.json",
+    "sha256": "f84bf351a90d06da5e02f03c5122fb690a141cdb1bfcc7091a72cd0eb19a5fb5"
+  },
+  "common/models/shared/seed_991001_epoch_30.pt": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/models/shared/seed_991001_epoch_30.pt",
+    "sha256": "eee86f548013663710a4a0272b9ec23dfb4d74bbcccc00c4c010c08ea5f05f47"
+  },
+  "common/reevaluate.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/reevaluate.py",
+    "sha256": "0fcf50096b48ad706c35fb2e608ee02a752915b7007f71cf9245cc098138c40a"
+  },
+  "common/release_common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/release_common.py",
+    "sha256": "85c6b740d1cd1c861e5bc212d418ef41de9af886563b5346792bf287086e0c26"
+  },
+  "common/reporting.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/reporting.py",
+    "sha256": "0b433cbcd8e6b92df0161a97042cc77e0969de052a87fe154a4c5565405ce339"
+  },
+  "common/reproduce.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/reproduce.py",
+    "sha256": "d9c38993ecd89e8125d337597468bf9b28fd9cebaeb57b7763be2db6725becfc"
+  },
+  "common/requirements.txt": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/requirements.txt",
+    "sha256": "75314ccca486eb6edc9faeccf1b2ba3ee6854bbfa6e2217f2f941e9fae53e77d"
+  },
+  "common/runtime.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/runtime.py",
+    "sha256": "5756a7787399d49b7b448523c6abcb12bb0a5580cdc66af19967697eaaaae8f2"
+  },
+  "common/search.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/search.py",
+    "sha256": "22c5a55ec83e8e33a9ad23a66eda80690b671cb3617f3f5d9971f46464b9437e"
+  },
+  "common/validation_adapter.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/validation_adapter.py",
+    "sha256": "cad4024f559c16ed8f2c865c4130b27b30acd09530607a6349985eb0ed54ce54"
+  },
+  "common/table_engine.py": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/table_engine.py",
+    "sha256": "d4ba175cae8d02ca2964cd120510d992cfb54d10632c7b6f9ac6f6edd533b024"
+  },
+  "common/audit.py": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/audit.py",
+    "sha256": "d7565ec180f6152d6bdae3aed0ca408fe65c7170350209c21e9688b8025e0d69"
+  },
+  "complete_on_41.py": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/complete_on_41.py",
+    "sha256": "d5b1827bfd8cf12b7e6d9ec39b77c85ab1f0d92a356fff54236a38b2bc0f5f32"
+  },
+  "common/finalize.py": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/finalize.py",
+    "sha256": "87a2411ea6f13a8904a42a8d8187a8602a2b170abb429b8a698ec04f171d7500"
+  },
+  "requirements.txt": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/requirements.txt",
+    "sha256": "75314ccca486eb6edc9faeccf1b2ba3ee6854bbfa6e2217f2f941e9fae53e77d"
+  },
+  "common/expanda/standard_nsga2_alpha09_v1/report09.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/standard_nsga2_alpha09_v1/report09.py",
+    "sha256": "6110a88dcc50b329fd2254583a920817ee6fd276469eaae5275cafed11cbf210"
+  },
+  "common/expanda/standard_nsga2_alpha09_v1/reevaluate.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/standard_nsga2_alpha09_v1/reevaluate.py",
+    "sha256": "8a4ce4835df33cfd5fe5bd054cb2fde5fbf96cc75e25db898f9dc225c73fb6a1"
+  },
+  "common/expanda/standard_nsga2_alpha09_v1/addon_common.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/standard_nsga2_alpha09_v1/addon_common.py",
+    "sha256": "422eee6a5d2816efd9ad9e193493885f397f4f624335382a99e282a67246ccd4"
+  },
+  "common/expanda/final_front_oos_hv_v1/full.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/final_front_oos_hv_v1/full.py",
+    "sha256": "bf5d7e3bb93b743c145970cbea1f12fe1b942c4350415fd5bdd4c3a99c674a84"
+  },
+  "common/expanda/final_front_oos_hv_v1/full_io.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/final_front_oos_hv_v1/full_io.py",
+    "sha256": "7a58c40c1d1f5500f1c17a8cf0750628418b8ac558c8a1f21bd4fca2c9d11c92"
+  },
+  "common/expanda/final_front_oos_hv_v1/run.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/final_front_oos_hv_v1/run.py",
+    "sha256": "2efb3d68b4daf85f5f2364e19f48fc88c1262adf9fc3ebba905197cf5f8d27c0"
+  },
+  "common/expanda/sensitivity_phase2_v1/checks.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/sensitivity_phase2_v1/checks.py",
+    "sha256": "9c435900fb1d57362f589e0747b8c9dc5c3bc5dbad90c6a81c6167af3c1b1998"
+  },
+  "01_main_alpha08/code/inputs.zip": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/inputs/main_alpha08",
+    "operation": "Lossless zip, no scenario-level arrays; original bytes retained"
+  },
+  "01_main_alpha08/results/raw/PER_RUN_HV.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/main_alpha08/PER_RUN_HV.csv",
+    "sha256": "57ad1a379ff8e6a781527c3ed1ba1bd45fcdf5a01e7a1146902408499785e8c6"
+  },
+  "01_main_alpha08/results/raw/BOUNDS.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/main_alpha08/BOUNDS.json",
+    "sha256": "85d14c9acf270f30d4373cec683403ffc52a033dae579852b2ffd4592dc5d52e"
+  },
+  "01_main_alpha08/results/raw/REPORT.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/main_alpha08/REPORT.json",
+    "sha256": "dccae8ca801a680203763ff1e512aca153d57b5f48b30bed388dd3a41408b5fe"
+  },
+  "01_main_alpha08/results/raw/SOURCE_HV_CHECK.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/main_alpha08/SOURCE_HV_CHECK.csv",
+    "sha256": "b45d1e9e7eab9fb5f5c49e18064dd5d489a5df86cf52470468da4029ae295ec6"
+  },
+  "04_network_expansion/code/inputs.zip": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/inputs/network",
+    "operation": "Lossless zip, no scenario-level arrays; original bytes retained"
+  },
+  "04_network_expansion/results/raw/PER_RUN_HV.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/PER_RUN_HV.csv",
+    "sha256": "dd3d74d8ffc102299727bf901848d9cf38da0cfe95d4b25b5c6b35d3de22c543"
+  },
+  "04_network_expansion/results/raw/BOUNDS.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/BOUNDS.json",
+    "sha256": "cde42ff8f8176169cdb8990a202b207a63d70443f18ea96f1e46c6cfee486e1f"
+  },
+  "04_network_expansion/results/raw/REPORT.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/REPORT.json",
+    "sha256": "ba6ad2074f0b2d1b420cbc8413c95c7cef51c181160f7acdd98994b680986225"
+  },
+  "04_network_expansion/results/raw/SCENARIO_PAIR_CHECKS.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/SCENARIO_PAIR_CHECKS.csv",
+    "sha256": "43855946c285d2cca02e277436b6363ab64b1b732466e99e82867f55fbafd00e"
+  },
+  "04_network_expansion/results/raw/COMPROMISE_ADDED_ARCS.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/COMPROMISE_ADDED_ARCS.csv",
+    "sha256": "2b20e35bc70250a703c8a207836e42544aa3aadc963ddbf190af9054c2b49f87"
+  },
+  "04_network_expansion/results/raw/COMPROMISE_ALLOCATIONS.csv": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/COMPROMISE_ALLOCATIONS.csv",
+    "sha256": "7dc0ef8d2cce93e0025e2b7dbcdc769bcd3168d5035ade17e2d729a389e4d02a"
+  },
+  "04_network_expansion/results/raw/COMPROMISE_DECISIONS.json": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/results/network/COMPROMISE_DECISIONS.json",
+    "sha256": "1682e24ac317afcbbecc277dedbe47681afd846fb4d996e3cfe0726c4ed3845a"
+  },
+  "audit_inputs/previous_alpha09.json": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/previous_alpha09.json",
+    "sha256": "069e129c0e0b2503034c40b33ea29ed0948a29a417c7be16737be6f6f6d043d8"
+  },
+  "audit_inputs/previous_network.json": {
+    "source": "/Users/yueru/uncertainty/outputs/experiments_packaging_20261130/previous_network.json",
+    "sha256": "3a8f7a660899fadf69ea10f5cb5afe58ef68d76b015e7ae09850a9949a98912b"
+  },
+  "common/expanda/final_front_oos_hv_v1/full_reports.py": {
+    "source": "/Users/yueru/uncertainty/tmp/m-transformer-ppo-threeway/expanda/final_front_oos_hv_v1/full_reports.py",
+    "sha256": "f3c1d9a6adcf92be2f2ef49dd8103794af0677a5ec552b98ede4c2ca1944f003"
+  },
+  "common/confidence_io.py": {
+    "source": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/confidence_io.py",
+    "sha256": "c99d1e8e852b9a99ece9f06c5aa551816af9fe26389810d90f3069f825744790"
+  },
+  "02_reeval_alpha09/results/raw/PER_RUN_HV.csv": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha09_v1/results_union_P90_20261127T164610896302Z/PER_RUN_HV.csv",
+    "sha256": "59a8b0f8ad71e932d00575c187892d6f333cdc9f5654ad6e6e573f82f911c005"
+  },
+  "02_reeval_alpha09/results/raw/INSTANCE_BOUNDS.json": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha09_v1/results_union_P90_20261127T164610896302Z/INSTANCE_BOUNDS.json",
+    "sha256": "4213c01a4c05c5d72061a2718408a4e3cbbf2b9971ceb187eeefd2cc22e5ab12"
+  },
+  "02_reeval_alpha09/results/raw/REPORT.json": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha09_v1/results_union_P90_20261127T164610896302Z/REPORT.json",
+    "sha256": "39b59d678e5b7a385824a4d012921c9039c0b7bb3e6b67d27f633ff2b5d12fa9"
+  },
+  "05_cv_sensitivity/results/raw/PER_RUN.csv": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/reports_20261128T230254846931Z/PER_RUN.csv",
+    "sha256": "64be5441facaeec524ed4230491a5b0276bca79822ec24240d8c662de2c3d16e"
+  },
+  "05_cv_sensitivity/results/raw/HV_BOUNDS.json": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/reports_20261128T230254846931Z/HV_BOUNDS.json",
+    "sha256": "1fe4f354d9b8f3964833ab8933608264155bddb7c37dedc68e9e2d47a0eb57dd"
+  },
+  "05_cv_sensitivity/results/raw/REPORT.json": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/reports_20261128T230254846931Z/REPORT.json",
+    "sha256": "549050d0ecbe82572a01181fc3607644177af33669de17f97f8c59407584f3ac"
+  },
+  "05_cv_sensitivity/results/raw/PER_PLAN.csv": {
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage2_v1/reports_20261128T230254846931Z/PER_PLAN.csv",
+    "sha256": "7219529bfe12c7ed9e261b85086db3292e0d782fa54fb763bf9279165ff91a34"
+  }
+}

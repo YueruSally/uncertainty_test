@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "alpha": 0.8,
+  "sizes": [
+    100,
+    1000,
+    5000
+  ],
+  "quantile_ranks": [
+    80,
+    800,
+    4000
+  ],
+  "searches": 108,
+  "hv_records": 324,
+  "bounds_scope": "per configuration, both networks, all three methods/instances/seeds/fresh sizes",
+  "new_searches": 0,
+  "new_objective_evaluations": 0,
+  "training_updates": 0,
+  "wtl_absolute_tolerance": 0.01,
+  "bootstrap": "50000; configurations fixed, instances then paired seeds resampled",
+  "aggregation": "paired percentages -> seed mean -> instance mean -> equal configuration mean"
+}

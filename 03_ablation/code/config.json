@@ -1,0 +1,23 @@
+{
+  "methods": [
+    "BASE",
+    "ICM_SHARED_SUPERVISED",
+    "ICM_RANDOM_RATE_CONTROLLED",
+    "ICM_SHARED_ZERO_THRESHOLD"
+  ],
+  "reference": "BASE",
+  "alphas": [
+    0.8,
+    0.9
+  ],
+  "source_files": [
+    "common/search.py:33",
+    "common/expanda/shared_sl_ablations_b5000_v2/policy_v2.py"
+  ],
+  "random_targets_p80": {
+    "I": 0.92739898989899,
+    "C": 0.42268322423308946,
+    "M": 0.0
+  },
+  "note": "Zero-threshold arm uses the saved deployed component enable/disable flags; no retraining. Alpha09 raw records pending server import."
+}

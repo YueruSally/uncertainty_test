@@ -1,0 +1,183 @@
+﻿alpha,table,configuration,method,reference,scenarios,field,previous,regenerated,evidence,finding
+0.8,Table5,ALL,BASE,NSGA2_STANDARD,5000,ci95_low,32.32,32.30390142229729,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,BASE,NSGA2_STANDARD,5000,ci95_high,43.81,43.74819846279665,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_RULE,NSGA2_STANDARD,5000,ci95_low,37.96,37.940979390653474,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_RULE,NSGA2_STANDARD,5000,ci95_high,49.14,49.190654419022934,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_LEARN,NSGA2_STANDARD,5000,ci95_high,55.49,55.48137137596604,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,100,mean_relative_percent,41.11,37.426384021277876,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,1000,mean_relative_percent,41.21,37.419777004659935,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,5000,mean_relative_percent,42.25,37.317094460253834,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,5000,mean_hv,0.633506,0.6134355097658118,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,5000,ci95_low,37.34,33.07696706264914,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,NSGA2_STANDARD,5000,ci95_high,47.59,42.16657006690623,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,100,mean_relative_percent,41.53,37.15989172282531,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,1000,mean_relative_percent,42.04,36.7000128839453,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,5000,mean_relative_percent,42.53,36.66938493979814,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,5000,mean_hv,0.634734,0.6100650766517073,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,5000,ci95_low,37.62,32.16981720937075,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,NSGA2_STANDARD,5000,ci95_high,47.87,41.64156973297832,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,100,mean_relative_percent,41.39,41.88364067333109,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,1000,mean_relative_percent,41.17,42.174432533910576,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,5000,mean_relative_percent,41.02,41.901231426161,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,5000,mean_hv,0.627488,0.6296773634655971,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,5000,ci95_low,36.11,36.92319667217143,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,NSGA2_STANDARD,5000,ci95_high,46.36,47.119494203616384,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_LEARN,NSGA2_STANDARD,5000,ci95_low,36.95,36.98847207025151,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_LEARN,NSGA2_STANDARD,5000,ci95_high,47.15,47.172189557406455,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_HEURISTIC,NSGA2_STANDARD,5000,ci95_low,42.49,42.49503899110835,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_HEURISTIC,NSGA2_STANDARD,5000,ci95_high,53.11,53.07744209651939,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,ci95_low,48.55,48.582576819985725,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,ci95_high,58.35,58.32042656383648,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,runtime_mean_s,129.25,130.8049229803426,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.8,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,runtime_sd_s,53.23,53.42799059130945,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_low,49.13,49.16821471444659,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_high,58.98,59.03467183665582,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,runtime_mean_s,130.8,129.2528626417808,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,runtime_sd_s,53.43,53.23442404811646,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,100,mean_relative_percent,52.44,52.18686926208486,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_low,49.25,49.20563940901257,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_high,58.37,58.35158548860948,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_RANDOM_RATE_CONTROLLED,NSGA2_STANDARD,5000,ci95_low,44.57,44.58028676910446,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_RANDOM_RATE_CONTROLLED,NSGA2_STANDARD,5000,ci95_high,54.66,54.642703082452606,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,100,mean_relative_percent,52.19,53.86470246587485,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,1000,mean_relative_percent,53.29,54.73185791741534,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,5000,mean_relative_percent,52.78,54.17363542200411,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,5000,mean_hv,0.6718,0.6768405000782802,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,5000,ci95_low,47.87,49.17454250896699,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,NSGA2_STANDARD,5000,ci95_high,58.12,59.701872396901365,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,NSGA2_STANDARD,BASE,5000,ci95_low,-28.24,-28.2016493674145,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,NSGA2_STANDARD,BASE,5000,ci95_high,-22.73,-22.71156050997888,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_RULE,BASE,5000,ci95_low,1.71,1.7016154022196424,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_RULE,BASE,5000,ci95_high,8.11,8.11886499437093,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_LEARN,BASE,5000,ci95_low,6.83,6.802282056221532,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,I_LEARN,BASE,5000,ci95_high,11.78,11.774003126643013,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,100,mean_relative_percent,2.01,-0.00605403543803007,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,1000,mean_relative_percent,2.09,-0.08744669314423145,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,5000,mean_relative_percent,3.17,0.17386156432606628,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,5000,mean_hv,0.633506,0.6134355097658118,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,5000,ci95_low,0.77,-1.5479610272376227,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_RULE,BASE,5000,ci95_high,5.57,1.9217360541502184,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,100,mean_relative_percent,2.31,-0.30854340549728415,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,1000,mean_relative_percent,2.69,-0.689019962570796,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,5000,mean_relative_percent,3.37,-0.3726289164128963,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,5000,mean_hv,0.634734,0.6100650766517073,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,5000,ci95_low,0.97,-3.046575957870788,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,C_LEARN,BASE,5000,ci95_high,5.77,2.137436744196166,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,100,mean_relative_percent,2.21,2.4090664172270895,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,1000,mean_relative_percent,2.06,2.6577253301728447,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,5000,mean_relative_percent,2.19,2.793495403122073,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,5000,mean_hv,0.627488,0.6296773634655971,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,5000,ci95_low,0.4,1.3427304657707255,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_RULE,BASE,5000,ci95_high,5.3,4.3125697124865034,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,M_LEARN,BASE,5000,ci95_low,1.36,1.3438917157283248,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_HEURISTIC,BASE,5000,ci95_low,3.82,3.7873000482919434,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_HEURISTIC,BASE,5000,ci95_high,10.78,10.741247694581727,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_INDEPENDENT,BASE,5000,ci95_high,13.55,13.569395036085611,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_INDEPENDENT,BASE,5000,runtime_mean_s,129.25,130.8049229803426,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.8,Table5,ALL,ICM_INDEPENDENT,BASE,5000,runtime_sd_s,53.23,53.42799059130945,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,BASE,5000,ci95_low,9.06,9.077851229956893,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,BASE,5000,ci95_high,14.2,14.216158439756066,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,BASE,5000,runtime_mean_s,130.8,129.2528626417808,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.8,Table5,ALL,ICM_SHARED_SUPERVISED,BASE,5000,runtime_sd_s,53.43,53.23442404811646,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,BASE,100,mean_relative_percent,10.2,10.047209574612777,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_low,8.78,8.78753907753814,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_high,14.07,14.109366379943955,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_RANDOM_RATE_CONTROLLED,BASE,5000,ci95_low,5.42,5.433535313799337,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_RANDOM_RATE_CONTROLLED,BASE,5000,ci95_high,11.86,11.835689485258266,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,100,mean_relative_percent,10.05,11.203186748588331,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,1000,mean_relative_percent,10.82,11.81922238966931,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,5000,mean_relative_percent,10.81,11.80870423512956,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,5000,mean_hv,0.6718,0.6768405000782802,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,5000,ci95_low,8.4,9.312340966152753,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table5,ALL,ICM_SHARED_ZERO_THRESHOLD,BASE,5000,ci95_high,13.3,14.499256415077943,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S0-S8_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,BASE,NSGA2_STANDARD,5000,ci95_low,33.03,32.8885942186139,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,BASE,NSGA2_STANDARD,5000,ci95_high,73.69,73.6566498418785,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_low,56.22,56.69986843994289,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_high,106.35,106.10483305877018,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_low,58.94,58.55497724394938,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_high,109.87,109.78721558380471,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对基础.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,NSGA2_STANDARD,BASE,5000,ci95_low,-38.45,-38.422505914545305,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,NSGA2_STANDARD,BASE,5000,ci95_high,-14.53,-14.434794568835228,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_SHARED_SUPERVISED,BASE,5000,ci95_low,11.34,11.291172636780589,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_SHARED_SUPERVISED,BASE,5000,ci95_high,37.81,37.795140617330524,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_low,11.95,11.981123585379226,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.8,Table6,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_high,40.56,40.641884776291946,User screenshot transcribed in release_20261130_updated/results/main_alpha08/S9-S11_相对改进.csv,旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,NSGA2_STANDARD,5000,mean_hv,0.61573,0.6160800029740884,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：C_LEARN；存在行错位证据。
+0.9,Table5,ALL,C_LEARN,NSGA2_STANDARD,5000,mean_hv,0.61608,0.6157298620375176,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：C_RULE；存在行错位证据。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,100,mean_relative_percent,52.27,53.635621085902976,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,1000,mean_relative_percent,52.79,53.209810724575576,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,mean_relative_percent,52.31,52.82383435989931,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,mean_hv,0.668236,0.6703954985825339,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,ci95_low,47.41,47.486072273424305,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,ci95_high,57.31,58.23055731500895,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,runtime_mean_s,138.02,138.08428454503667,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.9,Table5,ALL,ICM_INDEPENDENT,NSGA2_STANDARD,5000,runtime_sd_s,56.09,56.35407912065559,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_SHARED_SUPERVISED；存在行错位证据。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,100,mean_relative_percent,52.5,53.26570064590653,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,1000,mean_relative_percent,52.94,52.79278411554278,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,mean_relative_percent,52.75,52.30628872061406,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,mean_hv,0.669293,0.6682361884718073,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_TERMINAL_PPO；存在行错位证据。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_low,48.24,47.407111450886696,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,ci95_high,57.37,57.3111736949053,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,runtime_mean_s,138.08,138.0188435405553,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.9,Table5,ALL,ICM_SHARED_SUPERVISED,NSGA2_STANDARD,5000,runtime_sd_s,56.35,56.085326809323114,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,100,mean_relative_percent,53.64,52.499571657886996,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,1000,mean_relative_percent,53.21,52.936088229804376,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,mean_relative_percent,52.82,52.74992755621535,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,mean_hv,0.670395,0.6692928378408876,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_low,47.49,48.2435365267163,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,NSGA2_STANDARD,5000,ci95_high,58.23,57.37223661894698,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,100,mean_relative_percent,1.07,0.07256504165564594,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,1000,mean_relative_percent,1.28,-0.27894579112028484,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,5000,mean_relative_percent,1.38,-0.37661795687312355,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,5000,mean_hv,0.627028,0.6160800029740884,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,5000,ci95_low,0.51,-2.265216211718666,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_RULE,BASE,5000,ci95_high,3.3,1.5399041291497715,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,100,mean_relative_percent,1.17,0.1658440087383162,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,1000,mean_relative_percent,2.24,-0.2393021197623687,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,5000,mean_relative_percent,2.31,-0.3080615818537038,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,5000,mean_hv,0.63278,0.6157298620375176,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,5000,ci95_low,0.89,-1.7300227492512126,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,C_LEARN,BASE,5000,ci95_high,3.75,1.1287363405955382,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_RULE,BASE,1000,mean_relative_percent,2.74,2.7682824377946855,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_RULE,BASE,5000,mean_relative_percent,2.66,2.6865393983115644,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_RULE,BASE,5000,mean_hv,0.635298,0.6353121512127731,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：M_LEARN；存在行错位证据。
+0.9,Table5,ALL,M_RULE,BASE,5000,ci95_low,1.52,1.7965384378040332,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_RULE,BASE,5000,ci95_high,3.85,3.6255936749991924,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_LEARN,BASE,1000,mean_relative_percent,2.77,2.740126729913941,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_LEARN,BASE,5000,mean_relative_percent,2.69,2.6555003418900323,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_LEARN,BASE,5000,mean_hv,0.635312,0.6352984233809227,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：M_RULE；存在行错位证据。
+0.9,Table5,ALL,M_LEARN,BASE,5000,ci95_low,1.8,1.523127721374739,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,M_LEARN,BASE,5000,ci95_high,3.63,3.851760567948645,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,100,mean_relative_percent,9.04,9.708796640789112,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,1000,mean_relative_percent,9.84,9.953707760949651,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,mean_relative_percent,9.53,9.653843939919815,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,mean_hv,0.669293,0.6703954985825339,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_TERMINAL_PPO；存在行错位证据。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,ci95_low,6.95,6.835112801486648,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,ci95_high,12.4,12.14042698213972,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,runtime_mean_s,139.3,138.08428454503667,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_TERMINAL_PPO；存在行错位证据。
+0.9,Table5,ALL,ICM_INDEPENDENT,BASE,5000,runtime_sd_s,58.18,56.35407912065559,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_TERMINAL_PPO；存在行错位证据。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,100,mean_relative_percent,9.71,9.04158538533139,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,1000,mean_relative_percent,9.95,9.843089435120971,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,mean_hv,0.670395,0.6692928378408876,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_low,6.84,6.945380109020429,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,ci95_high,12.14,12.401665769699699,"User screenshot 73a4b8f1; audit only, not raw data",旧展示值与该方法逐运行记录不一致；没有编辑历史，不能确定手工改动的具体原因。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,runtime_mean_s,138.08,139.30452004328362,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.9,Table5,ALL,ICM_TERMINAL_PPO,BASE,5000,runtime_sd_s,56.35,58.17912060898377,"User screenshot 73a4b8f1; audit only, not raw data",旧值与其他方法对应字段一致：ICM_INDEPENDENT；存在行错位证据。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_0,4.25,3.54,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_1,-9.6,-7.26,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_2,21.59,17.8,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small SL,5000,expansion_0,29.24,25.21,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small SL,5000,expansion_1,19.79,18.46,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S0,ICM_SHARED_SUPERVISED,small SL,5000,expansion_2,42.06,32.57,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_0,6.99,5.89,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_1,-4.48,-6.69,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_2,16.38,13.69,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small SL,5000,expansion_0,1.55,0.77,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small SL,5000,expansion_1,-12.12,-10.23,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S7,ICM_SHARED_SUPERVISED,small SL,5000,expansion_2,25.41,17.65,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_0,59.99,38.98,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_1,-0.89,-1.7,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small BASE,5000,transfer_2,176.18,130.05,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small SL,5000,expansion_0,25.32,23.35,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small SL,5000,expansion_1,-2.96,-3.22,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。
+0.8,network,S10,ICM_SHARED_SUPERVISED,small SL,5000,expansion_2,54.56,49.99,User supplied Table 8 screenshot,新表固定边界合并两网络、三方法及三种复评规模；旧扩展表仅按SL的5000场景定界，统计口径不同。

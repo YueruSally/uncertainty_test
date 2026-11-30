@@ -1,0 +1,515 @@
+{
+  "step1_passed": true,
+  "packets": [
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S0-001",
+      "optimization_seed": 162000000,
+      "evaluation_seeds": {
+        "100": 381000000,
+        "1000": 381000001,
+        "5000": 381000002
+      },
+      "bounds_unit": "Table5/joint-confirm-S0-001",
+      "final_runs": 42,
+      "decision_count": 3565
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S0-002",
+      "optimization_seed": 242000000,
+      "evaluation_seeds": {
+        "100": 381000010,
+        "1000": 381000011,
+        "5000": 381000012
+      },
+      "bounds_unit": "Table5/joint-confirm-S0-002",
+      "final_runs": 42,
+      "decision_count": 2129
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S1-001",
+      "optimization_seed": 162000001,
+      "evaluation_seeds": {
+        "100": 381000020,
+        "1000": 381000021,
+        "5000": 381000022
+      },
+      "bounds_unit": "Table5/joint-confirm-S1-001",
+      "final_runs": 42,
+      "decision_count": 4413
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S1-002",
+      "optimization_seed": 242000001,
+      "evaluation_seeds": {
+        "100": 381000030,
+        "1000": 381000031,
+        "5000": 381000032
+      },
+      "bounds_unit": "Table5/joint-confirm-S1-002",
+      "final_runs": 42,
+      "decision_count": 4170
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S2-001",
+      "optimization_seed": 162000002,
+      "evaluation_seeds": {
+        "100": 381000040,
+        "1000": 381000041,
+        "5000": 381000042
+      },
+      "bounds_unit": "Table5/joint-confirm-S2-001",
+      "final_runs": 42,
+      "decision_count": 2527
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S2-002",
+      "optimization_seed": 242000002,
+      "evaluation_seeds": {
+        "100": 381000050,
+        "1000": 381000051,
+        "5000": 381000052
+      },
+      "bounds_unit": "Table5/joint-confirm-S2-002",
+      "final_runs": 42,
+      "decision_count": 3723
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S3-001",
+      "optimization_seed": 162000003,
+      "evaluation_seeds": {
+        "100": 381000060,
+        "1000": 381000061,
+        "5000": 381000062
+      },
+      "bounds_unit": "Table5/joint-confirm-S3-001",
+      "final_runs": 42,
+      "decision_count": 2419
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S3-002",
+      "optimization_seed": 242000003,
+      "evaluation_seeds": {
+        "100": 381000070,
+        "1000": 381000071,
+        "5000": 381000072
+      },
+      "bounds_unit": "Table5/joint-confirm-S3-002",
+      "final_runs": 42,
+      "decision_count": 2529
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S4-001",
+      "optimization_seed": 162000004,
+      "evaluation_seeds": {
+        "100": 381000080,
+        "1000": 381000081,
+        "5000": 381000082
+      },
+      "bounds_unit": "Table5/joint-confirm-S4-001",
+      "final_runs": 42,
+      "decision_count": 4919
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S4-002",
+      "optimization_seed": 242000004,
+      "evaluation_seeds": {
+        "100": 381000090,
+        "1000": 381000091,
+        "5000": 381000092
+      },
+      "bounds_unit": "Table5/joint-confirm-S4-002",
+      "final_runs": 42,
+      "decision_count": 2994
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S5-001",
+      "optimization_seed": 162000005,
+      "evaluation_seeds": {
+        "100": 381000100,
+        "1000": 381000101,
+        "5000": 381000102
+      },
+      "bounds_unit": "Table5/joint-confirm-S5-001",
+      "final_runs": 42,
+      "decision_count": 1891
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S5-002",
+      "optimization_seed": 242000005,
+      "evaluation_seeds": {
+        "100": 381000110,
+        "1000": 381000111,
+        "5000": 381000112
+      },
+      "bounds_unit": "Table5/joint-confirm-S5-002",
+      "final_runs": 42,
+      "decision_count": 3242
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S6-001",
+      "optimization_seed": 162000006,
+      "evaluation_seeds": {
+        "100": 381000120,
+        "1000": 381000121,
+        "5000": 381000122
+      },
+      "bounds_unit": "Table5/joint-confirm-S6-001",
+      "final_runs": 42,
+      "decision_count": 1597
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S6-002",
+      "optimization_seed": 242000006,
+      "evaluation_seeds": {
+        "100": 381000130,
+        "1000": 381000131,
+        "5000": 381000132
+      },
+      "bounds_unit": "Table5/joint-confirm-S6-002",
+      "final_runs": 42,
+      "decision_count": 1546
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S7-001",
+      "optimization_seed": 162000007,
+      "evaluation_seeds": {
+        "100": 381000140,
+        "1000": 381000141,
+        "5000": 381000142
+      },
+      "bounds_unit": "Table5/joint-confirm-S7-001",
+      "final_runs": 42,
+      "decision_count": 1250
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S7-002",
+      "optimization_seed": 242000007,
+      "evaluation_seeds": {
+        "100": 381000150,
+        "1000": 381000151,
+        "5000": 381000152
+      },
+      "bounds_unit": "Table5/joint-confirm-S7-002",
+      "final_runs": 42,
+      "decision_count": 985
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S8-001",
+      "optimization_seed": 162000008,
+      "evaluation_seeds": {
+        "100": 381000160,
+        "1000": 381000161,
+        "5000": 381000162
+      },
+      "bounds_unit": "Table5/joint-confirm-S8-001",
+      "final_runs": 42,
+      "decision_count": 1036
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "joint-confirm-S8-002",
+      "optimization_seed": 242000008,
+      "evaluation_seeds": {
+        "100": 381000170,
+        "1000": 381000171,
+        "5000": 381000172
+      },
+      "bounds_unit": "Table5/joint-confirm-S8-002",
+      "final_runs": 42,
+      "decision_count": 1356
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S10-001",
+      "optimization_seed": 262000003,
+      "evaluation_seeds": {
+        "100": 381000180,
+        "1000": 381000181,
+        "5000": 381000182
+      },
+      "bounds_unit": "Table6/single-large-S10-001",
+      "final_runs": 12,
+      "decision_count": 288
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S10-002",
+      "optimization_seed": 262000004,
+      "evaluation_seeds": {
+        "100": 381000190,
+        "1000": 381000191,
+        "5000": 381000192
+      },
+      "bounds_unit": "Table6/single-large-S10-002",
+      "final_runs": 12,
+      "decision_count": 209
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S10-003",
+      "optimization_seed": 262000005,
+      "evaluation_seeds": {
+        "100": 381000200,
+        "1000": 381000201,
+        "5000": 381000202
+      },
+      "bounds_unit": "Table6/single-large-S10-003",
+      "final_runs": 12,
+      "decision_count": 188
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S11-001",
+      "optimization_seed": 262000006,
+      "evaluation_seeds": {
+        "100": 381000210,
+        "1000": 381000211,
+        "5000": 381000212
+      },
+      "bounds_unit": "Table6/single-large-S11-001",
+      "final_runs": 12,
+      "decision_count": 200
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S11-002",
+      "optimization_seed": 262000007,
+      "evaluation_seeds": {
+        "100": 381000220,
+        "1000": 381000221,
+        "5000": 381000222
+      },
+      "bounds_unit": "Table6/single-large-S11-002",
+      "final_runs": 12,
+      "decision_count": 205
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S11-003",
+      "optimization_seed": 262000008,
+      "evaluation_seeds": {
+        "100": 381000230,
+        "1000": 381000231,
+        "5000": 381000232
+      },
+      "bounds_unit": "Table6/single-large-S11-003",
+      "final_runs": 12,
+      "decision_count": 210
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S9-001",
+      "optimization_seed": 262000000,
+      "evaluation_seeds": {
+        "100": 381000240,
+        "1000": 381000241,
+        "5000": 381000242
+      },
+      "bounds_unit": "Table6/single-large-S9-001",
+      "final_runs": 12,
+      "decision_count": 360
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S9-002",
+      "optimization_seed": 262000001,
+      "evaluation_seeds": {
+        "100": 381000250,
+        "1000": 381000251,
+        "5000": 381000252
+      },
+      "bounds_unit": "Table6/single-large-S9-002",
+      "final_runs": 12,
+      "decision_count": 397
+    },
+    {
+      "dataset": "main_alpha08",
+      "instance": "single-large-S9-003",
+      "optimization_seed": 262000002,
+      "evaluation_seeds": {
+        "100": 381000260,
+        "1000": 381000261,
+        "5000": 381000262
+      },
+      "bounds_unit": "Table6/single-large-S9-003",
+      "final_runs": 12,
+      "decision_count": 330
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S0-001-small",
+      "optimization_seed": 484800001,
+      "evaluation_seeds": {
+        "100": 485800001,
+        "1000": 485800002,
+        "5000": 485800003
+      },
+      "bounds_unit": "S0",
+      "final_runs": 9,
+      "decision_count": 805
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S0-001-large",
+      "optimization_seed": 484800001,
+      "evaluation_seeds": {
+        "100": 485800001,
+        "1000": 485800002,
+        "5000": 485800003
+      },
+      "bounds_unit": "S0",
+      "final_runs": 9,
+      "decision_count": 741
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S0-002-small",
+      "optimization_seed": 484800002,
+      "evaluation_seeds": {
+        "100": 485800011,
+        "1000": 485800012,
+        "5000": 485800013
+      },
+      "bounds_unit": "S0",
+      "final_runs": 9,
+      "decision_count": 632
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S0-002-large",
+      "optimization_seed": 484800002,
+      "evaluation_seeds": {
+        "100": 485800011,
+        "1000": 485800012,
+        "5000": 485800013
+      },
+      "bounds_unit": "S0",
+      "final_runs": 9,
+      "decision_count": 875
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S7-001-small",
+      "optimization_seed": 484800003,
+      "evaluation_seeds": {
+        "100": 485800021,
+        "1000": 485800022,
+        "5000": 485800023
+      },
+      "bounds_unit": "S7",
+      "final_runs": 9,
+      "decision_count": 491
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S7-001-large",
+      "optimization_seed": 484800003,
+      "evaluation_seeds": {
+        "100": 485800021,
+        "1000": 485800022,
+        "5000": 485800023
+      },
+      "bounds_unit": "S7",
+      "final_runs": 9,
+      "decision_count": 437
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S7-002-small",
+      "optimization_seed": 484800004,
+      "evaluation_seeds": {
+        "100": 485800031,
+        "1000": 485800032,
+        "5000": 485800033
+      },
+      "bounds_unit": "S7",
+      "final_runs": 9,
+      "decision_count": 270
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S7-002-large",
+      "optimization_seed": 484800004,
+      "evaluation_seeds": {
+        "100": 485800031,
+        "1000": 485800032,
+        "5000": 485800033
+      },
+      "bounds_unit": "S7",
+      "final_runs": 9,
+      "decision_count": 273
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S10-001-small",
+      "optimization_seed": 484800005,
+      "evaluation_seeds": {
+        "100": 485800041,
+        "1000": 485800042,
+        "5000": 485800043
+      },
+      "bounds_unit": "S10",
+      "final_runs": 9,
+      "decision_count": 172
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S10-001-large",
+      "optimization_seed": 484800005,
+      "evaluation_seeds": {
+        "100": 485800041,
+        "1000": 485800042,
+        "5000": 485800043
+      },
+      "bounds_unit": "S10",
+      "final_runs": 9,
+      "decision_count": 230
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S10-002-small",
+      "optimization_seed": 484800006,
+      "evaluation_seeds": {
+        "100": 485800051,
+        "1000": 485800052,
+        "5000": 485800053
+      },
+      "bounds_unit": "S10",
+      "final_runs": 9,
+      "decision_count": 121
+    },
+    {
+      "dataset": "network",
+      "instance": "network-p80-S10-002-large",
+      "optimization_seed": 484800006,
+      "evaluation_seeds": {
+        "100": 485800051,
+        "1000": 485800052,
+        "5000": 485800053
+      },
+      "bounds_unit": "S10",
+      "final_runs": 9,
+      "decision_count": 262
+    }
+  ],
+  "new_searches": 0,
+  "training_updates": 0,
+  "new_objective_evaluations": 0
+}

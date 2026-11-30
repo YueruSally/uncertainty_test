@@ -1,0 +1,47 @@
+[
+  {
+    "configuration": "S0",
+    "transfer": [
+      4.25,
+      -9.6,
+      21.59
+    ],
+    "expansion": [
+      29.24,
+      19.79,
+      42.06
+    ],
+    "added_arc": 39.02,
+    "runtime_change": 12.8
+  },
+  {
+    "configuration": "S7",
+    "transfer": [
+      6.99,
+      -4.48,
+      16.38
+    ],
+    "expansion": [
+      1.55,
+      -12.12,
+      25.41
+    ],
+    "added_arc": 51.32,
+    "runtime_change": 15.1
+  },
+  {
+    "configuration": "S10",
+    "transfer": [
+      59.99,
+      -0.89,
+      176.18
+    ],
+    "expansion": [
+      25.32,
+      -2.96,
+      54.56
+    ],
+    "added_arc": 60.42,
+    "runtime_change": 9.0
+  }
+]

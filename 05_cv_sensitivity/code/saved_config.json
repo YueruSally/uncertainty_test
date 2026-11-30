@@ -1,0 +1,534 @@
+{
+  "study": "cv",
+  "commit": "645bf5869e8b2b496ab9079cfdd5a6e6a3e1223d",
+  "parent": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1",
+  "settings": {
+    "protocol": "component-joint-b5000-v1",
+    "baseline_commit": "909315deea0f071cf4a9de1e0e921364519ee53e",
+    "configurations": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "train_per_configuration": 6,
+    "validation_per_configuration": 2,
+    "population": 250,
+    "budget": 5000,
+    "progress_denominator": 50000,
+    "scenario_count": 100,
+    "confidence": 0.8,
+    "pool_size": 8,
+    "extra_label_budget_per_component_instance": 384,
+    "states": {
+      "I": 48,
+      "C": 24,
+      "M": 48
+    },
+    "m_start_generation": 10,
+    "epochs": 30,
+    "batch_size": 64,
+    "width": 16,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "training_seeds": [
+      991001,
+      991002,
+      991003
+    ],
+    "checkpoint_epochs": [
+      10,
+      20,
+      30
+    ],
+    "gate_lambda": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "gate_threshold_scaled": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "checkpoint_rule": "one shared epoch; per-component validation-only gate; task-normalized gain averaged equally across components and configurations; ties fewer switches then earlier epoch",
+    "milestones": [
+      5000
+    ],
+    "workers": 2,
+    "task_timeout_seconds": 14400,
+    "invocation_seconds": 172800,
+    "max_stalled_generations": 20,
+    "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+    "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
+    "ppo": {
+      "protocol": "alpha08-single-ppo-all9-v1",
+      "configurations": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "population": 250,
+      "budget": 5000,
+      "milestones": [
+        5000
+      ],
+      "updates": 3,
+      "episodes_per_update": 9,
+      "training_seed_base": 270100000,
+      "optimizer_seed_base": 270200000,
+      "optimizer_steps": 48,
+      "minibatch_per_component": 32,
+      "learning_rate": 3e-05,
+      "critic_learning_rate": 0.001,
+      "clip_ratio": 0.2,
+      "target_kl": 0.03,
+      "reference_kl_coefficient": 0.02,
+      "value_coefficient": 0.5,
+      "max_grad_norm": 1.0,
+      "temperature_grid": [
+        0.01,
+        0.025,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "calibration_states_per_component_per_configuration": 48,
+      "calibration_target_mean_top_probability": 0.75,
+      "uniform_exploration": 0.01,
+      "reward": "terminal HV(policy) minus terminal HV(frozen shared greedy), same training instance/algorithm seed/scenarios; frozen training normalization",
+      "advantage": "paired terminal return minus old critic, standardized per component with equal episode weights, fixed for this update",
+      "weighting": "each optimizer step averages I/C/M losses equally; episodes are sampled equally within each component",
+      "critic": "value head learns paired terminal return; critic gradient does not modify shared actor representation",
+      "tuning": "First validation instance of every S0-S8 configuration, three common seeds; frozen-training HV.",
+      "confirmation": "Second validation instance of every S0-S8 configuration, three common seeds; selected checkpoint and u0 greedy; no reselection.",
+      "selection": "Select among u0,u1,u2,u3 by configuration-equal mean paired final HV difference versus u0 on tuning; ties earlier; u0 is eligible.",
+      "new_searches": "198 if u0 selected, otherwise 225, excluding final evaluation panels",
+      "new_objective_evaluations_maximum": 1125000,
+      "first_preview": "Complete tuning panel after update 1; no outcome-based early stopping.",
+      "final_test_opened": false,
+      "qualification": "Single member from initialization through all updates and deployment. All S0-S8 covered every update. Reused validation and 54 development pairs are development evidence; no independent-test claim.",
+      "training_member": 991001,
+      "validation_seeds": [
+        996001,
+        996002,
+        996003
+      ],
+      "screen_seeds": [
+        993001,
+        993002,
+        993003
+      ],
+      "development": "New P80 final searches; no P90 models, labels or search results reused.",
+      "invocation_seconds": 172800,
+      "task_timeout_seconds": 14400
+    },
+    "independent_oos": false,
+    "final_test_opened": false,
+    "baseline_file_sha256": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+    "evaluation_cache": "reuse unchanged inherited individual when exact chromosome/scenario key is still valid; new constructed solutions are charged, even if an earlier unrelated individual had the same chromosome",
+    "training_balance": "each gradient update equally averages 3 components x 9 configurations; same batch-count per minibatch",
+    "loss": "legal-pair magnitude-weighted softplus ranking; no regression term",
+    "scope": "same nine S0-S8 development instances and three seeds as completed full-budget study; no independent-test claim",
+    "maximum_full_collection_search_evaluations": 3618000,
+    "maximum_extra_label_evaluations": 82944,
+    "historical_feedback_role": "quick pretraining diagnostic only; full model refits scaling and trains fresh using full-budget data",
+    "initialization": "preserve Base capacity and greedy seed slots; Directed/K8 only on remaining random slots",
+    "cm_collection": "one Base trajectory shared by C and M per instance; private audit randomness; rule candidate included",
+    "screen_instance_seed_base": 160000000,
+    "screen_scenario_seed_base": 162000000,
+    "screen_seeds": [
+      993001,
+      993002,
+      993003
+    ],
+    "screen_instances_per_configuration": 1,
+    "maximum_training_searches": 32,
+    "maximum_validation_searches": 162,
+    "maximum_screen_searches": 297,
+    "maximum_completed_search_evaluations": 2455000,
+    "training_schedule": "round-robin S0-S8; 32 trajectories give 3 or 4 per configuration; freeze order before outcomes",
+    "joint_c_m_order": "C previews paired Base-mutated candidates without evaluation, selects the pre-mutation pair; restores RNG; normal M stage executes once on selected children",
+    "reporting": "training-only frozen normalization for all three budgets; additional union normalization per instance and budget reported separately"
+  },
+  "fixed_gates": {
+    "I": {
+      "lambda": 0.0,
+      "threshold_scaled": 0.02,
+      "disabled": false
+    },
+    "C": {
+      "lambda": 0.0,
+      "threshold_scaled": 0.02,
+      "disabled": false
+    },
+    "M": {
+      "lambda": 0.0,
+      "threshold_scaled": 0.0,
+      "disabled": true
+    }
+  },
+  "variants": [
+    {
+      "tag": "baseline",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.1,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "road_low",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.05,
+          "rail": 0.1,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "road_high",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.25,
+          "rail": 0.1,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "rail_low",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.05,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "rail_high",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.2,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "water_low",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.1,
+          "water": 0.1
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "water_high",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.1,
+          "water": 0.3
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.5,
+          "rail": 0.5,
+          "water": 0.5
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "border_low",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.1,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.3,
+          "rail": 0.3,
+          "water": 0.3
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    },
+    {
+      "tag": "border_high",
+      "confidence_vector": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "uncertainty": {
+        "default_scenario_count": 200,
+        "mode_time_cv": {
+          "road": 0.15,
+          "rail": 0.1,
+          "water": 0.2
+        },
+        "mode_time_max_factor": {
+          "road": null,
+          "rail": null,
+          "water": null
+        },
+        "border_delay_cv": {
+          "road": 0.7,
+          "rail": 0.7,
+          "water": 0.7
+        },
+        "border_delay_max_factor": 3.5,
+        "border_mean_source": "node_border",
+        "border_include_customs": false,
+        "name": "transport_border_saa_v1",
+        "scenario_count": 100,
+        "distribution": "lognormal",
+        "transport_arc_independence": true,
+        "border_event_independence": true,
+        "transport_border_independence": true,
+        "frozen_saa": true
+      }
+    }
+  ],
+  "scenario_sources": {
+    "joint-confirm-S0-001": {
+      "baseline": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/baseline",
+      "road_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/road_low",
+      "road_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/road_high",
+      "rail_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/rail_low",
+      "rail_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/rail_high",
+      "water_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/water_low",
+      "water_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/water_high",
+      "border_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/border_low",
+      "border_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-001/scenarios/border_high"
+    },
+    "joint-confirm-S0-002": {
+      "baseline": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/baseline",
+      "road_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/road_low",
+      "road_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/road_high",
+      "rail_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/rail_low",
+      "rail_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/rail_high",
+      "water_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/water_low",
+      "water_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/water_high",
+      "border_low": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/border_low",
+      "border_high": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_cv_s0_p80_stage1_v1/instances/joint-confirm-S0-002/scenarios/border_high"
+    }
+  }
+}

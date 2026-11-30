@@ -1,0 +1,59 @@
+{
+  "S0": {
+    "minimum": [
+      6051469.200990824,
+      5070471037.4883175,
+      503.7219113974292
+    ],
+    "maximum": [
+      8092475.083480528,
+      10546729850.549576,
+      737.286984173418
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "per configuration, both networks, all three methods/instances/seeds/fresh sizes"
+  },
+  "S10": {
+    "minimum": [
+      16800827.669965222,
+      15934241686.096615,
+      570.3360370805216
+    ],
+    "maximum": [
+      19789931.35233862,
+      24886080516.621906,
+      794.2857269028073
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "per configuration, both networks, all three methods/instances/seeds/fresh sizes"
+  },
+  "S7": {
+    "minimum": [
+      9617262.915907418,
+      8253310366.412542,
+      506.77596140983087
+    ],
+    "maximum": [
+      11908964.53666131,
+      15130600995.285172,
+      716.5676171829875
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "per configuration, both networks, all three methods/instances/seeds/fresh sizes"
+  }
+}

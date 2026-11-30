@@ -1,0 +1,23 @@
+{
+  "alpha": [
+    0.8,
+    0.8,
+    0.8
+  ],
+  "dataset": "network",
+  "population": 250,
+  "search_budget": 5000,
+  "optimization_scenarios": 100,
+  "evaluation_scenarios": [
+    100,
+    1000,
+    5000
+  ],
+  "quantile_ranks": [
+    80,
+    800,
+    4000
+  ],
+  "source_input_directory": "/Users/yueru/uncertainty/tmp/publish-alpha08-network-20261130/releases/alpha08_network_20261130/code/inputs/network",
+  "original_expanda": "/home/lunet/cokt2/uncertainty-learning-components/expanda"
+}

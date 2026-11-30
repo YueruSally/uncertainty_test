@@ -1,0 +1,55 @@
+{
+  "completed": true,
+  "alpha": 0.9,
+  "original_runs_reused": 810,
+  "new_runs": 81,
+  "total_runs": 891,
+  "new_training_updates": 0,
+  "standard_protocol": {
+    "name": "standard-nsga2-transport-encoding-v1",
+    "population": 250,
+    "budget": 5000,
+    "confidence": 0.9,
+    "scenario_count": 100,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.15,
+    "max_initial_paths": 3,
+    "initialization": "Random paths and normalised random shares; no heuristic seeds",
+    "crossover": "Uniform crossover of complete batch allocations",
+    "mutation": "Per offspring 0.15; uniform batch; equal-probability add/delete/replace path or share perturbation; no objective guidance; no path-count cap",
+    "selection": "Deb fast nondominated sorting, crowded binary tournament, parent+offspring elitism",
+    "constraint_handling": "Feasible dominates infeasible; among infeasible smaller dimensionless aggregate violation wins",
+    "repair": "Representation validity only; no capacity optimisation or feasibility boost",
+    "reference": "Deb et al. (2002), IEEE TEC 6(2):182-197, doi:10.1109/4235.996017",
+    "qualification": "Standard NSGA-II framework with explicit transport encoding/operators, not author source code"
+  },
+  "commit": "0bfb41044e60a7335773130cbedbc27e7b5db3f7",
+  "parent_commit": "223e13d6d738231068cfec3f65b2fe61f496cd1e",
+  "evaluation_scenarios": [
+    100,
+    1000,
+    5000
+  ],
+  "ranks": [
+    90,
+    900,
+    4500
+  ],
+  "search_budget": 5000,
+  "hv_divisor": 1.331,
+  "parent": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_final_front_oos_hv_full_v1_20261126T133631290126Z/reports_20261127T000957835503Z",
+  "old_outputs_modified": false,
+  "old_report_hv_reproductions": 3240,
+  "bootstrap": "50000: configurations fixed; resample instances then paired seeds",
+  "mean": "Seeds within instance; instances within configuration; configurations equally",
+  "wtl_tolerances_reported_hv_units": {
+    "original": 7.513148009015778e-13,
+    "raw_0.01": 0.007513148009015778,
+    "reported_0.01": 0.01
+  },
+  "independent_scenarios": "Exact saved P90 fresh100/1000/5000; independent nonnested seeds, shared by methods/search seeds",
+  "zero_reference_hv": "Relative change undefined; no dropped pairs or division by epsilon",
+  "empty_front": "HV0; no outcome-based retry",
+  "Table7": "No new searches; same paired-network union bounds, same references",
+  "runtime": "Original full search runtime; reevaluation and bootstrap excluded; hardware and concurrent load logged"
+}

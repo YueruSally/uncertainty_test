@@ -1,0 +1,42 @@
+{
+  "alpha": [
+    0.8,
+    0.8,
+    0.8
+  ],
+  "configurations": [
+    "S0"
+  ],
+  "instances": 2,
+  "seeds": [
+    993001,
+    993002,
+    993003
+  ],
+  "baseline": {
+    "road": 0.15,
+    "rail": 0.1,
+    "water": 0.2,
+    "border": 0.5
+  },
+  "ranges": {
+    "road": [
+      0.05,
+      0.25
+    ],
+    "rail": [
+      0.05,
+      0.2
+    ],
+    "water": [
+      0.1,
+      0.3
+    ],
+    "border": [
+      0.3,
+      0.7
+    ]
+  },
+  "sampler": "unchanged lognormal, border cap 3.5, calibrated mean; same saved CRN",
+  "definition": "Each target metric: equal final-plan mean inside run, then equal seed and instance mean; NOT a compromise-only metric"
+}

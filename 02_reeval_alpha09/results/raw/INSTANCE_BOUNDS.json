@@ -1,0 +1,572 @@
+{
+  "Table5/joint-confirm-S0-001": {
+    "minimum": [
+      6038515.025195296,
+      4857124513.633771,
+      503.58507977732415
+    ],
+    "maximum": [
+      8338274.6729399655,
+      11112018392.964365,
+      748.3425349755304
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S0-002": {
+    "minimum": [
+      5454244.897924717,
+      4297527338.716862,
+      528.0155699079885
+    ],
+    "maximum": [
+      7874550.276846985,
+      10122685604.485914,
+      723.1403525115888
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S1-001": {
+    "minimum": [
+      3559365.81235677,
+      2088089184.1016312,
+      417.1541874609178
+    ],
+    "maximum": [
+      4561004.115445092,
+      5689787708.521525,
+      691.9792173643523
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S1-002": {
+    "minimum": [
+      3993591.4476129827,
+      3069980294.130352,
+      388.837654284806
+    ],
+    "maximum": [
+      5233604.575195954,
+      7038742748.507755,
+      641.1995420444773
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S2-001": {
+    "minimum": [
+      3006004.4499323093,
+      2298092907.7723513,
+      380.7761805608808
+    ],
+    "maximum": [
+      4074449.1156138615,
+      5647229606.534975,
+      801.0335273170118
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S2-002": {
+    "minimum": [
+      3152526.744345111,
+      2631652364.4714193,
+      463.95535873385364
+    ],
+    "maximum": [
+      3758738.8889236334,
+      4329721756.747935,
+      740.3937008827671
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S3-001": {
+    "minimum": [
+      3066978.078318272,
+      2430216567.8785205,
+      469.12990167640567
+    ],
+    "maximum": [
+      4512247.545967575,
+      6073785069.11058,
+      765.2887606647564
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S3-002": {
+    "minimum": [
+      3280814.5670137308,
+      2676216265.6105666,
+      346.75412498060854
+    ],
+    "maximum": [
+      4611683.573007089,
+      6736335846.047218,
+      807.8257160153336
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S4-001": {
+    "minimum": [
+      7651183.995762995,
+      4847159825.19178,
+      403.5188074755531
+    ],
+    "maximum": [
+      9476786.397337068,
+      11843282799.036243,
+      795.3765003637276
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S4-002": {
+    "minimum": [
+      7657702.45712927,
+      4519119433.930656,
+      372.592627792518
+    ],
+    "maximum": [
+      9526300.804202788,
+      12806694503.842163,
+      689.509292964121
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S5-001": {
+    "minimum": [
+      5930177.050771575,
+      5004184524.103832,
+      518.6670098311087
+    ],
+    "maximum": [
+      8539288.081521839,
+      11582243637.477814,
+      746.7720191919943
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S5-002": {
+    "minimum": [
+      5693569.679541446,
+      4619189299.931131,
+      522.6676153197556
+    ],
+    "maximum": [
+      7856172.652186641,
+      9303724305.634012,
+      745.5165528581222
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S6-001": {
+    "minimum": [
+      12046568.103424769,
+      8485135840.641349,
+      524.1872480980469
+    ],
+    "maximum": [
+      14390561.523775352,
+      16184716604.675535,
+      809.2857957228193
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S6-002": {
+    "minimum": [
+      12519334.329121942,
+      8264667331.090252,
+      515.1254741027209
+    ],
+    "maximum": [
+      14838601.204189038,
+      16585409457.860083,
+      765.8982724015153
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S7-001": {
+    "minimum": [
+      9010319.251532793,
+      6848493912.691844,
+      555.9597697863935
+    ],
+    "maximum": [
+      11173866.15051742,
+      13345220340.099974,
+      802.7219780487142
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S7-002": {
+    "minimum": [
+      9826738.288698504,
+      7641040350.107378,
+      551.3384243118799
+    ],
+    "maximum": [
+      11967465.151351476,
+      14019488168.331644,
+      775.9447650287419
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S8-001": {
+    "minimum": [
+      8946368.467887573,
+      7401626273.873996,
+      544.5848071430919
+    ],
+    "maximum": [
+      12493397.638816347,
+      16137108010.657324,
+      803.0867147130236
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table5/joint-confirm-S8-002": {
+    "minimum": [
+      8492829.241321338,
+      6925063648.211647,
+      567.3126034115945
+    ],
+    "maximum": [
+      11564050.955970977,
+      14637628838.45378,
+      747.6475454858465
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S10-001": {
+    "minimum": [
+      16859810.302993584,
+      15908766491.774519,
+      601.6062749375907
+    ],
+    "maximum": [
+      19243803.502445746,
+      22360358703.86523,
+      833.8898025353645
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S10-002": {
+    "minimum": [
+      16804451.002298683,
+      15593987033.867285,
+      627.7974523824482
+    ],
+    "maximum": [
+      19315242.61269292,
+      22674649946.46681,
+      792.6709283322863
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S10-003": {
+    "minimum": [
+      17682059.56324844,
+      17520592607.449768,
+      602.2028218374754
+    ],
+    "maximum": [
+      20484600.610286362,
+      24166885997.86147,
+      853.7684680698195
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S11-001": {
+    "minimum": [
+      16726014.289138585,
+      16551633230.819633,
+      653.0406126410358
+    ],
+    "maximum": [
+      19852201.774123807,
+      23012926789.429276,
+      850.6988044623635
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S11-002": {
+    "minimum": [
+      16661125.630162846,
+      16709343696.741308,
+      621.8453197185428
+    ],
+    "maximum": [
+      19530061.275584202,
+      24164512640.870052,
+      803.5198932172786
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S11-003": {
+    "minimum": [
+      16753744.224704025,
+      16927491064.037855,
+      621.8411704977731
+    ],
+    "maximum": [
+      19270671.41147707,
+      23636046373.89329,
+      839.8530964986171
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S9-001": {
+    "minimum": [
+      21156915.79014409,
+      16745456068.703745,
+      618.4557147387986
+    ],
+    "maximum": [
+      24460970.29462806,
+      23809271117.337227,
+      855.7093955825783
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S9-002": {
+    "minimum": [
+      20745862.427211247,
+      15890011955.18411,
+      611.7099162239244
+    ],
+    "maximum": [
+      23528609.267515168,
+      23371930468.701523,
+      808.9120742408105
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table6/single-large-S9-003": {
+    "minimum": [
+      20305108.345613748,
+      15215431342.308624,
+      608.0350210314116
+    ],
+    "maximum": [
+      22959000.12644089,
+      23942543443.701782,
+      810.0516790787798
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table7/network-B10-001": {
+    "minimum": [
+      3190571.7203774354,
+      2307155656.365757,
+      470.1361864651947
+    ],
+    "maximum": [
+      4022582.6993550747,
+      5409812428.424644,
+      578.5881280767215
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table7/network-B20-001": {
+    "minimum": [
+      6248973.669107155,
+      4983860743.772181,
+      490.50166506256915
+    ],
+    "maximum": [
+      7654617.720492568,
+      9528854645.071095,
+      632.6738607194019
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  },
+  "Table7/network-B30-001": {
+    "minimum": [
+      9421271.082162846,
+      7312236581.44649,
+      518.2901050513815
+    ],
+    "maximum": [
+      11093625.598813271,
+      12263271887.472656,
+      614.7739061765022
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "scope": "All P90 methods, search seeds, final decisions, fresh100/1000/5000; paired networks share bounds"
+  }
+}
