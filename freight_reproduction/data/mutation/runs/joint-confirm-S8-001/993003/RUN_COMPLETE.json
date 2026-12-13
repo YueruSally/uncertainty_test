@@ -1,0 +1,449 @@
+{
+  "completed": true,
+  "method": "M_LEARN",
+  "real_objective_evaluation_count": 5000,
+  "ccp_evaluation_count": 5000,
+  "component": "BASE",
+  "component_attempts": 0,
+  "effective_component_modifications": 0,
+  "no_eligible_candidate": 0,
+  "inference_seconds": 1.7068230473669246,
+  "feature_construction_seconds": 39.818085222213995,
+  "objective_evaluation_seconds": 27.178269082854968,
+  "ppo_update_seconds": 0.0,
+  "other_optimisation_seconds": 15.12151565757813,
+  "optimisation_seconds": 83.82469301001402,
+  "stop_reason": "evaluation_cap",
+  "evaluation_budget": 5000,
+  "generations_completed": 22,
+  "final_front_size": 24,
+  "final_hypervolume": 0.9859532264540347,
+  "final_hv_seconds": 0.000558309955522418,
+  "final_front_uncertainty": {
+    "candidate_count": 24,
+    "objectives": {
+      "cost": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 8074.939439180906,
+        "maximum_scenario_standard_deviation": 9612.030296364752
+      },
+      "emission": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 3158568.5793630276,
+        "maximum_scenario_standard_deviation": 3763424.3716665953
+      },
+      "makespan": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 45.264955014958396,
+        "maximum_scenario_standard_deviation": 48.88828139898062
+      }
+    }
+  },
+  "reward_total": 0.0,
+  "positive_reward_actions": 0,
+  "decision_counts": {
+    "model_choice": 0,
+    "single_candidate": 0,
+    "policy_choice": 0,
+    "no_candidate": 0
+  },
+  "ppo_updates": 0,
+  "ppo_updates_before_run": 0,
+  "ppo_updates_total": 0,
+  "selection": {
+    "I": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "C": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "M": {
+      "calls": 392,
+      "fallbacks": 111,
+      "switches": 281,
+      "unsupported": 0
+    }
+  },
+  "audit_evaluations": {
+    "I": 0,
+    "C": 0,
+    "M": 0
+  },
+  "audit_seconds_by_component": {
+    "I": 0.0,
+    "C": 0.0,
+    "M": 0.0
+  },
+  "audit_states": {
+    "I": 0,
+    "C": 0,
+    "M": 0
+  },
+  "audit_phase_counts": {
+    "I": [
+      0,
+      0,
+      0
+    ],
+    "C": [
+      0,
+      0,
+      0
+    ],
+    "M": [
+      0,
+      0,
+      0
+    ]
+  },
+  "audit_seconds": 0.0,
+  "cache_hits": 1157,
+  "peak_rss_native_units": 413088,
+  "milestone_hv": [
+    {
+      "evaluation": 5000,
+      "generation": 21,
+      "hv": 0.9859532264540347,
+      "definition": "read-only environmental selection over current population plus evaluated pending offspring"
+    }
+  ],
+  "final_feasible_fraction": 1.0,
+  "input_range_checks": {
+    "I": {
+      "values": 0,
+      "clipped": 0
+    },
+    "C": {
+      "values": 0,
+      "clipped": 0
+    },
+    "M": {
+      "values": 1448440,
+      "clipped": 2702
+    }
+  },
+  "evaluation_order_digest": "eb307daa7ad75d1f7b2a84ad70301115137743f2608367ccb67efeaa65b868e4",
+  "initial_evaluation_digest": "def566f64903352cd70cd9a82d71a6311673e8e8241abba8d88a34eba7afdc5a",
+  "hidden_candidate_objective_evaluations": 0,
+  "fixed_initial_slots_preserved": 0,
+  "progress_denominator": 50000,
+  "deferred_c_pairs": 0,
+  "instance": "joint-confirm-S8-001",
+  "configuration": "S8",
+  "instance_digest": "49cacd96e583d45b7d1504bbde837f622216a11c3a892eccd446a1f68ce596ec",
+  "seed": 993003,
+  "arm": "M_LEARN",
+  "phase": "evaluation",
+  "stochastic": false,
+  "plan_sha256": "a9867e8b673d1b73b0691e0812ead8225b86cfd8ee4fd931db025c76eb81e807",
+  "task_sha256": "2681abd3299cd0560fe2c8e6836729e39ff4864ce38d7b334b1dd45bb0180992",
+  "model_bundle_sha256": "2b3e17dd33f8e80977c2399c75815684f2be10bb46485f965a1ebcc898f8f874",
+  "trajectory_sha256": null,
+  "scenario_digest": "c6279cf0e9f910477b88c658f5c163533dae17bd7d458ee877aebe0d5d616045",
+  "final_front_raw": [
+    [
+      10343179.267172636,
+      10962843809.184797,
+      554.8795527349549
+    ],
+    [
+      9495108.002800254,
+      8986716386.667206,
+      574.2981697716212
+    ],
+    [
+      9384620.221219659,
+      8382989827.444606,
+      579.020560320622
+    ],
+    [
+      9330577.188680997,
+      8847031804.516672,
+      580.9126862664666
+    ],
+    [
+      9352575.90954179,
+      8578461276.212337,
+      580.9126862664666
+    ],
+    [
+      9428474.926974194,
+      8879127547.198458,
+      578.5175165732645
+    ],
+    [
+      9467090.044132464,
+      8779724241.222752,
+      578.9738755354086
+    ],
+    [
+      9332387.987702455,
+      7943841668.206069,
+      652.6478686740107
+    ],
+    [
+      9349431.507995296,
+      8784734349.447071,
+      579.6134891979581
+    ],
+    [
+      9378809.963742886,
+      8525250468.9653,
+      588.428617075002
+    ],
+    [
+      10178871.232907271,
+      10533185421.449202,
+      558.5388862710462
+    ],
+    [
+      9591875.717095038,
+      9596785565.547028,
+      562.9863657759923
+    ],
+    [
+      9929911.82493195,
+      10380990469.749596,
+      562.0267081963234
+    ],
+    [
+      9219656.100300308,
+      8262278734.686038,
+      604.8593414727852
+    ],
+    [
+      9445725.681573998,
+      9146798231.483562,
+      571.9137116540434
+    ],
+    [
+      9479109.660208385,
+      8977725620.98665,
+      575.1165738310393
+    ],
+    [
+      10577555.233958697,
+      11748540822.31384,
+      542.1321250384075
+    ],
+    [
+      9301762.150385655,
+      8160077273.96981,
+      610.9080302034628
+    ],
+    [
+      9296016.992001623,
+      8134792671.151209,
+      650.059121326142
+    ],
+    [
+      9630180.28280865,
+      9467809565.14252,
+      571.8919150949644
+    ],
+    [
+      9310403.474246114,
+      8054982778.084143,
+      650.059121326142
+    ],
+    [
+      9437777.410261696,
+      9180379189.37328,
+      573.619334608642
+    ],
+    [
+      10362076.15703261,
+      10997240488.36511,
+      543.7298693402098
+    ],
+    [
+      9185222.238867894,
+      8303772719.551595,
+      649.0357979492675
+    ]
+  ],
+  "final_solutions_sha256": "618bdc63111d205e7da1a51c35a9142d978883f667969e335f66eb8aefb4d72a",
+  "enabled_components": [
+    "M"
+  ],
+  "budget_fronts": [
+    {
+      "evaluation": 5000,
+      "actual_evaluations": 5000,
+      "hv": 0.9859532264540347,
+      "front_raw": [
+        [
+          10343179.267172636,
+          10962843809.184797,
+          554.8795527349549
+        ],
+        [
+          9495108.002800254,
+          8986716386.667206,
+          574.2981697716212
+        ],
+        [
+          9384620.221219659,
+          8382989827.444606,
+          579.020560320622
+        ],
+        [
+          9330577.188680997,
+          8847031804.516672,
+          580.9126862664666
+        ],
+        [
+          9352575.90954179,
+          8578461276.212337,
+          580.9126862664666
+        ],
+        [
+          9428474.926974194,
+          8879127547.198458,
+          578.5175165732645
+        ],
+        [
+          9467090.044132464,
+          8779724241.222752,
+          578.9738755354086
+        ],
+        [
+          9332387.987702455,
+          7943841668.206069,
+          652.6478686740107
+        ],
+        [
+          9349431.507995296,
+          8784734349.447071,
+          579.6134891979581
+        ],
+        [
+          9378809.963742886,
+          8525250468.9653,
+          588.428617075002
+        ],
+        [
+          10178871.232907271,
+          10533185421.449202,
+          558.5388862710462
+        ],
+        [
+          9591875.717095038,
+          9596785565.547028,
+          562.9863657759923
+        ],
+        [
+          9929911.82493195,
+          10380990469.749596,
+          562.0267081963234
+        ],
+        [
+          9219656.100300308,
+          8262278734.686038,
+          604.8593414727852
+        ],
+        [
+          9445725.681573998,
+          9146798231.483562,
+          571.9137116540434
+        ],
+        [
+          9479109.660208385,
+          8977725620.98665,
+          575.1165738310393
+        ],
+        [
+          10577555.233958697,
+          11748540822.31384,
+          542.1321250384075
+        ],
+        [
+          9301762.150385655,
+          8160077273.96981,
+          610.9080302034628
+        ],
+        [
+          9296016.992001623,
+          8134792671.151209,
+          650.059121326142
+        ],
+        [
+          9630180.28280865,
+          9467809565.14252,
+          571.8919150949644
+        ],
+        [
+          9310403.474246114,
+          8054982778.084143,
+          650.059121326142
+        ],
+        [
+          9437777.410261696,
+          9180379189.37328,
+          573.619334608642
+        ],
+        [
+          10362076.15703261,
+          10997240488.36511,
+          543.7298693402098
+        ],
+        [
+          9185222.238867894,
+          8303772719.551595,
+          649.0357979492675
+        ]
+      ],
+      "controller_seconds": 81.08114521298558,
+      "definition": "Only the final feasible nondominated decision front is used for reporting"
+    }
+  ],
+  "hostname": "lnx-grid-41.lunet.lboro.ac.uk",
+  "worker_wall_seconds": 83.84246914397227,
+  "environment": {
+    "python": "3.10.9",
+    "numpy": "1.23.5",
+    "torch": "1.12.1",
+    "cpu_count": 8,
+    "load_average": [
+      1.16552734375,
+      1.09521484375,
+      1.03662109375
+    ],
+    "nice": 10,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "alpha": 0.8,
+  "commit": "f370f285add8f493b3e152ae36ce9e69c426a269",
+  "network": "expanded",
+  "eligibility": {
+    "I": {
+      "calls": 0,
+      "eligible": 0,
+      "switches": 0
+    },
+    "C": {
+      "calls": 0,
+      "eligible": 0,
+      "switches": 0
+    },
+    "M": {
+      "calls": 392,
+      "eligible": 392,
+      "switches": 281
+    }
+  },
+  "random_selection": null,
+  "zero_disabled_components": null,
+  "peak_memory_mib": 403.40625
+}

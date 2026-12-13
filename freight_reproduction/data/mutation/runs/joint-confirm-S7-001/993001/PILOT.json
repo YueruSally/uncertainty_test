@@ -1,0 +1,8 @@
+{
+  "first_M_generation": 10,
+  "name": "joint-confirm-S7-001",
+  "seed": 993001,
+  "record_sha256": "ab5e856c08f4aa71cb3ebee91ab938b78c85c5838c4710a1dff956427cfcc7d9",
+  "front_sha256": "41a948c059a78595ce6c72e3049018faf91bd5229a9508d5ce9338b5e427e305",
+  "model_sha256": "2b3e17dd33f8e80977c2399c75815684f2be10bb46485f965a1ebcc898f8f874"
+}

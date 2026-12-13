@@ -1,0 +1,1847 @@
+{
+  "settings": {
+    "protocol": "alpha08-single-supervision-v1",
+    "baseline_commit": "909315deea0f071cf4a9de1e0e921364519ee53e",
+    "configurations": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "train_per_configuration": 6,
+    "validation_per_configuration": 2,
+    "population": 250,
+    "budget": 50000,
+    "progress_denominator": 50000,
+    "scenario_count": 100,
+    "confidence": 0.8,
+    "pool_size": 8,
+    "extra_label_budget_per_component_instance": 384,
+    "states": {
+      "I": 48,
+      "C": 24,
+      "M": 48
+    },
+    "m_start_generation": 10,
+    "epochs": 30,
+    "batch_size": 64,
+    "width": 16,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "training_seeds": [
+      991001
+    ],
+    "checkpoint_epochs": [
+      10,
+      20,
+      30
+    ],
+    "gate_lambda": [
+      0.0
+    ],
+    "gate_threshold_scaled": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "checkpoint_rule": "one shared epoch; per-component validation-only gate; task-normalized gain averaged equally across components and configurations; ties fewer switches then earlier epoch",
+    "milestones": [
+      400,
+      1000,
+      5000,
+      20000,
+      50000
+    ],
+    "workers": 2,
+    "task_timeout_seconds": 14400,
+    "invocation_seconds": 604800,
+    "max_stalled_generations": 20,
+    "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+    "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
+    "ppo": false,
+    "independent_oos": false,
+    "final_test_opened": false,
+    "baseline_file_sha256": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+    "evaluation_cache": "reuse unchanged inherited individual when exact chromosome/scenario key is still valid; new constructed solutions are charged, even if an earlier unrelated individual had the same chromosome",
+    "training_balance": "each gradient update equally averages 3 components x 9 configurations; same batch-count per minibatch",
+    "loss": "legal-pair magnitude-weighted softplus ranking; no regression term",
+    "scope": "shared supervision only; terminal joint PPO follows a separate stage",
+    "maximum_full_collection_search_evaluations": 3618000,
+    "maximum_extra_label_evaluations": 82944,
+    "historical_feedback_role": "quick pretraining diagnostic only; full model refits scaling and trains fresh using full-budget data",
+    "initialization": "preserve Base capacity and greedy seed slots; Directed/K8 only on remaining random slots",
+    "cm_collection": "one Base trajectory shared by C and M per instance; private audit randomness; rule candidate included"
+  },
+  "files": {
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/PLAN.json": "4591925b5628bf8f707ca45664e24e7e1583ad003534daeffb7ff87d3f615e59",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/reevaluate08.py": "384eebb97119eb0ce609da11d1c3913e5ff4d340fd15049956ab939e269b0b6b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/common08.py": "9bd39e649744076c5712ec04c7bc88f3ba6c33faaa6a3ada0891c2180f2181fc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/run.py": "1029797f65593e0cbf47adf827a3364b2aa8e6f821af5c706332e0bb3cc90654",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/stages08.py": "423f3fa142540a75d4e1771ac9e79a9c0445475605a26581fdb243d8fd31c66a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/experiment08.py": "6f2722494f9151eb767305d060e1ad8a2e8e895a9a071cb65e97bce3db68bdc0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/launch.sh": "43f35003d3b31a488990fe823a976e9d427df7b42b6509e822246d6075db3101",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/alpha08_main_v1/worker08.py": "4ffed4cbf3ddfdf9b1f89f8e9799c67105e74567695acdf25ef7bd3a09fff1d7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/experiment.py": "9b61d6bd714d887dcd91093845f1e71659cb5c0a8650f50e330f897de259316f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/network.py": "585bf2727b91348ba1c6f766dcee027113b8e5c99f3ef154a9dd9b10470cfabe",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/initialization.py": "4fb044f49dc5d7df98fedc04251d4c457b9d4f5938e93a825d5b10a90faa8b97",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/crossover.py": "abb95dce9415fc41d0f41b0cdbbf05d42d4a8a795aa0ececb829bc8eb966239e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/baseline_uncertainty.py": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/combined.py": "a0b19cd62abaab04572792e7ec087ca0284c7ac61bd58853eb6043ded64a7264",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/mutation.py": "f155d4b2b25043457991a5bae51f6c3d27bb93dac41b13bd7b568492d1d8a685",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/run_ev_ccp_oos_pilot.py": "d1ed16c8c26af7fb5f39f35eb5e4b7090b75fa6d28855e5b6df7b9f3c91f317a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_mutation.py": "377095535fddcae696e7ed59c9a8225f1185bd496f3a09a1d1649b84970093ab",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/m_candidate_information.py": "e394e5cb491be88249610f85a29a5dddf4b04de50f568bb130978a123b474e12",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/runtime_common.py": "4e27b17c8b13b6acb9756c9fc6e617495399d83f32f42ba1e74e94dbfe60b12d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/formal_inputs.py": "07017c56df923642eec78bd299bd8d3339269644619b8156a215d65e3e94681d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/learning_mutation.py": "5ae7a47947bf1557be1bd0dc761413c67272aaee8e4e860c3e07baaf5d71c259",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/formal_oos.py": "3eb323d2f0cd96c6c5e42f0b02cccc940da5372109fb80dd9186f6572e2c3794",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_policy.py": "5073e3f90ab1a6081fe6cb0c73250e19b8f4d44af8462289c9d5ced670872b53",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/i_k8_surrogate.py": "658bfb21cc6466a696fbb69e6f9f51ea5bb832b307a2799314ba96a17f4ab0ad",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/run_ccp_candidate_pool.py": "e3122212e2b536a3d7de06f328cff63db2d4d8135e6121fe7b1067f00080b0ec",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/m_operator_closed_loop.py": "3a8d93d6d6c69a551760debfed2b8fe7b382b4199d2b909ba2597fb9fede7b44",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_features.py": "7bddcb7b0276399489db264f014f97291ed61826b7b7a3a121f2a649f5f5e4e4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_logging.py": "a77064da32588df2f6af9eea19315a56a5252a369cc99977dd880f113ed11b89",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/m_operator_fixed_mix.py": "36635d5dfab028345e73a17030d9527d168c63023e8892dd92bbf71d848ee56e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_catalog.py": "f6de3651d379fe38ac25270c3897aef18c7a8102e2514b6c604adcf7f4f0d532",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/controller.py": "5bab5f6a71b97b85751a81b62720318086572c21af99b30449db475158b598d3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/v2_controls.py": "a1b7aef1c0f24b027e4c436f3ce10747da130b7c28078718aa71c46eef4a8d9c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/graph_features.py": "72f7ca20688dd73b4617cded8ee9871318d42e26ff7ff9e8e665a67bb2ecb757",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/comparison_controllers.py": "22ad85618aa43893ebe9d2c05ef10bd8ddd4a09a442cef6da02191c29a3989c2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_observations.py": "9899a78a58bf95357914b1a9ecde2fb6734cba18c344f868f884b69815fca872",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/__init__.py": "afd2aacdb022f7ded40611fdb8a777bdc29b330a61c7aeb6756f3f809dfc2837",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover.py": "242359edc3bf3875b219424d7a61fbd4d0438bd9aaebbeb999a7a8e2b3eb5511",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule.py": "a828bd78612cb1729e881c1564f9c869cde7674797c1fab3d65cdd696fe90179",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_observations.py": "d96f0c667b694dbdfe6124f4eaacbcfb2c434a49815d758fbdac19bdb21c006e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/archive.py": "1989ea8a04e5dd422ea250bf243e3f9d65dcfabc3c2a87f0b7c4bdd096218087",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_controller.py": "7d1cf954408fbd5134ba26135b88f9d8d9855f8b4e21cb18aeddcff25a1c1e0e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/config.py": "226ca3299086d0b08bb059491e2319c660668c377b48f73577779b7d4eb572d2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/crossover_rule.py": "f5911fe81b9c975dfd6fa5c784e466b77f83fde9c930dfd05bd9d54b6c413aeb",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_controller.py": "833b640eb7f5c8dbae9cfe4321ae98795d361867b5f695550319cf4423df8bb5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/observations.py": "0eba59ba14a510029e2c3c8f27b3d2446bab60ea72f1924c13cdcddb4fee054b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/initialization_rule_features.py": "b8f71b9aaba6674353ba407a99ea343838fc14a0bd818236fb5a2bc11144a086",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/instance_catalog.py": "afffff3b69590d3e8da27dd7e580de58ce3749c422215e29ec3d74df7459ba0e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/episode.py": "db9b1dc9f442d2379f37e9ba348893854775f4943e2ccdf4855e0c6253c1d448",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/transformer_ppo/audit_sampling.py": "ba1ed7d7e729c6a32949d6e78fb2ee203d94adc8fef001b92834b790f3ccb699",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/data/border_crossing_events.csv": "ba7c802ceacd2d37c9be722cfa49d0bb6b57d63a895fb7e6905de6e5fbc7ea8c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/common.py": "0cf59111ef8b7fdf4f55c5c88a1b8b8a8853a120af72a38dd6e74d6cff063aae",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/controller.py": "edc953aefb606eb8537a16efaadda122edbb5ab35fb2f999dde392caf2640ab7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/report.py": "93f68ac905d34754932ea2c5115d17080731e852a3065a87b3c03680595bbd08",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/checks.py": "afb9cde57d68749f90db3870cd53c76ba74ff7238ab00f66142cfcd75477a626",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/learning.py": "914f6aec05a5951ea5aa09edfa73bfed6d248905fb293644f5c868f35526a10d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/protocol.json": "6910e7903f512940bc0a375fe12e965564ede7223a83b7ba7ab8be34d456cb04",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/run.py": "1ca6e06436ed6edb2d97094fc18a6c95a808cf8cb988aa8636429dba112fc5c5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/worker.py": "fea3e49d48dc680b4ee0c7ff19ba0d65e2b9774f3fce255e48018e82e1534305",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/run.sh": "1a4dbf1e256c420c47bd2272b382872815dd962664dc27dcfaf77d3dce2243a4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_screen_b20_v1/instances.py": "b82eec0271ea9d5d2b04cfb595c661032ed5ba32aa0fe4c19ec55e565180595b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/training.py": "26c1884c89771390f6082e6761503f68e2fa87185e0ceda778dd7c550e8c917b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/checks.py": "5c83ec44cf6ef63ab3377a8c699ada9a481d87cabd5f6d9a190d565de149bbc3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/protocol.json": "1c90e4522ae0e0883dbc362c816e4d15cd0b50e94535c3ff21d03dc7370e7ae3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/data.py": "117aca70596238a46d4bbe80b858bb7b2ff8185998e57d3959cc675b6a1a52d2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/run.py": "a0dc383116d7c9d9b5cdbebcdd1dcaacc69544dbf9716f0ca56c8db66580dc4b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/run.sh": "03526de0e507866a87a1348a1097dd5a1ce5785f26ca679ce7c91e28bfa9aaf6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/collection.py": "9596c9dc32dc2372aaf7fdbf6966296ab928b921b53eb3f55a18293a1eca0462",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/shared.py": "7822d1b97b2a270309d940456740f257e0cf36c4f1482367e2692a4322d254f2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/bootstrap.py": "e1277985451db83ed3348b0ea9f56a60e49750427117a1b5a13a1487f3cbee94",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/checks.py": "c57f64e5a71ca5c6e344af00c1e318dfebaba07a5bb1ae6f489eea398eabd7d5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/protocol.json": "891a3982fe26c6b31b00ad880d5062f78020926d1cad0e7270c2972262c1b837",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/run.py": "c1dac8f3cdfa0c2634cb1ca0e75f4b1ef932910d7fb0a4d525811d2ebf8b005e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/run.sh": "e3e03b9803bb56504364c5205e2251a3815e9e46a8056a7ba1ce92b920a851a4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/search.py": "2adb661b2226661266e3f566863954b3ce4e5527efc7a2d59fe846cc1d709883",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/reporting.py": "7767eea325f5fbc2c32037a6fbe57c04db3e7e5d974861e96da0b0f51e90de83",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/policy.py": "bbea6da588a6cca0259d6cf424d6172ac49c0d960b312dd8ed4e885f3fe7a352",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/prepare.py": "f94ee4bbf665116f95b7fed82cd83d1aa8415756bbfefdaa6ce679c82ae3bfbf",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/bridge.py": "ce9d0e3bf20f87b2a91a33ccf4ac63981a3975d245310613a4e70aa08771ba2f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/checks.py": "5817fa82904da64787de3ac33c47e05f3ca09226003d32cc378eb9bd90656fa4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/protocol.json": "7b7fe38351496c8831c1b0d62fd9a098bb67417d551a4b7079c03e4fbba4e593",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/run.py": "9e2f3eec105aa99b6899a28b4c656743948d5d254cd26636a125669f28bae954",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/reporting_b5000.py": "8f29b978cf9b34adeb455d3edc0f3c36452e3a0cbaf8ae86e6279100e7a96ca1",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/run.sh": "6574856924d3b7ba6b2f1cf55a0dfb87b82be00e62a59515cdb98742a83be47a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/search_b5000.py": "2d2e23965802695f469706b8ca15807101b315ee761b935f842dfdb193e7ea36",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_pilot_v2/checks.py": "e4d78a6a1340abfbc8a21db5b3521a75853ddc15196cccd0f5455c18ed038bd7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_pilot_v2/protocol.json": "3d6fe227e08e7d31a52b9cf6030adb5b87dd4710b8e2e10187a66a493ca13a05",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_pilot_v2/run.py": "c6192a1777cc59c2e822db3fd1e3dfb7add29056fcdd208fed4fffa8532d4d4c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_pilot_v2/run.sh": "6a4b8880f7b92a27f42ab6adf82501616948906d65f680ea8f1c406d5ba8ee88",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_pilot_v2/policy_pilot.py": "c5bb2778dd5b1b05e67f612ac421095d222e82a9c1d72149878c4a57a43fefa4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/single_ppo_s0_s8_b5000_v1/protocol.json": "7b51af2de85d1a96d009bb57a0a26b368f22de40af273ebc42e007b5fe2707ea",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/single_ppo_s0_s8_b5000_v1/run.py": "e62d9d87da65d8e681ba6caf096de43a4b7a0606a29968eb41b1b81f548bf584",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/single_ppo_s0_s8_b5000_v1/run.sh": "95ca7165cf026ee60ff9da8e3c8d7f75a5d469d5a6a94784726741d5db9358c7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_screen27_v1/checks.py": "050d9728f0510de15de9e92940621d09f5a5e110fbda343ebe913d8367f61005",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_screen27_v1/run.py": "84467ad79264e5175e6057d55e670f53f9bffb6925844e644cfc05f0e19ed291",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_screen27_v1/run.sh": "875de438566d7ddd7eb6930ec196e00b336c6fb97d7b91aba201fd8dac347c6e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_base_report_v1/checks.py": "2f9c1886c84764897143cd9716c32d947049939b86955964da9c6b7d10801a90",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_base_report_v1/run.py": "d3e94998b7ed372059fb5737a20d22c1f919f10251d44f7b27b393a72ce756fc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/ppo_joint_b5000_base_report_v1/run.sh": "0a2568964ea681e00f8c0ecd38d7a7c427cdfa8f89aa3a3d29dcf16ae911b502",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/hv_joint_b5000_union_v1/checks.py": "77587ce10350c0c7238399e6b978e84cc7e0535875eef150e2ffbedc366a5da6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/hv_joint_b5000_union_v1/recompute.py": "35bc364688c91bae0985cab5869d95d1bd08e992d6a1059939a518ceb41aec1a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/shared_sl_ablations_b5000_v2/run.py": "79fef5b687a9e85366d8aa6ef0a06a8b61bb08cc9dda5e87363a6165dbf2d4e9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/shared_sl_ablations_b5000_v2/run.sh": "23c79a49d84a00b2faf06408bac9fd9713cae053095f45c1c115904d8d43de11",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/shared_sl_ablations_b5000_v2/policy_v2.py": "c601b44ae61bd4c0742797ab279caef4ecfb37cfe934ae09b8c4743e40471056",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/shared_sl_ablations_b5000_v2/statistics_v2.py": "ecb70ac845740f17a2170eaa4bb38b6f365082694ed9d807f7339535d9a8e3cd",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/reports.py": "5bf19d5f53f3937e35ad4a1be585bc1b2e7fc6bb7a7fc823f0a170e22d3e95c2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/run.py": "80ccbae6f31943e0999831fe1c0038e15ccf6371833b0745bb851311d4fbc714",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/run.sh": "fd069e14b32ad5c2b208b09de86e2e9eee1d8d4b54ea314b8cdf62a01173b8e0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/inputs.py": "5406ae4c43ca4c5b6d3532d6076e265d9ee8126d5ac086fd3d664fcd4c861711",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/assets/small_aligned.xlsx": "eddaa07c8d81a9791b20a13352aa1228d57f52e5aa11f24c651243aa80e6225b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/assets/ALIGNMENT.json": "a9d169aa9a2dd88514646f2e3da96855f61612709bf069ce75e2bcb3e2527c15",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/assets/original_small.xlsx": "78f930dbfe086f74cd23618f350fb8d0ea203895d81a596a3f8708f895570fa2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/common.py": "9a714866be5253bf54a7c90fb439f34fdb81e6ade08e61b34cc6c8140bdba6ee",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/report.py": "18fd2b73099585a45e674bbb96b8f14a5967b76860641b2465c4a328e640f010",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/run.py": "fb10f7c5b7225a35ea16487eadcb1a636b1f548d469be859f785c2e281da0bf9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/run.sh": "068bbed35786a2524452b98150f9561b0fbd99243e16b1815c6944b2f17ecf99",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/sources.py": "2b34ccbd4ca656a393a1052398b6455c24bd9df3c2e61cb67109eac14b81cbe8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/evaluate.py": "4b74c52374ffb550142f9825bca60b0fba8a8cd7899da2f741eb0b66091723b9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/final_front_oos_hv_v1/full_reports.py": "f3c1d9a6adcf92be2f2ef49dd8103794af0677a5ec552b98ede4c2ca1944f003",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/final_front_oos_hv_v1/run.py": "2efb3d68b4daf85f5f2364e19f48fc88c1262adf9fc3ebba905197cf5f8d27c0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/final_front_oos_hv_v1/full.py": "bf5d7e3bb93b743c145970cbea1f12fe1b942c4350415fd5bdd4c3a99c674a84",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/final_front_oos_hv_v1/inventory.py": "304dbe64b49bdf3be44f4d2921b25b57a40155d666ff6924ae707bb53c112838",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/final_front_oos_hv_v1/full_io.py": "7a58c40c1d1f5500f1c17a8cf0750628418b8ac558c8a1f21bd4fca2c9d11c92",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/assets/data/data_expanded.xlsx": "62515c3bb4aca8b88fd1bd287ef8eb804494dfff23d04f4e798efecab09d4b83",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/assets/reward_normalization.json": "de73404449c2b612609ad5248f815793f99b676e4260e2068ae403f043addbcd",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-001/COLLECT_I/DATA.json": "8835bafef021e0be6b03b00f82b09d16a3a1995a8ea794cd4480f9fc7a4e656b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-001/COLLECT_I/RUN_COMPLETE.json": "ad107a063c65c1ebc183064218f09d81a90211ec3b860411a96b8b6c5ae4af94",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-001/COLLECT_CM/DATA.json": "023d6242288fcfda769086fdaf6bad42a79fd359501f56a1344e92eeb7da2a09",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-001/COLLECT_CM/RUN_COMPLETE.json": "f1938c21b6a53d71f934ac1256edde8a86d24ba467d338feb4f63f9d9b9aef45",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-002/COLLECT_I/DATA.json": "2f08281e13ca0e2af458d865ef5283348fec92c7e0f4f9847b063b15ac411db6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-002/COLLECT_I/RUN_COMPLETE.json": "7e4c118251031e8f838b83e8e767a89275d67b20d19560899c985064b31a561e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-002/COLLECT_CM/DATA.json": "3e231256027af0569f4db4d86f9da7de021f238b446a25c807dd74c02792be2c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-002/COLLECT_CM/RUN_COMPLETE.json": "726a238dbb2290ece0e633bde6517aff3cee00efc37bb99a143a71c29ff9697b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-003/COLLECT_I/DATA.json": "9f30e19f6228c6ae8bf5a9c7a9def4c96a7496d9fe3eedba562eec095036af9c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-003/COLLECT_I/RUN_COMPLETE.json": "62d8718ea5a62a377465cf4b0ee347bdd143546a5cc7703d36d0730ea564bf4a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-003/COLLECT_CM/DATA.json": "ed59dd5aaf8f60edea7560327fdcbd92ef292b86d685ee5873a7c746025cca97",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-003/COLLECT_CM/RUN_COMPLETE.json": "1722efb77529185e9c77687ce822fae2729cb1275b0cf42ecfdc2caa5cb0b031",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-004/COLLECT_I/DATA.json": "c0c8f0b8a0d1eff5afd2698af219cf2069926ce75a4d50a5ee4ebd8fa6520290",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-004/COLLECT_I/RUN_COMPLETE.json": "11ed4b24c48d6a8e5cc3a60e7fdf06d60bb5fdc74471027694c188e20f9e2084",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-004/COLLECT_CM/DATA.json": "298606dee7a540d3240140ec40a8f9dfc23dc39233db6b69431567a4b151e2cb",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-004/COLLECT_CM/RUN_COMPLETE.json": "9b67db10378fea053f1f3490bd9655179e37df27415a010cac96b46346568e0c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-005/COLLECT_I/DATA.json": "bb4b6f65cb90f821aa2beb2449e4f8e6872b65db4a4496479bdcacef02a013c5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-005/COLLECT_I/RUN_COMPLETE.json": "42b47eeba374dc1ab55fea23f732355dae78227d7f3c7dd578047c981f474113",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-005/COLLECT_CM/DATA.json": "f6f3a30161f56a7e3ac0c0e8135faa6379a3c2baf743a2b52d2aafc6bab2b629",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-005/COLLECT_CM/RUN_COMPLETE.json": "ae7ba263e5a28c5b7281c03954600ca0748b9032191bfb80d353239bedcb68dc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-006/COLLECT_I/DATA.json": "097d2e52ebc8487b14ecd4bbdf5c75c0ad46215262e916895481df2501d35bfb",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-006/COLLECT_I/RUN_COMPLETE.json": "cce061eb90430b86f59ea6eef23dbd3f22e524cd380428e8143dd17038ba06ac",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-006/COLLECT_CM/DATA.json": "89f6c381c3ff4542e053310ccdac92e565c2b16ee20d60710bac8ffa9bc14f48",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S0-006/COLLECT_CM/RUN_COMPLETE.json": "80589bf439ade9f142d1b3b1cd71b22cd056cd36d2d680c5d4ba99732e48a750",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-001/COLLECT_I/DATA.json": "b8bcf85aba745dd77fdf6a769b4cf734811e1e6f4e01408f42f35537695d168a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-001/COLLECT_I/RUN_COMPLETE.json": "da5b47c37fbb44af8f66ba3e105dbf6fbec010399c905eedbaefa96b2b26dfa9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-001/COLLECT_CM/DATA.json": "6a9e5da310a92a873edfe049e51d25dd5f0f19b5f1d8ec3a3ee3b169f5b91366",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-001/COLLECT_CM/RUN_COMPLETE.json": "9221080f38d938c846eafbc59df049102f714f57df046f7bc981e0985000f459",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-002/COLLECT_I/DATA.json": "b70b939ce6d6292d88d0f6884c0d737555f354d153acc46ad9950457250ade8a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-002/COLLECT_I/RUN_COMPLETE.json": "a13f88a3da68372bdf7b7bc9c5e8a22ca8bbd1311b83163cdfbeaf0c2f47e315",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-002/COLLECT_CM/DATA.json": "90e9c3c7d252b0ef23428323062ea92506f444640db4477b829f5a63c98ee7d0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S0-002/COLLECT_CM/RUN_COMPLETE.json": "b8a71534ddddf2da4779ca41bd1a670d8dcd625e32c26046123046a63c39b8ee",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-001/COLLECT_I/DATA.json": "fe660a55ab8e68b378401bf63840aa669a991c4574f4918d59b36756e72f27cb",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-001/COLLECT_I/RUN_COMPLETE.json": "4b79fb92530baa8fbed5b979d30a01837d47be72a19f14e51763d95529ef1de2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-001/COLLECT_CM/DATA.json": "fe9b980c45039e34091e28780836ca5bdcdf16495b63e8056bd10f406b56c6d7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-001/COLLECT_CM/RUN_COMPLETE.json": "73dca8628c2ad7ead3875a9cec57f7a757c2bdcfc12f1945a45f0930062f6ace",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-002/COLLECT_I/DATA.json": "c373ed6756a4ce2e7b5a2cc13880e43408b3731417fea0616fee1fe16a44c923",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-002/COLLECT_I/RUN_COMPLETE.json": "00304c42fcf86003279c96aa8bf8b550b4fab2b709784c223637259edfd2f891",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-002/COLLECT_CM/DATA.json": "bf2e68cb7ecf6aa46a7b867d48b9229d22721aa69fcc5b861933696b0d210dc8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-002/COLLECT_CM/RUN_COMPLETE.json": "37946a55ebea59605663c790c4554c23da1c98d16ec615200cb157e72cbef705",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-003/COLLECT_I/DATA.json": "1a5934ce5ab74ee6c5229611d847bbfad14eba2b301c7c46cfb87633cd10f6b9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-003/COLLECT_I/RUN_COMPLETE.json": "b4e3ac1988034f88672344a45a19b6d084cc4ddd784499beb687414f9f797ee3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-003/COLLECT_CM/DATA.json": "bf1d50b3334d459cb921389800e8db290409ce062f5c8acde68228959f516c9a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-003/COLLECT_CM/RUN_COMPLETE.json": "bce5cf95b3187366cb3773c01a9be1737787843d770d91497cd9519a7b6e0753",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-004/COLLECT_I/DATA.json": "64dfc2892c15b60c18f267540adcb8dc13b2e285dcb6a2a9c9290402c775b3aa",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-004/COLLECT_I/RUN_COMPLETE.json": "e5506a375df500565e998b4319c8bfbb4b3e67415efc4cf5aad102ca1ed68d86",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-004/COLLECT_CM/DATA.json": "03f1fc9bf85a1b53dbc959e227835fa5c16113f869528abf38b8ba50b9fe77a7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-004/COLLECT_CM/RUN_COMPLETE.json": "aeb4a50858d9d5b487a519cd19e967aefa2f60d1470b8b56e8b83ac15bea0e06",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-005/COLLECT_I/DATA.json": "58c9dd090a91cac421e1f67a4d9ed435ec393308fd3983adee9f31b09b634098",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-005/COLLECT_I/RUN_COMPLETE.json": "abb2b265520876d0b0d3fdd4201cedfdbdcbee32534c721d722c136a6e6a3fb6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-005/COLLECT_CM/DATA.json": "4311cbc263d0ee035f011960350916a1770e3a8beebf6785cb4d5a3b8c340735",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-005/COLLECT_CM/RUN_COMPLETE.json": "4e1e7726755554c5be771d707ecae41a42754199f8b93ce5d1426b5c832c16ea",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-006/COLLECT_I/DATA.json": "9cd1dc9c032d89343a7a83c01c0d0571e0c149c46c078adf5db55f7e7a0ec65d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-006/COLLECT_I/RUN_COMPLETE.json": "07818bebc46ff3bb3e7dfe8e97be60c00aca6d5d143649a05c9607bbd1092220",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-006/COLLECT_CM/DATA.json": "f0987812f41c801585757a2be3b1408d8665c9003df2d6f4d91294234b786cc8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S1-006/COLLECT_CM/RUN_COMPLETE.json": "4641d5dd56f177944509361a427a941b08d0775d9a335dc424c90c20cdd991e6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-001/COLLECT_I/DATA.json": "b81857c90623336b0d617da2773363f36b2fa313610a5bcd7887f996965e152b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-001/COLLECT_I/RUN_COMPLETE.json": "b9871b4f95866e988a1a97668defcf442bc9ca6f8211e479bb3bae37fe29e422",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-001/COLLECT_CM/DATA.json": "1a86501f519f4f340447d20551fe7477c007505fc732a2b7a93ef325cbb2e742",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-001/COLLECT_CM/RUN_COMPLETE.json": "ed2e6549067badea353939cdf32aac7b8845f04081c1f43468809f0a63f8116e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-002/COLLECT_I/DATA.json": "b4df9ee34a36fa8664b9a5df1a9ecf9d58970da52a9877047d552f81e88456af",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-002/COLLECT_I/RUN_COMPLETE.json": "6884b59cdb0fc781677771731eff1eb64cf486917833a98c1ef71215fee9f799",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-002/COLLECT_CM/DATA.json": "298454b85f2f950207823cdbb7096ca4fbe39157835a6d79cdeb6561c5ee77e8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S1-002/COLLECT_CM/RUN_COMPLETE.json": "81274cd89f70d3b153da223eb06460978eae4b86e5731a71a1231b0586716ffa",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-001/COLLECT_I/DATA.json": "c53b1153ff412ea12e1d1cbf409af26717f5e2d472e3cefabe8ed2b984c63a57",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-001/COLLECT_I/RUN_COMPLETE.json": "0a3310d2bfc9b57bddd239904ecf8057bb15473e5cf6706a3b7a1de4a6f91384",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-001/COLLECT_CM/DATA.json": "5d5672a08268934251d5d27e8bdbc01e9457a78b5cbbb2a040b3f31d8bdb437c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-001/COLLECT_CM/RUN_COMPLETE.json": "592ffbf64a6c0a75ec6e03e4475e8544e3da4b6e7e8aa5fbff9c66741232e74f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-002/COLLECT_I/DATA.json": "68b74135fc198a5d28a751e0dbd6538061e1ba69ce63fa9f24ae38f95b79ae49",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-002/COLLECT_I/RUN_COMPLETE.json": "aa167c11efcbf4b8337c0544a40bde7faa1494939abf8bbd8a3b9ef36dea3a38",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-002/COLLECT_CM/DATA.json": "557e936438ec3629bea28540aeaa63fe49a75b421c4176bf5e01afff618c5159",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-002/COLLECT_CM/RUN_COMPLETE.json": "3b7cd5486cd61e1c26c0a012404b9cbd7e505f54d1c9fae1be4347daeef8d6b8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-003/COLLECT_I/DATA.json": "fd21fc2d09b3848c5666d41783fc46334d9de6fb457ccec7a630faa74b8a6f73",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-003/COLLECT_I/RUN_COMPLETE.json": "051f0f10c71f4863ac6972457cd014046b0fd5f38ea8390d52e5bbce7f3405ab",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-003/COLLECT_CM/DATA.json": "acd3520a991be6e88412a6fd425ed5a0c928e71e22b8b9fd39e2b8dd5e011d20",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-003/COLLECT_CM/RUN_COMPLETE.json": "d7ea0f5a404bc8d2007a5f677a2c7584b535e2c8840e6f2a6e154a8860caf88b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-004/COLLECT_I/DATA.json": "f7a932a124819221c33e579fdcf4b1e3a1379e605cbec27d6426457e987d60ef",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-004/COLLECT_I/RUN_COMPLETE.json": "9403175bfa88348d3e7b376cbeebfd97da1db2ed6a97556d4789595e832b9d95",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-004/COLLECT_CM/DATA.json": "d68ebeaaab1a7c7cd849bb176d51a49d910a73449c426ae1530f985f0557e54a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-004/COLLECT_CM/RUN_COMPLETE.json": "a063bbfc6ec24c164603f69dc9c918a70b059a283e622abe59c962dd3fd56dac",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-005/COLLECT_I/DATA.json": "bc149b2a0fd73bf595a1cd24d9f65d5844940bbcb291b30302b997d20c3f7c98",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-005/COLLECT_I/RUN_COMPLETE.json": "9666dc3ac4bd8f6272dc2cf3d0a5aea9c47956dfbbe0b3f18f1fbdfba7d60ef7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-005/COLLECT_CM/DATA.json": "f8197b1c03ade29d3de04634df86440af66c9b200e7a73a88d44cda7f3f9dbcb",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-005/COLLECT_CM/RUN_COMPLETE.json": "d4aa0caa0d14f4f06eb26a84f14c1714694a91b55ab6cfeab65beebe2fb1ca61",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-006/COLLECT_I/DATA.json": "ecdce13e87aa90a435146922abf31db709cd5d0f172bfa19cd15c445b1a6a2da",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-006/COLLECT_I/RUN_COMPLETE.json": "892a516a17ed1cf968b1cad981765d47d71d4a38a8b099f9874bbbbf5d2a8d7f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-006/COLLECT_CM/DATA.json": "6919431158c0f01cadf0a9c33f21ae3329983de754fb6128a05aa635e637aaa1",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S2-006/COLLECT_CM/RUN_COMPLETE.json": "fd2fa22df42f6c06e436833177b3afdae2c7a4ba6559de7889209b9f96dc0448",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-001/COLLECT_I/DATA.json": "3ddbac575387d2b503145c768d3b8d3d1515365299834a68dfa2b224cd1dd8c2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-001/COLLECT_I/RUN_COMPLETE.json": "02c41e90f6b34183ea46b2d00c0be2471989012274e8c99336cac6eecd414ac3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-001/COLLECT_CM/DATA.json": "1a1b8c8f02d60f215550a2cbc3f289032aad39b8a360fa25aae8a0690c98a060",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-001/COLLECT_CM/RUN_COMPLETE.json": "62597baad13a91c53be6aeb6b024d7dd5096c8f13edb499f5ef75e49d21ba79b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-002/COLLECT_I/DATA.json": "88ab17aa588ad1c36922c7f498bbf1293e4d91589ca544c18193dbb5b2e2ad1b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-002/COLLECT_I/RUN_COMPLETE.json": "2ff1bd4a30919a3b5f1639291f3b1b5fbdba7b7d5425dcbabf30275caa055f01",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-002/COLLECT_CM/DATA.json": "9eabf0b2ff01c12899e0e82e44f4e0c61c105592fde15c983726a1606cdef1db",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S2-002/COLLECT_CM/RUN_COMPLETE.json": "458ab9c8704747fee46f6a7fa0f6b6ebcfa43580abd78499d3ffdbf5b42ae93d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-001/COLLECT_I/DATA.json": "8b6ce31e4cfe0264df6561d501da83de14491605ad2f6b4a1e0c80ab25f31bbc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-001/COLLECT_I/RUN_COMPLETE.json": "2bdf52aeaaa9ebb443ae554f9828a81abf572edc4346772b1829ac4274b6c07b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-001/COLLECT_CM/DATA.json": "74a517ac977491ddd587fed30c886071bc0242b28bc243dd48fe80d896f545ac",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-001/COLLECT_CM/RUN_COMPLETE.json": "0838cc24fc49fe892f68bfc237f68b52f90d69be21a20272ff66db34a03a52f3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-002/COLLECT_I/DATA.json": "0fd1105e25c20026946a685d328cd674a66a216ab1334891307e6291b68300f1",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-002/COLLECT_I/RUN_COMPLETE.json": "34cc66333cd3bac67d842ddbec1dad7daed51ca5b3239b4ad1f23d654803b420",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-002/COLLECT_CM/DATA.json": "abac3f583bc8ccf887be475e8a496113fed1a85324df8d97b797a5e41a941a7c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-002/COLLECT_CM/RUN_COMPLETE.json": "0b10e728872d3ac368746f41b3398044c294615a81e353de6f6a905b4feee6d9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-003/COLLECT_I/DATA.json": "3dbc5dd4aa22b5d45282974ac559eedd0d5f56b51f2b67b6815365185ecdac4e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-003/COLLECT_I/RUN_COMPLETE.json": "e0c0f39dc361f93445cc556d3c1e5f562057dc5397073af4fa6b1464111862cc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-003/COLLECT_CM/DATA.json": "cc16b76a33924da5a29872a8746825af3041be954367baa39690b9857639a533",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-003/COLLECT_CM/RUN_COMPLETE.json": "78d39e0e8d1d90115d68663fe49fb2a7cf55d428a68726cc2d29639b6fedcb78",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-004/COLLECT_I/DATA.json": "50ac30b37eb347968fd97cf39a38da4cd3662686cd33ebfc5f05e78adf9a848c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-004/COLLECT_I/RUN_COMPLETE.json": "65b2ba069c1ce8ed02a50d37b9b1b757adeb79fde554f2ff536e857a320e01d9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-004/COLLECT_CM/DATA.json": "cf9dc5be3f6616d2dbe1d0200ed1d9af6814f402d599d0811ca0d5693a4452c6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-004/COLLECT_CM/RUN_COMPLETE.json": "176a5c98088a26f297fc4eff79abe2d973c3d71c39810ca796da3f581ab61be2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-005/COLLECT_I/DATA.json": "a88e7d85b6ac86e20b749687435a61adec486ff21ece0a3e54830053fe5d4bee",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-005/COLLECT_I/RUN_COMPLETE.json": "9f02bcb883ac571c115d3462da1a839d0ffd315fbcddb880a9b2bea453105dc0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-005/COLLECT_CM/DATA.json": "4d197f9a998af634d894f893814f7683ce940194bf3cc2ada28c95fd07978adc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-005/COLLECT_CM/RUN_COMPLETE.json": "f4d067830e74379116ba24503c471416c4b0fb4a04981be4e6a77ab45a0bc529",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-006/COLLECT_I/DATA.json": "2165ab257c5405f7586319a8e885bfc4f3a736844ba4a898b90ef706e887e8f2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-006/COLLECT_I/RUN_COMPLETE.json": "5204ec199b609536dfe520a857ecc095897467b482425c3274650e994554b746",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-006/COLLECT_CM/DATA.json": "5ffc45c3f3bf96c54807a716699ad59441ba540c2b6f6a5f8bd833326a264132",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S3-006/COLLECT_CM/RUN_COMPLETE.json": "45f4f8078725c70e01fb95452b0156cb25ffacde3e7bc4e145d7fd46897bff82",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-001/COLLECT_I/DATA.json": "aeb269b85577bd787b9fff6dca3ba3c613ada12f9aed213d924ac7827904b7e3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-001/COLLECT_I/RUN_COMPLETE.json": "5d1941243f15f2a470a32c42b62b4efbbdd3b8639e9763127a5fa05e7ea4ac5c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-001/COLLECT_CM/DATA.json": "248309552ebf521bb177e79397eaca66596ee1ac309ca0b7ba0bfe6d02b4b181",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-001/COLLECT_CM/RUN_COMPLETE.json": "2d260f8127fcc0e11bf4a730ee66b31d9a50f155bf178ccd2be79098baf32b03",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-002/COLLECT_I/DATA.json": "779a71b6b660e12206855b02a141b983617dce906b3d3916123e6fac011d6c10",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-002/COLLECT_I/RUN_COMPLETE.json": "eac11896fae4e2308bbc94fc0ba9967f783b4ee308a2981845302ccdd8001848",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-002/COLLECT_CM/DATA.json": "9ceb663e090f41a08af77c28df86ffe0ce5e98356ab0a61051ddb0ff3b3cf7dc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S3-002/COLLECT_CM/RUN_COMPLETE.json": "acfa845e521dea05f91aae130cac2ba9d1e3612066217c568807d41f02ca70b6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-001/COLLECT_I/DATA.json": "795cdd6d91cd8e1962f0ed8e1653944cac1fed9b6d2a75df9143cbe717b0d722",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-001/COLLECT_I/RUN_COMPLETE.json": "71345dad3b098ac92685665c1990d70f8c7b259b2a786a44e3384823a6bd9835",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-001/COLLECT_CM/DATA.json": "b209b742970f8f8d2b0f4b6feca5971acde8af7b2cbbf911d3d4ebf49a00105a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-001/COLLECT_CM/RUN_COMPLETE.json": "5c5a5452bf3f00a8e78dad1463468d75d2320c53ee163be0f5a51d0ef97e8eba",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-002/COLLECT_I/DATA.json": "2f4fbc20fb6f15b226639b07c793473dd81743ea0465d574e85402d61b7ea2c3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-002/COLLECT_I/RUN_COMPLETE.json": "54f8d5b3e1265b4cd34d56f70a068b6426a2c78184be2315828c822cf5250af8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-002/COLLECT_CM/DATA.json": "680eafaf5a77917ce687f18b966f679933b0817a3ee378b5c19843d5c923531e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-002/COLLECT_CM/RUN_COMPLETE.json": "ff1eed4d6a109d94d01b48b883b0ad62572835a983886851e8d7aedfcc1a3f4a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-003/COLLECT_I/DATA.json": "9418a8600ded83ab58da5008c668cf8af098457d04f65e5a4247b94f6055a6d4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-003/COLLECT_I/RUN_COMPLETE.json": "b719c559f80d0af146dbc2cd5efb40b43458e6ff7ed1ba1584cc04a7d0493457",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-003/COLLECT_CM/DATA.json": "687baa9eb2ba376479a809617ad4cd45bc41b528ed83e488865be6ed4fd7c1e6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-003/COLLECT_CM/RUN_COMPLETE.json": "af59ada425c1abe7b748c4d6c40cbbc238a4346f0df0115c574b511b4199407d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-004/COLLECT_I/DATA.json": "06b19f7db897d94bd575b3d667d5610369d98f49c32d7232f79b069b3097117f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-004/COLLECT_I/RUN_COMPLETE.json": "12410d24352237ffef67dccd31398893669a392b60c19c5242b60ac9ed9ccae3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-004/COLLECT_CM/DATA.json": "e723790dfd02671fbb8ec5f84122673ecd719b27b6abdca3226122440ed1c2fd",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-004/COLLECT_CM/RUN_COMPLETE.json": "da4c2ed17cc08fd68c93d188423ed0e91c1500f0d68157f6b7150406751cdadf",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-005/COLLECT_I/DATA.json": "081ca7fb01132bb5e1b24012ec795b3e750c51eae4e8a3cf9c28a6334fd48dd3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-005/COLLECT_I/RUN_COMPLETE.json": "b2f51a4c213b2d6a1218ab51919d4c08de783cc00093b6d10600ea72d242dd91",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-005/COLLECT_CM/DATA.json": "4d1ee3b2d2d04841c9da58e645efabc8688c959ed24370e87e040623ca2a8a7f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-005/COLLECT_CM/RUN_COMPLETE.json": "2300ac2f6e778a79a07ffc6ee0544e1c1aab447fbd06a456f10d2f08f9b26df4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-006/COLLECT_I/DATA.json": "f4eb22056be7bd24a8f1424742484ad08261210e36c90f32fdc082ff961ef8df",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-006/COLLECT_I/RUN_COMPLETE.json": "91f060c1410b30d505ab99f043bdac9ab70c88d820f94653332f8705f7ad7f5c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-006/COLLECT_CM/DATA.json": "3e284900714492bc7a6487bc6eaa648766ecc83fead3418c4206ae691563704b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S4-006/COLLECT_CM/RUN_COMPLETE.json": "02eb0a71f9c532e12fbec73a2c5d72444e2d7414100410b49b7a079fceb9c091",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-001/COLLECT_I/DATA.json": "9c35cbc22ece12a00bc5bf5a71b307224f04fd0f6a7e59b4eb311ea90c642762",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-001/COLLECT_I/RUN_COMPLETE.json": "d99e4e56a591a98431f7b8dc5e8a0aeacb02709f230d2e1d73874a4620b7025a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-001/COLLECT_CM/DATA.json": "73bb8e721e867d293afe3847bc25cae5a34a85fb6c55e51b3e40eca7f4904abe",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-001/COLLECT_CM/RUN_COMPLETE.json": "3602a722b137c53973db83ad8f0a519e23b9d7a088d192a8facde7e8c9860256",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-002/COLLECT_I/DATA.json": "6c638e43828285f37a4fb5feafcefe05ca7957a1bbc2430e42c8cc2374b5969a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-002/COLLECT_I/RUN_COMPLETE.json": "27f2a5a9edb32931a48c2fff24df60ef298944f5f8dc6d866a97e9df07793f0b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-002/COLLECT_CM/DATA.json": "a711f5174c9c57d6e1cc3b5243759b4497be7149034e567e0a83c00e7749d501",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S4-002/COLLECT_CM/RUN_COMPLETE.json": "eb857858158c508f8a0425b2217cc749de1e4b931658da2c5c5d1001ab703ee2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-001/COLLECT_I/DATA.json": "e88d361af2f307a3fe45e00d4873ac6db0d7bcb4f2bb7d9734244c637199eec3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-001/COLLECT_I/RUN_COMPLETE.json": "3b4b5d5adab57b50f4af32a9c319827aa3506de0407f876963f22db6f3a64ee5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-001/COLLECT_CM/DATA.json": "a694f1686a51401fe5856a81bbf1d28f3c93b519107d24b244da4354b45b5430",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-001/COLLECT_CM/RUN_COMPLETE.json": "3e4603d78eaeb066edac3cfad21483942e66894a49ac1962a60b68993edf9f70",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-002/COLLECT_I/DATA.json": "d34993d6ae1d9117a278025ceff6a084a60457ecdf71cd4d2d3a1b75d60e9815",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-002/COLLECT_I/RUN_COMPLETE.json": "a17ca6bb8793fb4fe4ecc5513559c291cafcad7206451e5556132da3b0895edc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-002/COLLECT_CM/DATA.json": "6713d66061e8e0a8e2f13bb215a687b711170e1ed3b7a429b0d453f0c9f52a29",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-002/COLLECT_CM/RUN_COMPLETE.json": "fcd36983b389727fa8aebcef3e8365ca57dd3ae3cec85ac2dbc50b9f938b88b7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-003/COLLECT_I/DATA.json": "97e0ca4644bec6420e29033745273a0f049be113998f4fa20906482a2b9a3c9e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-003/COLLECT_I/RUN_COMPLETE.json": "9203430db3defa8a81fda9c2f0a8a10221934985c05fbb80e69f09654b97c740",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-003/COLLECT_CM/DATA.json": "7ec89f709ac2de302608df4a4cb8eeef5eca3d86f96395ff42dac3141a17b0e4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-003/COLLECT_CM/RUN_COMPLETE.json": "e613193338807d3ff5360e6b7e09a5cbbe55d53ab6cbfbdfd16bda88c52125dc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-004/COLLECT_I/DATA.json": "2cb857d66b1ad1ccece8154f45dd51737abe7800c714b1bad9f7f9f141dbc772",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-004/COLLECT_I/RUN_COMPLETE.json": "d702f5726f83c8df97a17ac3fcf30bffaddb7dd8c6701508a38ee1caf2237651",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-004/COLLECT_CM/DATA.json": "2c58b2d5c808fce479a1ec3187bb273d1e4594c751d495e0976521af9dfd0491",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-004/COLLECT_CM/RUN_COMPLETE.json": "32ba1d060373d2e45c154ff0786e560c3363a30aa80c4bdb5da781a8705abb13",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-005/COLLECT_I/DATA.json": "11c3ff8e5c579704be348a1cefa3094b07dcc83ff51f40d774423ad5d92fc347",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-005/COLLECT_I/RUN_COMPLETE.json": "3aa6b2d8dbf95c33bcc2687f0a8ba91561c2d21f52c47289b25600420df770db",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-005/COLLECT_CM/DATA.json": "b0530fe8764b65890e919e40d66e16a6f45c34b3ab21d7b61d8dbb76c0a00ce9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-005/COLLECT_CM/RUN_COMPLETE.json": "9bb83fcd69f6d14f8c88b0cf42cd462a9b3ce7bcb0c0582692f85d27ea78aadf",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-006/COLLECT_I/DATA.json": "3096965be3644dde6051af820590e1655ba46b20f228afe5260413bd7d6923d7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-006/COLLECT_I/RUN_COMPLETE.json": "e1f6d88ca5a5d85e0f1a7f512d64f362355b10b24136a7bcaa6e00f35f2702d6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-006/COLLECT_CM/DATA.json": "e7bf4529b5923f43cf502ebcf378c40ef0286a4a56e448c6dff56e029452a823",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S5-006/COLLECT_CM/RUN_COMPLETE.json": "538ff64b337b6b9daa9ce465b2b16ad22bbfe1fd7147b1dde4ae4895e358673f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-001/COLLECT_I/DATA.json": "d1ad6b1e332fd3e0c514eec319f9ba77f22b3155f1df5010d5259065edba788c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-001/COLLECT_I/RUN_COMPLETE.json": "74862efbfdea90537e8f6c398bcbea873ebd401083fb9781b3656a00c72222ea",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-001/COLLECT_CM/DATA.json": "9de00b716a81c190fef101a11927f855974948a063bc32eed0b346344d9603bd",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-001/COLLECT_CM/RUN_COMPLETE.json": "77ca9ed8931aeaddeae79ff64a6bfe068108831503bdccf124904d196a2b6975",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-002/COLLECT_I/DATA.json": "7a128503ab98c4148b1c8fd2d24bcd5e58baf5441b2248a01cb9fa2e08635bcd",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-002/COLLECT_I/RUN_COMPLETE.json": "11b62f170718f44ee0d09d897a84f1790f8f98c157a3e2fbb927e66c9e9efa5c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-002/COLLECT_CM/DATA.json": "4c7d96f5b8cb28694391c545524e38692d73c37af17e5ad09f0c4a8c16f6d28d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S5-002/COLLECT_CM/RUN_COMPLETE.json": "edc24a73f3f46343480aa3e38a7f1050145507889f47c054884602ec89a10b4a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-001/COLLECT_I/DATA.json": "cd4b27f85c1a74c29e874e1eeac6d5687118eb85d6d63bbd440d6b36926b8c01",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-001/COLLECT_I/RUN_COMPLETE.json": "800c617973327125b167cf9de5fa04ddf6f11a9aa4f2cf2e7cb626443f335877",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-001/COLLECT_CM/DATA.json": "2f7db42ec99e816ff4f14d7988491a1c3e2d910364b1f050b88e5fef9e7237e0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-001/COLLECT_CM/RUN_COMPLETE.json": "1daa00a6382b8a40685dc6f898090c6167cd437f385091f7c36522d0011bdea4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-002/COLLECT_I/DATA.json": "2e177e5d2b5fff5a1fb0a3192eddf5f2abaac2363e100cd716539cc788ba41d4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-002/COLLECT_I/RUN_COMPLETE.json": "7ef16990e93f2198aa0e61af297ffe5dce5279c50481b1f869b5038a70ca638f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-002/COLLECT_CM/DATA.json": "834e36670429f1f42d1829093210bffa0d35842c7657eca0c2500ab529d96c58",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-002/COLLECT_CM/RUN_COMPLETE.json": "e49dd3fe7c4f1c714f35111529a8fcfa193948c33886082607e523e79289f903",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-003/COLLECT_I/DATA.json": "ab8ede82d0e576bc003f55653b1fd01b02561439e64d42c54a755898d64176d7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-003/COLLECT_I/RUN_COMPLETE.json": "5057fe35b5e50e6760ea84e2845b7ff627aa8de627f4e3d533b2bf20d1ab7a96",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-003/COLLECT_CM/DATA.json": "55957baadd81004fa8a4e4421725120e97c47418c80b5309d2ba561de33b1a2a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-003/COLLECT_CM/RUN_COMPLETE.json": "5ef49bdcf0a34c2b58a09e6f80bbcdfd9861ae35820256208ed896bd00880af9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-004/COLLECT_I/DATA.json": "69b21d4f29f0202f1d068873421795d267f11f88fa8babb4a44e69e5b5263341",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-004/COLLECT_I/RUN_COMPLETE.json": "4e7379481f30b41e5e56f95de10b71cfb2bc027fa9aebd28a76255a9f6ef306e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-004/COLLECT_CM/DATA.json": "cc591dfb0e40f235bce1a3f66650957233385cc06c1d152c62f0e93b119c7e77",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-004/COLLECT_CM/RUN_COMPLETE.json": "6781c08543efdef569285ea23cb5653954593449b1dbfadfa9c14267e06b427f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-005/COLLECT_I/DATA.json": "37e5025054dc0d8efc2578116196eeab51159fb232e93b784b47d2723e0d58f6",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-005/COLLECT_I/RUN_COMPLETE.json": "88d232c8a03237fd3bef86b8e106fa535cb8eca51c1353b154ae0d1730635cd0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-005/COLLECT_CM/DATA.json": "75f32d47f5fe60540d70f937ab2c10482758d88485d4ae72267fa820018f1a91",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-005/COLLECT_CM/RUN_COMPLETE.json": "c4e02e2c20058001c61ae5630a1109d1efb7ab4f5e9edf4042de3a483c1d52ca",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-006/COLLECT_I/DATA.json": "be1025a7cfc173e703498443e2a6a7d4624311eb945d23b1c414f2c43f3734cf",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-006/COLLECT_I/RUN_COMPLETE.json": "83df0aa98997dbeff5a185e30821d1c593a4cf6c6ee611baa8f13a68f91f2bce",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-006/COLLECT_CM/DATA.json": "3c02ac79bd91660df0dd58ec915e9e0890c6b02a1781b38b18f7a80bd0dc0bad",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S6-006/COLLECT_CM/RUN_COMPLETE.json": "a614d0650d1092743f9b028523c57614f6d522692ab4108c8328ad89f9b5e687",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-001/COLLECT_I/DATA.json": "693348193cb665a933182eac26ce6c240a5ba77fa3b7fe38e2fdb177bef4e106",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-001/COLLECT_I/RUN_COMPLETE.json": "ac417105e5867a39260e64b99f7681b1677e6e881f6a3490fdbe69583c6a5442",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-001/COLLECT_CM/DATA.json": "0e0500380d85b7f8a296021e8dbb1c4624ce5cd74e1e8ce29321c542afb5bf68",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-001/COLLECT_CM/RUN_COMPLETE.json": "ce23500d3a0e1004a9faec2a455dd1c1df005403ca0929aa5050a128f280f281",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-002/COLLECT_I/DATA.json": "f2f8ae01ee7d27292eddf82fbd4de0fad19c9503d7a6994d26b929939f277733",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-002/COLLECT_I/RUN_COMPLETE.json": "0c0f860d949014ccaa9b2a72b62a5d28e8104a6dae9c4c96fe6870f2a5e0da9f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-002/COLLECT_CM/DATA.json": "7c2c62bd39e520cc49fb8f831b68bbc53f37cd4ef1e63147dc196c834aff1cb8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S6-002/COLLECT_CM/RUN_COMPLETE.json": "3d29ff4f8b327e7df0e529cd7a62a6c467eaeaa252510b948f4aa26d35b7c4dc",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-001/COLLECT_I/DATA.json": "0e8fa8170b8712740a23937af0035de5024a208cbb1d394b15abf91c39cf52ac",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-001/COLLECT_I/RUN_COMPLETE.json": "f66786503995580b501be72b0fca8811f561f17bc4239b06ca6556f344113a51",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-001/COLLECT_CM/DATA.json": "68b4d841c49da6042d8430ed2e851e3bbd997500776d1e8df5f8c1bdbda6ff2f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-001/COLLECT_CM/RUN_COMPLETE.json": "7510f3769736dc93e43b4c17440ea0638672207363086d6adb57d3fcea75b77b",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-002/COLLECT_I/DATA.json": "71d664d89c6f245a0fb0bde33625551f7c793a0ead37cc508c50199654fc5fa0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-002/COLLECT_I/RUN_COMPLETE.json": "a42d2c473218c8daa3b585c361557c9ad768d8cebb01ab7a130b15604ddcd9c8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-002/COLLECT_CM/DATA.json": "b3decb4988e9409c4d7ea4a900ddee0ead4e3951b6c1eb9d968861378c8e313a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-002/COLLECT_CM/RUN_COMPLETE.json": "3e9a6d5a6deb3a48df7f412a86fd4a472ee6f97ca40af907f32a83661c7ab344",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-003/COLLECT_I/DATA.json": "263b9a607e8036053686d1bbb7ea333214430fed434de3aab46b401d89397710",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-003/COLLECT_I/RUN_COMPLETE.json": "35f2b06a5056a5b6b1af6822183d70d043294ec16c526a7113bdf2dcf692b98f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-003/COLLECT_CM/DATA.json": "fffb54240e5e9555301b03c6834f38ff34f4578461bceeb706dc49e78dc5bf5f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-003/COLLECT_CM/RUN_COMPLETE.json": "95f5e12eb574cc18fb6a145c8e7feedb9e53dff5888d91f83a37b577c2e1c6ce",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-004/COLLECT_I/DATA.json": "589ee46c76d1cd7a719a2433fdb379fd8fa1ccbd619e3497095d4202d4cb4d13",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-004/COLLECT_I/RUN_COMPLETE.json": "54b1027fd456de5415a0b5b34fe5e68680bd6c38d1e22353b7c300496a4153b2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-004/COLLECT_CM/DATA.json": "9e1d8619f84a6b64cf25fa4192ca318db7dc2ec1e28b616991aba591fde04b00",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-004/COLLECT_CM/RUN_COMPLETE.json": "48fe94edd53603d06e099183d1e7c2a85a4a62f45597c5cc125f8d83a069e66f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-005/COLLECT_I/DATA.json": "6686817be303b1e66949c4037a04fa5f74cb5591da55a0656e6941193c9840f1",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-005/COLLECT_I/RUN_COMPLETE.json": "e6faf748c0a3c6c07963f2bbec32992ba0498a07e6c0010e4a88ba187f64ed62",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-005/COLLECT_CM/DATA.json": "428942c9888861801ef11de7823b0438d0b7540c2cef572c933aa1a0e979d14d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-005/COLLECT_CM/RUN_COMPLETE.json": "2d658908734f4caf3b13213e0132ab539acd49c9b756fcf3fc4e63fc3356082a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-006/COLLECT_I/DATA.json": "725da009b417db205922d1a2d68cd1b0090e63132c6cf85f208a3846eb3ab76a",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-006/COLLECT_I/RUN_COMPLETE.json": "29ed1a3e0ab5dbdb5d9eec2ecb1d4bd98a3906db5d9430cf587a6a3885256bc5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-006/COLLECT_CM/DATA.json": "a7ecc48fda87b2ec8fa6f6453d3de21b6297faff37b01080baa79ee824b5ee7e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S7-006/COLLECT_CM/RUN_COMPLETE.json": "928b52318838105980fbed27b8997b062fb2518c199902d846853949dbc424d2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-001/COLLECT_I/DATA.json": "a978ca3e3a85f559e0300fca2d33bc7a5e07cde58c92674104333b015f30a6c2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-001/COLLECT_I/RUN_COMPLETE.json": "a12bad04a4783debb7a20a365fa9f2add698a31b81a32b28030f8b9e046457ba",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-001/COLLECT_CM/DATA.json": "32a3f01d7973d8bb989ad9820608d1ec381c514373579a5684089c9d56187dd5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-001/COLLECT_CM/RUN_COMPLETE.json": "9df34a998aaa37bfaecbea7cee0519c8855e965a75e8b4270a43574309b113a0",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-002/COLLECT_I/DATA.json": "ae271b8231a86a907ad417396c58d8f9eda10c85040c1d5b0a6fb4a38ff4db03",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-002/COLLECT_I/RUN_COMPLETE.json": "ea7b37993b7ce261329aebcfa29c10483b920a6daa0dc9e80f9378c3825dafed",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-002/COLLECT_CM/DATA.json": "f5f0205e1b0e762b986f8762f8d7c1a68612792c3236384753ab1b1fd40edda5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S7-002/COLLECT_CM/RUN_COMPLETE.json": "65e5554ea452b843e507575704a30e15f531670d63f43139e9827e35debcc6e3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-001/COLLECT_I/DATA.json": "2e7fb5ba49c0c875308bd8c4dc454fbb2f62927d67a42a3215bab707059bad63",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-001/COLLECT_I/RUN_COMPLETE.json": "9a825a0b7b7c860adf4a4f1e627a556e652edd0ee0b448cdecb8d3c35e91ff17",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-001/COLLECT_CM/DATA.json": "c4dccf9bba4bd9a020f8c372ec654453135c6bcdc133f72d4c641965c940b956",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-001/COLLECT_CM/RUN_COMPLETE.json": "6d156d94074689b6e4a2d9c3d84b8e8912672241eb81d685c3bb89f291443bc9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-002/COLLECT_I/DATA.json": "ec3d89d3d431f48b1bee0517d3be88eaf15171b1a30a305954f79fb430334fc2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-002/COLLECT_I/RUN_COMPLETE.json": "be01deeadccefc6e2572b2cd267e074550533a05ba34c53dacb71cba1412f547",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-002/COLLECT_CM/DATA.json": "f3442ccd8e4d01839e4a44a8600b21fa31fd5038093cf53d49c91b209b975251",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-002/COLLECT_CM/RUN_COMPLETE.json": "04d6848bd977aa09c98c0c64c01ae459ee1b3574f78e825bec9e469c1b2538a7",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-003/COLLECT_I/DATA.json": "4993ef4c3d3678248eaafe7d5369f50a7028ddc848b62ccbf3cd5336e6966870",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-003/COLLECT_I/RUN_COMPLETE.json": "50eb9df1e1e450f8a2c8f9a65b631eb5063fa59fa5f151c1e29f1f449a6b2149",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-003/COLLECT_CM/DATA.json": "a059e79b82ed12ed3ca46e90395c28d06ef9fa4340cdc2ec86eb5fd1e333cf87",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-003/COLLECT_CM/RUN_COMPLETE.json": "16b418243d0acece727e044d88da711675db010ee3a382aab85d455fde606356",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-004/COLLECT_I/DATA.json": "988638c6a0567600d274154f52144e80232b8ebeb97fca37b9473cd54504ae74",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-004/COLLECT_I/RUN_COMPLETE.json": "a0b8f2d7282536a2d6569985c167092f51744bc8528af58ca2dc35063181181c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-004/COLLECT_CM/DATA.json": "cdf01fb89bcd75e79adee901e9434b893dfaf9452a1f13b4bc6a43eb6df441d4",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-004/COLLECT_CM/RUN_COMPLETE.json": "96b0a17f3a3fe069645792bd80739c8bf57845ba5d8428279848f1bf4ffb981f",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-005/COLLECT_I/DATA.json": "a9683d25811ca73f762216f18d54f5d0356a220fcf0ad6e1c656012978ec459d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-005/COLLECT_I/RUN_COMPLETE.json": "103f86b627039e57cc6fdc1c50ad8699d2a33e31e89025e24363775caad1c9ad",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-005/COLLECT_CM/DATA.json": "8403385c8527cd7cc6a4641a2ddfd9a69ee71b5701ca36edea22f981a2b05762",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-005/COLLECT_CM/RUN_COMPLETE.json": "e0d3ad4524a6a03f48014a38248df3f78e9ebf9ccbfe29f76a8dc110e26953f5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-006/COLLECT_I/DATA.json": "bfb70f6f9188034688c003d59431ec60a913654978cf1450a7ce814fd0aa0d7c",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-006/COLLECT_I/RUN_COMPLETE.json": "55caed58caeb197c175f0c72805c389c79941f7fce1e0b03f4973507ce7cd6f5",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-006/COLLECT_CM/DATA.json": "962747f5458f23a46276e9bb3cd41973ceef554a4ea191cdf70ab7a4c933b6f8",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-training-S8-006/COLLECT_CM/RUN_COMPLETE.json": "9e7e7db2971abffacdaef148f5afb35944a78c54341af4bc94aaa864bac7e948",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-001/COLLECT_I/DATA.json": "5ff9f8ce5404e07c0b055b989d4f9459cf3e1b21c45f3f4dc95a4aabcf5f1ce9",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-001/COLLECT_I/RUN_COMPLETE.json": "b8b91852f9fc74a11d9210ae5c9db03331c2cc089825b8a6a5b9a9c29086c2b2",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-001/COLLECT_CM/DATA.json": "6775e619a2b04a1e6903dcf9f9ff4f2eb750241be42f61388302e1950a331d6e",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-001/COLLECT_CM/RUN_COMPLETE.json": "7706e93ab0101b62c0207f54e43c20581e97879c70dead392e8ee16cc82a7028",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-002/COLLECT_I/DATA.json": "ef0013bca41bdde6807fd2d4df9fa7a2710ee69a96ab72a16985604761684d33",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-002/COLLECT_I/RUN_COMPLETE.json": "a6be40bccd714c7abc878104f0d4b14fe80839f7f0a2962a866efc647aec588d",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-002/COLLECT_CM/DATA.json": "f562c5ea528260ead27c8b08e75d98796b32dfa154574f9be7bf9b6996bba7b3",
+    "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/collection/b20-validation-S8-002/COLLECT_CM/RUN_COMPLETE.json": "21c93e506367ec4664cf9bf156be6e4b1be9d1444c7d5336611299f4c85c5add"
+  },
+  "coverage": {
+    "full_budget_ready": true,
+    "trajectory_budget": 50000,
+    "confidence": 0.8,
+    "progress_denominator": 50000,
+    "fixed_initial_seeds_preserved": true,
+    "old_weights_used": false
+  },
+  "feature_version": "multiscale-shared-v1-evaluation-over-50000",
+  "training_instances": {
+    "I": [
+      "b20-training-S0-001",
+      "b20-training-S0-002",
+      "b20-training-S0-003",
+      "b20-training-S0-004",
+      "b20-training-S0-005",
+      "b20-training-S0-006",
+      "b20-training-S1-001",
+      "b20-training-S1-002",
+      "b20-training-S1-003",
+      "b20-training-S1-004",
+      "b20-training-S1-005",
+      "b20-training-S1-006",
+      "b20-training-S2-001",
+      "b20-training-S2-002",
+      "b20-training-S2-003",
+      "b20-training-S2-004",
+      "b20-training-S2-005",
+      "b20-training-S2-006",
+      "b20-training-S3-001",
+      "b20-training-S3-002",
+      "b20-training-S3-003",
+      "b20-training-S3-004",
+      "b20-training-S3-005",
+      "b20-training-S3-006",
+      "b20-training-S4-001",
+      "b20-training-S4-002",
+      "b20-training-S4-003",
+      "b20-training-S4-004",
+      "b20-training-S4-005",
+      "b20-training-S4-006",
+      "b20-training-S5-001",
+      "b20-training-S5-002",
+      "b20-training-S5-003",
+      "b20-training-S5-004",
+      "b20-training-S5-005",
+      "b20-training-S5-006",
+      "b20-training-S6-001",
+      "b20-training-S6-002",
+      "b20-training-S6-003",
+      "b20-training-S6-004",
+      "b20-training-S6-005",
+      "b20-training-S6-006",
+      "b20-training-S7-001",
+      "b20-training-S7-002",
+      "b20-training-S7-003",
+      "b20-training-S7-004",
+      "b20-training-S7-005",
+      "b20-training-S7-006",
+      "b20-training-S8-001",
+      "b20-training-S8-002",
+      "b20-training-S8-003",
+      "b20-training-S8-004",
+      "b20-training-S8-005",
+      "b20-training-S8-006"
+    ],
+    "C": [
+      "b20-training-S0-001",
+      "b20-training-S0-002",
+      "b20-training-S0-003",
+      "b20-training-S0-004",
+      "b20-training-S0-005",
+      "b20-training-S0-006",
+      "b20-training-S1-001",
+      "b20-training-S1-002",
+      "b20-training-S1-003",
+      "b20-training-S1-004",
+      "b20-training-S1-005",
+      "b20-training-S1-006",
+      "b20-training-S2-001",
+      "b20-training-S2-002",
+      "b20-training-S2-003",
+      "b20-training-S2-004",
+      "b20-training-S2-005",
+      "b20-training-S2-006",
+      "b20-training-S3-001",
+      "b20-training-S3-002",
+      "b20-training-S3-003",
+      "b20-training-S3-004",
+      "b20-training-S3-005",
+      "b20-training-S3-006",
+      "b20-training-S4-001",
+      "b20-training-S4-002",
+      "b20-training-S4-003",
+      "b20-training-S4-004",
+      "b20-training-S4-005",
+      "b20-training-S4-006",
+      "b20-training-S5-001",
+      "b20-training-S5-002",
+      "b20-training-S5-003",
+      "b20-training-S5-004",
+      "b20-training-S5-005",
+      "b20-training-S5-006",
+      "b20-training-S6-001",
+      "b20-training-S6-002",
+      "b20-training-S6-003",
+      "b20-training-S6-004",
+      "b20-training-S6-005",
+      "b20-training-S6-006",
+      "b20-training-S7-001",
+      "b20-training-S7-002",
+      "b20-training-S7-003",
+      "b20-training-S7-004",
+      "b20-training-S7-005",
+      "b20-training-S7-006",
+      "b20-training-S8-001",
+      "b20-training-S8-002",
+      "b20-training-S8-003",
+      "b20-training-S8-004",
+      "b20-training-S8-005",
+      "b20-training-S8-006"
+    ],
+    "M": [
+      "b20-training-S0-001",
+      "b20-training-S0-002",
+      "b20-training-S0-003",
+      "b20-training-S0-004",
+      "b20-training-S0-005",
+      "b20-training-S0-006",
+      "b20-training-S1-001",
+      "b20-training-S1-002",
+      "b20-training-S1-003",
+      "b20-training-S1-004",
+      "b20-training-S1-005",
+      "b20-training-S1-006",
+      "b20-training-S2-001",
+      "b20-training-S2-002",
+      "b20-training-S2-003",
+      "b20-training-S2-004",
+      "b20-training-S2-005",
+      "b20-training-S2-006",
+      "b20-training-S3-001",
+      "b20-training-S3-002",
+      "b20-training-S3-003",
+      "b20-training-S3-004",
+      "b20-training-S3-005",
+      "b20-training-S3-006",
+      "b20-training-S4-001",
+      "b20-training-S4-002",
+      "b20-training-S4-003",
+      "b20-training-S4-004",
+      "b20-training-S4-005",
+      "b20-training-S4-006",
+      "b20-training-S5-001",
+      "b20-training-S5-002",
+      "b20-training-S5-003",
+      "b20-training-S5-004",
+      "b20-training-S5-005",
+      "b20-training-S5-006",
+      "b20-training-S6-001",
+      "b20-training-S6-002",
+      "b20-training-S6-003",
+      "b20-training-S6-004",
+      "b20-training-S6-005",
+      "b20-training-S6-006",
+      "b20-training-S7-001",
+      "b20-training-S7-002",
+      "b20-training-S7-003",
+      "b20-training-S7-004",
+      "b20-training-S7-005",
+      "b20-training-S7-006",
+      "b20-training-S8-001",
+      "b20-training-S8-002",
+      "b20-training-S8-003",
+      "b20-training-S8-004",
+      "b20-training-S8-005",
+      "b20-training-S8-006"
+    ]
+  },
+  "validation_instances": {
+    "I": [
+      "b20-validation-S0-001",
+      "b20-validation-S0-002",
+      "b20-validation-S1-001",
+      "b20-validation-S1-002",
+      "b20-validation-S2-001",
+      "b20-validation-S2-002",
+      "b20-validation-S3-001",
+      "b20-validation-S3-002",
+      "b20-validation-S4-001",
+      "b20-validation-S4-002",
+      "b20-validation-S5-001",
+      "b20-validation-S5-002",
+      "b20-validation-S6-001",
+      "b20-validation-S6-002",
+      "b20-validation-S7-001",
+      "b20-validation-S7-002",
+      "b20-validation-S8-001",
+      "b20-validation-S8-002"
+    ],
+    "C": [
+      "b20-validation-S0-001",
+      "b20-validation-S0-002",
+      "b20-validation-S1-001",
+      "b20-validation-S1-002",
+      "b20-validation-S2-001",
+      "b20-validation-S2-002",
+      "b20-validation-S3-001",
+      "b20-validation-S3-002",
+      "b20-validation-S4-001",
+      "b20-validation-S4-002",
+      "b20-validation-S5-001",
+      "b20-validation-S5-002",
+      "b20-validation-S6-001",
+      "b20-validation-S6-002",
+      "b20-validation-S7-001",
+      "b20-validation-S7-002",
+      "b20-validation-S8-001",
+      "b20-validation-S8-002"
+    ],
+    "M": [
+      "b20-validation-S0-001",
+      "b20-validation-S0-002",
+      "b20-validation-S1-001",
+      "b20-validation-S1-002",
+      "b20-validation-S2-001",
+      "b20-validation-S2-002",
+      "b20-validation-S3-001",
+      "b20-validation-S3-002",
+      "b20-validation-S4-001",
+      "b20-validation-S4-002",
+      "b20-validation-S5-001",
+      "b20-validation-S5-002",
+      "b20-validation-S6-001",
+      "b20-validation-S6-002",
+      "b20-validation-S7-001",
+      "b20-validation-S7-002",
+      "b20-validation-S8-001",
+      "b20-validation-S8-002"
+    ]
+  },
+  "environment": {
+    "torch": "1.12.1",
+    "numpy": "1.23.5"
+  },
+  "plan_sha256": "e5f4b7486a2d6d27feb74cd7783f406c579f70b6c46ce3dd69ab6815f6a844af",
+  "normalization": {
+    "source": "training-only",
+    "minimum": [
+      2271.0307127845235,
+      1753565.5951083412,
+      0.3598377271326078
+    ],
+    "maximum": [
+      5190.436130235733,
+      5880118.022203964,
+      2.2356404992659735
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "objective_divisor": "total quantity,total quantity,instance horizon",
+    "objective_clipping": false,
+    "outside_reference": "points outside reference contribute no HV; objective coordinates are not clipped",
+    "sources": [
+      {
+        "instance": "b20-training-S0-001",
+        "sha256": "8835bafef021e0be6b03b00f82b09d16a3a1995a8ea794cd4480f9fc7a4e656b"
+      },
+      {
+        "instance": "b20-training-S0-001",
+        "sha256": "023d6242288fcfda769086fdaf6bad42a79fd359501f56a1344e92eeb7da2a09"
+      },
+      {
+        "instance": "b20-training-S0-002",
+        "sha256": "2f08281e13ca0e2af458d865ef5283348fec92c7e0f4f9847b063b15ac411db6"
+      },
+      {
+        "instance": "b20-training-S0-002",
+        "sha256": "3e231256027af0569f4db4d86f9da7de021f238b446a25c807dd74c02792be2c"
+      },
+      {
+        "instance": "b20-training-S0-003",
+        "sha256": "9f30e19f6228c6ae8bf5a9c7a9def4c96a7496d9fe3eedba562eec095036af9c"
+      },
+      {
+        "instance": "b20-training-S0-003",
+        "sha256": "ed59dd5aaf8f60edea7560327fdcbd92ef292b86d685ee5873a7c746025cca97"
+      },
+      {
+        "instance": "b20-training-S0-004",
+        "sha256": "c0c8f0b8a0d1eff5afd2698af219cf2069926ce75a4d50a5ee4ebd8fa6520290"
+      },
+      {
+        "instance": "b20-training-S0-004",
+        "sha256": "298606dee7a540d3240140ec40a8f9dfc23dc39233db6b69431567a4b151e2cb"
+      },
+      {
+        "instance": "b20-training-S0-005",
+        "sha256": "bb4b6f65cb90f821aa2beb2449e4f8e6872b65db4a4496479bdcacef02a013c5"
+      },
+      {
+        "instance": "b20-training-S0-005",
+        "sha256": "f6f3a30161f56a7e3ac0c0e8135faa6379a3c2baf743a2b52d2aafc6bab2b629"
+      },
+      {
+        "instance": "b20-training-S0-006",
+        "sha256": "097d2e52ebc8487b14ecd4bbdf5c75c0ad46215262e916895481df2501d35bfb"
+      },
+      {
+        "instance": "b20-training-S0-006",
+        "sha256": "89f6c381c3ff4542e053310ccdac92e565c2b16ee20d60710bac8ffa9bc14f48"
+      },
+      {
+        "instance": "b20-training-S1-001",
+        "sha256": "fe660a55ab8e68b378401bf63840aa669a991c4574f4918d59b36756e72f27cb"
+      },
+      {
+        "instance": "b20-training-S1-001",
+        "sha256": "fe9b980c45039e34091e28780836ca5bdcdf16495b63e8056bd10f406b56c6d7"
+      },
+      {
+        "instance": "b20-training-S1-002",
+        "sha256": "c373ed6756a4ce2e7b5a2cc13880e43408b3731417fea0616fee1fe16a44c923"
+      },
+      {
+        "instance": "b20-training-S1-002",
+        "sha256": "bf2e68cb7ecf6aa46a7b867d48b9229d22721aa69fcc5b861933696b0d210dc8"
+      },
+      {
+        "instance": "b20-training-S1-003",
+        "sha256": "1a5934ce5ab74ee6c5229611d847bbfad14eba2b301c7c46cfb87633cd10f6b9"
+      },
+      {
+        "instance": "b20-training-S1-003",
+        "sha256": "bf1d50b3334d459cb921389800e8db290409ce062f5c8acde68228959f516c9a"
+      },
+      {
+        "instance": "b20-training-S1-004",
+        "sha256": "64dfc2892c15b60c18f267540adcb8dc13b2e285dcb6a2a9c9290402c775b3aa"
+      },
+      {
+        "instance": "b20-training-S1-004",
+        "sha256": "03f1fc9bf85a1b53dbc959e227835fa5c16113f869528abf38b8ba50b9fe77a7"
+      },
+      {
+        "instance": "b20-training-S1-005",
+        "sha256": "58c9dd090a91cac421e1f67a4d9ed435ec393308fd3983adee9f31b09b634098"
+      },
+      {
+        "instance": "b20-training-S1-005",
+        "sha256": "4311cbc263d0ee035f011960350916a1770e3a8beebf6785cb4d5a3b8c340735"
+      },
+      {
+        "instance": "b20-training-S1-006",
+        "sha256": "9cd1dc9c032d89343a7a83c01c0d0571e0c149c46c078adf5db55f7e7a0ec65d"
+      },
+      {
+        "instance": "b20-training-S1-006",
+        "sha256": "f0987812f41c801585757a2be3b1408d8665c9003df2d6f4d91294234b786cc8"
+      },
+      {
+        "instance": "b20-training-S2-001",
+        "sha256": "c53b1153ff412ea12e1d1cbf409af26717f5e2d472e3cefabe8ed2b984c63a57"
+      },
+      {
+        "instance": "b20-training-S2-001",
+        "sha256": "5d5672a08268934251d5d27e8bdbc01e9457a78b5cbbb2a040b3f31d8bdb437c"
+      },
+      {
+        "instance": "b20-training-S2-002",
+        "sha256": "68b74135fc198a5d28a751e0dbd6538061e1ba69ce63fa9f24ae38f95b79ae49"
+      },
+      {
+        "instance": "b20-training-S2-002",
+        "sha256": "557e936438ec3629bea28540aeaa63fe49a75b421c4176bf5e01afff618c5159"
+      },
+      {
+        "instance": "b20-training-S2-003",
+        "sha256": "fd21fc2d09b3848c5666d41783fc46334d9de6fb457ccec7a630faa74b8a6f73"
+      },
+      {
+        "instance": "b20-training-S2-003",
+        "sha256": "acd3520a991be6e88412a6fd425ed5a0c928e71e22b8b9fd39e2b8dd5e011d20"
+      },
+      {
+        "instance": "b20-training-S2-004",
+        "sha256": "f7a932a124819221c33e579fdcf4b1e3a1379e605cbec27d6426457e987d60ef"
+      },
+      {
+        "instance": "b20-training-S2-004",
+        "sha256": "d68ebeaaab1a7c7cd849bb176d51a49d910a73449c426ae1530f985f0557e54a"
+      },
+      {
+        "instance": "b20-training-S2-005",
+        "sha256": "bc149b2a0fd73bf595a1cd24d9f65d5844940bbcb291b30302b997d20c3f7c98"
+      },
+      {
+        "instance": "b20-training-S2-005",
+        "sha256": "f8197b1c03ade29d3de04634df86440af66c9b200e7a73a88d44cda7f3f9dbcb"
+      },
+      {
+        "instance": "b20-training-S2-006",
+        "sha256": "ecdce13e87aa90a435146922abf31db709cd5d0f172bfa19cd15c445b1a6a2da"
+      },
+      {
+        "instance": "b20-training-S2-006",
+        "sha256": "6919431158c0f01cadf0a9c33f21ae3329983de754fb6128a05aa635e637aaa1"
+      },
+      {
+        "instance": "b20-training-S3-001",
+        "sha256": "8b6ce31e4cfe0264df6561d501da83de14491605ad2f6b4a1e0c80ab25f31bbc"
+      },
+      {
+        "instance": "b20-training-S3-001",
+        "sha256": "74a517ac977491ddd587fed30c886071bc0242b28bc243dd48fe80d896f545ac"
+      },
+      {
+        "instance": "b20-training-S3-002",
+        "sha256": "0fd1105e25c20026946a685d328cd674a66a216ab1334891307e6291b68300f1"
+      },
+      {
+        "instance": "b20-training-S3-002",
+        "sha256": "abac3f583bc8ccf887be475e8a496113fed1a85324df8d97b797a5e41a941a7c"
+      },
+      {
+        "instance": "b20-training-S3-003",
+        "sha256": "3dbc5dd4aa22b5d45282974ac559eedd0d5f56b51f2b67b6815365185ecdac4e"
+      },
+      {
+        "instance": "b20-training-S3-003",
+        "sha256": "cc16b76a33924da5a29872a8746825af3041be954367baa39690b9857639a533"
+      },
+      {
+        "instance": "b20-training-S3-004",
+        "sha256": "50ac30b37eb347968fd97cf39a38da4cd3662686cd33ebfc5f05e78adf9a848c"
+      },
+      {
+        "instance": "b20-training-S3-004",
+        "sha256": "cf9dc5be3f6616d2dbe1d0200ed1d9af6814f402d599d0811ca0d5693a4452c6"
+      },
+      {
+        "instance": "b20-training-S3-005",
+        "sha256": "a88e7d85b6ac86e20b749687435a61adec486ff21ece0a3e54830053fe5d4bee"
+      },
+      {
+        "instance": "b20-training-S3-005",
+        "sha256": "4d197f9a998af634d894f893814f7683ce940194bf3cc2ada28c95fd07978adc"
+      },
+      {
+        "instance": "b20-training-S3-006",
+        "sha256": "2165ab257c5405f7586319a8e885bfc4f3a736844ba4a898b90ef706e887e8f2"
+      },
+      {
+        "instance": "b20-training-S3-006",
+        "sha256": "5ffc45c3f3bf96c54807a716699ad59441ba540c2b6f6a5f8bd833326a264132"
+      },
+      {
+        "instance": "b20-training-S4-001",
+        "sha256": "795cdd6d91cd8e1962f0ed8e1653944cac1fed9b6d2a75df9143cbe717b0d722"
+      },
+      {
+        "instance": "b20-training-S4-001",
+        "sha256": "b209b742970f8f8d2b0f4b6feca5971acde8af7b2cbbf911d3d4ebf49a00105a"
+      },
+      {
+        "instance": "b20-training-S4-002",
+        "sha256": "2f4fbc20fb6f15b226639b07c793473dd81743ea0465d574e85402d61b7ea2c3"
+      },
+      {
+        "instance": "b20-training-S4-002",
+        "sha256": "680eafaf5a77917ce687f18b966f679933b0817a3ee378b5c19843d5c923531e"
+      },
+      {
+        "instance": "b20-training-S4-003",
+        "sha256": "9418a8600ded83ab58da5008c668cf8af098457d04f65e5a4247b94f6055a6d4"
+      },
+      {
+        "instance": "b20-training-S4-003",
+        "sha256": "687baa9eb2ba376479a809617ad4cd45bc41b528ed83e488865be6ed4fd7c1e6"
+      },
+      {
+        "instance": "b20-training-S4-004",
+        "sha256": "06b19f7db897d94bd575b3d667d5610369d98f49c32d7232f79b069b3097117f"
+      },
+      {
+        "instance": "b20-training-S4-004",
+        "sha256": "e723790dfd02671fbb8ec5f84122673ecd719b27b6abdca3226122440ed1c2fd"
+      },
+      {
+        "instance": "b20-training-S4-005",
+        "sha256": "081ca7fb01132bb5e1b24012ec795b3e750c51eae4e8a3cf9c28a6334fd48dd3"
+      },
+      {
+        "instance": "b20-training-S4-005",
+        "sha256": "4d1ee3b2d2d04841c9da58e645efabc8688c959ed24370e87e040623ca2a8a7f"
+      },
+      {
+        "instance": "b20-training-S4-006",
+        "sha256": "f4eb22056be7bd24a8f1424742484ad08261210e36c90f32fdc082ff961ef8df"
+      },
+      {
+        "instance": "b20-training-S4-006",
+        "sha256": "3e284900714492bc7a6487bc6eaa648766ecc83fead3418c4206ae691563704b"
+      },
+      {
+        "instance": "b20-training-S5-001",
+        "sha256": "e88d361af2f307a3fe45e00d4873ac6db0d7bcb4f2bb7d9734244c637199eec3"
+      },
+      {
+        "instance": "b20-training-S5-001",
+        "sha256": "a694f1686a51401fe5856a81bbf1d28f3c93b519107d24b244da4354b45b5430"
+      },
+      {
+        "instance": "b20-training-S5-002",
+        "sha256": "d34993d6ae1d9117a278025ceff6a084a60457ecdf71cd4d2d3a1b75d60e9815"
+      },
+      {
+        "instance": "b20-training-S5-002",
+        "sha256": "6713d66061e8e0a8e2f13bb215a687b711170e1ed3b7a429b0d453f0c9f52a29"
+      },
+      {
+        "instance": "b20-training-S5-003",
+        "sha256": "97e0ca4644bec6420e29033745273a0f049be113998f4fa20906482a2b9a3c9e"
+      },
+      {
+        "instance": "b20-training-S5-003",
+        "sha256": "7ec89f709ac2de302608df4a4cb8eeef5eca3d86f96395ff42dac3141a17b0e4"
+      },
+      {
+        "instance": "b20-training-S5-004",
+        "sha256": "2cb857d66b1ad1ccece8154f45dd51737abe7800c714b1bad9f7f9f141dbc772"
+      },
+      {
+        "instance": "b20-training-S5-004",
+        "sha256": "2c58b2d5c808fce479a1ec3187bb273d1e4594c751d495e0976521af9dfd0491"
+      },
+      {
+        "instance": "b20-training-S5-005",
+        "sha256": "11c3ff8e5c579704be348a1cefa3094b07dcc83ff51f40d774423ad5d92fc347"
+      },
+      {
+        "instance": "b20-training-S5-005",
+        "sha256": "b0530fe8764b65890e919e40d66e16a6f45c34b3ab21d7b61d8dbb76c0a00ce9"
+      },
+      {
+        "instance": "b20-training-S5-006",
+        "sha256": "3096965be3644dde6051af820590e1655ba46b20f228afe5260413bd7d6923d7"
+      },
+      {
+        "instance": "b20-training-S5-006",
+        "sha256": "e7bf4529b5923f43cf502ebcf378c40ef0286a4a56e448c6dff56e029452a823"
+      },
+      {
+        "instance": "b20-training-S6-001",
+        "sha256": "cd4b27f85c1a74c29e874e1eeac6d5687118eb85d6d63bbd440d6b36926b8c01"
+      },
+      {
+        "instance": "b20-training-S6-001",
+        "sha256": "2f7db42ec99e816ff4f14d7988491a1c3e2d910364b1f050b88e5fef9e7237e0"
+      },
+      {
+        "instance": "b20-training-S6-002",
+        "sha256": "2e177e5d2b5fff5a1fb0a3192eddf5f2abaac2363e100cd716539cc788ba41d4"
+      },
+      {
+        "instance": "b20-training-S6-002",
+        "sha256": "834e36670429f1f42d1829093210bffa0d35842c7657eca0c2500ab529d96c58"
+      },
+      {
+        "instance": "b20-training-S6-003",
+        "sha256": "ab8ede82d0e576bc003f55653b1fd01b02561439e64d42c54a755898d64176d7"
+      },
+      {
+        "instance": "b20-training-S6-003",
+        "sha256": "55957baadd81004fa8a4e4421725120e97c47418c80b5309d2ba561de33b1a2a"
+      },
+      {
+        "instance": "b20-training-S6-004",
+        "sha256": "69b21d4f29f0202f1d068873421795d267f11f88fa8babb4a44e69e5b5263341"
+      },
+      {
+        "instance": "b20-training-S6-004",
+        "sha256": "cc591dfb0e40f235bce1a3f66650957233385cc06c1d152c62f0e93b119c7e77"
+      },
+      {
+        "instance": "b20-training-S6-005",
+        "sha256": "37e5025054dc0d8efc2578116196eeab51159fb232e93b784b47d2723e0d58f6"
+      },
+      {
+        "instance": "b20-training-S6-005",
+        "sha256": "75f32d47f5fe60540d70f937ab2c10482758d88485d4ae72267fa820018f1a91"
+      },
+      {
+        "instance": "b20-training-S6-006",
+        "sha256": "be1025a7cfc173e703498443e2a6a7d4624311eb945d23b1c414f2c43f3734cf"
+      },
+      {
+        "instance": "b20-training-S6-006",
+        "sha256": "3c02ac79bd91660df0dd58ec915e9e0890c6b02a1781b38b18f7a80bd0dc0bad"
+      },
+      {
+        "instance": "b20-training-S7-001",
+        "sha256": "0e8fa8170b8712740a23937af0035de5024a208cbb1d394b15abf91c39cf52ac"
+      },
+      {
+        "instance": "b20-training-S7-001",
+        "sha256": "68b4d841c49da6042d8430ed2e851e3bbd997500776d1e8df5f8c1bdbda6ff2f"
+      },
+      {
+        "instance": "b20-training-S7-002",
+        "sha256": "71d664d89c6f245a0fb0bde33625551f7c793a0ead37cc508c50199654fc5fa0"
+      },
+      {
+        "instance": "b20-training-S7-002",
+        "sha256": "b3decb4988e9409c4d7ea4a900ddee0ead4e3951b6c1eb9d968861378c8e313a"
+      },
+      {
+        "instance": "b20-training-S7-003",
+        "sha256": "263b9a607e8036053686d1bbb7ea333214430fed434de3aab46b401d89397710"
+      },
+      {
+        "instance": "b20-training-S7-003",
+        "sha256": "fffb54240e5e9555301b03c6834f38ff34f4578461bceeb706dc49e78dc5bf5f"
+      },
+      {
+        "instance": "b20-training-S7-004",
+        "sha256": "589ee46c76d1cd7a719a2433fdb379fd8fa1ccbd619e3497095d4202d4cb4d13"
+      },
+      {
+        "instance": "b20-training-S7-004",
+        "sha256": "9e1d8619f84a6b64cf25fa4192ca318db7dc2ec1e28b616991aba591fde04b00"
+      },
+      {
+        "instance": "b20-training-S7-005",
+        "sha256": "6686817be303b1e66949c4037a04fa5f74cb5591da55a0656e6941193c9840f1"
+      },
+      {
+        "instance": "b20-training-S7-005",
+        "sha256": "428942c9888861801ef11de7823b0438d0b7540c2cef572c933aa1a0e979d14d"
+      },
+      {
+        "instance": "b20-training-S7-006",
+        "sha256": "725da009b417db205922d1a2d68cd1b0090e63132c6cf85f208a3846eb3ab76a"
+      },
+      {
+        "instance": "b20-training-S7-006",
+        "sha256": "a7ecc48fda87b2ec8fa6f6453d3de21b6297faff37b01080baa79ee824b5ee7e"
+      },
+      {
+        "instance": "b20-training-S8-001",
+        "sha256": "2e7fb5ba49c0c875308bd8c4dc454fbb2f62927d67a42a3215bab707059bad63"
+      },
+      {
+        "instance": "b20-training-S8-001",
+        "sha256": "c4dccf9bba4bd9a020f8c372ec654453135c6bcdc133f72d4c641965c940b956"
+      },
+      {
+        "instance": "b20-training-S8-002",
+        "sha256": "ec3d89d3d431f48b1bee0517d3be88eaf15171b1a30a305954f79fb430334fc2"
+      },
+      {
+        "instance": "b20-training-S8-002",
+        "sha256": "f3442ccd8e4d01839e4a44a8600b21fa31fd5038093cf53d49c91b209b975251"
+      },
+      {
+        "instance": "b20-training-S8-003",
+        "sha256": "4993ef4c3d3678248eaafe7d5369f50a7028ddc848b62ccbf3cd5336e6966870"
+      },
+      {
+        "instance": "b20-training-S8-003",
+        "sha256": "a059e79b82ed12ed3ca46e90395c28d06ef9fa4340cdc2ec86eb5fd1e333cf87"
+      },
+      {
+        "instance": "b20-training-S8-004",
+        "sha256": "988638c6a0567600d274154f52144e80232b8ebeb97fca37b9473cd54504ae74"
+      },
+      {
+        "instance": "b20-training-S8-004",
+        "sha256": "cdf01fb89bcd75e79adee901e9434b893dfaf9452a1f13b4bc6a43eb6df441d4"
+      },
+      {
+        "instance": "b20-training-S8-005",
+        "sha256": "a9683d25811ca73f762216f18d54f5d0356a220fcf0ad6e1c656012978ec459d"
+      },
+      {
+        "instance": "b20-training-S8-005",
+        "sha256": "8403385c8527cd7cc6a4641a2ddfd9a69ee71b5701ca36edea22f981a2b05762"
+      },
+      {
+        "instance": "b20-training-S8-006",
+        "sha256": "bfb70f6f9188034688c003d59431ec60a913654978cf1450a7ce814fd0aa0d7c"
+      },
+      {
+        "instance": "b20-training-S8-006",
+        "sha256": "962747f5458f23a46276e9bb3cd41973ceef554a4ea191cdf70ab7a4c933b6f8"
+      }
+    ],
+    "feasible_point_count": 2461494
+  },
+  "scalers": {
+    "I": {
+      "feature_version": "multiscale-shared-v1-evaluation-over-50000",
+      "batch": {
+        "mean": [
+          0.049999999999996866,
+          0.08212037037039022,
+          0.5788981481481954,
+          1.0,
+          1.9253279320987655,
+          2561.682635697512,
+          3268701.776637337,
+          189.1781927876568,
+          9343.44866786226,
+          15.184854853423191,
+          4.855645071175706,
+          0.506453887012759,
+          0.25536193335558954,
+          0.2381841796314546,
+          0.3248674816471295
+        ],
+        "std": [
+          0.025181491424970358,
+          0.05290295405746237,
+          0.2760953652948953,
+          1.0,
+          0.7940260216216514,
+          547.7910660771871,
+          1419989.8171646222,
+          74.29607522369913,
+          893.5236925799832,
+          10.691729678485752,
+          1.905926404523994,
+          0.18920884849737266,
+          0.21263917317703052,
+          0.24897406299246305,
+          0.15065099559214365
+        ]
+      },
+      "candidate": {
+        "mean": [
+          5888181.531836581,
+          7514235177.724008,
+          409.93493083113134,
+          0.0803880093286343,
+          24136.46253761023,
+          0.0,
+          0.48997720303008074,
+          0.4847310106317641,
+          0.7970633353323078,
+          0.08314254002495419,
+          0.24478690664725453,
+          1.001662503028561,
+          0.5,
+          0.125,
+          0.125,
+          0.375,
+          0.375
+        ],
+        "std": [
+          2559302.4481257126,
+          3834774212.276829,
+          53.86391606925756,
+          0.33034472180157864,
+          42399.07259596038,
+          1.0,
+          0.3876335861443899,
+          0.3872980564445183,
+          0.31002901342312394,
+          0.2697789752326393,
+          0.38764499027982713,
+          0.6611603076728185,
+          0.32732683535402723,
+          0.33071891388307384,
+          0.33071891388307384,
+          0.4841229182759271,
+          0.4841229182759271
+        ]
+      },
+      "context": {
+        "mean": [
+          0.41978520449710927,
+          0.41126589005167374,
+          0.4177134654298824,
+          0.08452221148210472,
+          0.1470845135764148,
+          0.04224570051707252,
+          0.28353742848365426,
+          0.1954865202221554,
+          0.31848556223142716,
+          0.6105273571870747,
+          0.724367419686539,
+          0.5281677227703572,
+          0.004100416666666651,
+          0.820083333333335,
+          0.820083333333335
+        ],
+        "std": [
+          0.14163971543675394,
+          0.08575531052435062,
+          0.24880777505982316,
+          0.04390266240303759,
+          0.07485537401932817,
+          0.019879659808714825,
+          0.15341929762592396,
+          0.12823022854132116,
+          0.21111850492032289,
+          0.14513085284764674,
+          0.09145730497537224,
+          0.2959682690902641,
+          0.0005134603130287229,
+          0.10269206260574482,
+          0.10269206260574482
+        ]
+      },
+      "clip": 10.0
+    },
+    "C": {
+      "feature_version": "multiscale-shared-v1-evaluation-over-50000",
+      "batch": {
+        "mean": [
+          0.049999999999985764,
+          0.08212037037031533,
+          0.5788981481481418,
+          1.0,
+          1.0416329089506173,
+          2250.7973731513266,
+          2478381.6728110355,
+          207.93038337027696,
+          9091.59980400736,
+          19.489577577083278,
+          3.646469406649037,
+          0.45737579213313584,
+          0.2098162496453712,
+          0.3328079582216309,
+          0.4012354558536395,
+          0.049999999999985764,
+          0.08212037037031533,
+          0.5788981481481418,
+          1.0,
+          1.0423177083333333,
+          2244.368595222349,
+          2460115.434741271,
+          208.4505423560191,
+          9089.3747301494,
+          19.582017601053423,
+          3.6346746468386653,
+          0.454388082312623,
+          0.210133373721832,
+          0.3354785439656813,
+          0.40222565464745685
+        ],
+        "std": [
+          0.02518149142497242,
+          0.05290295405751795,
+          0.27609536529488377,
+          1.0,
+          0.23614770036188432,
+          431.497318530374,
+          1092830.7418101819,
+          76.77596945378147,
+          818.149076665012,
+          12.310796670659892,
+          1.5294008274810642,
+          0.23375157531189147,
+          0.26310293256633094,
+          0.2819947001834809,
+          0.19529882667785595,
+          0.02518149142497242,
+          0.05290295405751795,
+          0.27609536529488377,
+          1.0,
+          0.2400374330758425,
+          425.93064408508815,
+          1075404.260324048,
+          76.64698542207115,
+          819.910374256237,
+          12.363891378391491,
+          1.513522164633304,
+          0.23533637405687957,
+          0.2634911742286206,
+          0.28362454526698505,
+          0.19556204304626454
+        ]
+      },
+      "candidate": {
+        "mean": [
+          1.204874779434465,
+          0.6023829728630138,
+          0.6024918065715116,
+          10328520.030814607,
+          11335469849.128862,
+          415.77433086236726,
+          0.0037049922146893707,
+          45066.97020704456,
+          0.0,
+          0.5,
+          0.125,
+          0.125,
+          0.0014467592592592592,
+          0.7183641975308642,
+          0.01408179012345679
+        ],
+        "std": [
+          0.5624325303513079,
+          0.4165214346890402,
+          0.4378454084776171,
+          4170092.9777509305,
+          4757228632.883018,
+          22.795092328630655,
+          0.0648041519394938,
+          75211.83912534466,
+          1.0,
+          0.3273268353540162,
+          0.33071891388307384,
+          0.33071891388307384,
+          0.038008764080208035,
+          0.4497967065649971,
+          0.11782823647312997
+        ]
+      },
+      "context": {
+        "mean": [
+          0.23005940076492826,
+          0.1879982066312416,
+          0.3214074010061973,
+          0.03624720765254205,
+          0.08033788498030171,
+          0.040009758808768184,
+          0.17923860526557972,
+          0.0866866388949724,
+          0.2617686028851489,
+          0.3272849589434771,
+          0.39585970693599426,
+          0.41225518095829333,
+          0.5020585802469133,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.138775603965133,
+          0.10421560640610622,
+          0.2065917657611411,
+          0.02562827710214068,
+          0.06513045747230402,
+          0.025791649758944754,
+          0.12540388208111714,
+          0.052030896858473244,
+          0.1829791180523554,
+          0.15601529220968732,
+          0.20883721448209752,
+          0.2513091433457771,
+          0.29915800095850764,
+          1.0,
+          1.0
+        ]
+      },
+      "clip": 10.0
+    },
+    "M": {
+      "feature_version": "multiscale-shared-v1-evaluation-over-50000",
+      "batch": {
+        "mean": [
+          0.049999999999996866,
+          0.08212037037039022,
+          0.5788981481481954,
+          2199.5910493753618,
+          2343687.3519437406,
+          212.16836093696773,
+          9073.27064585082,
+          20.144483242627466,
+          1.0252001350308642,
+          3.5033060868147867,
+          0.4483882051736682,
+          0.20343708416636164,
+          0.34817471065972977,
+          0.408056005152978
+        ],
+        "std": [
+          0.025181491424970358,
+          0.05290295405746237,
+          0.2760953652948953,
+          377.03280137612654,
+          924398.6027977013,
+          75.71921205555178,
+          802.7168371820947,
+          12.153666681945861,
+          0.17525357364976202,
+          1.3659745905511982,
+          0.23571711003101997,
+          0.26605496564618214,
+          0.27995123524273846,
+          0.1934564470020526
+        ]
+      },
+      "candidate": {
+        "mean": [
+          0.5405237686685278,
+          0.062019283529814326,
+          3.859443642992547,
+          -1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.2335796280341762,
+          1.5528142680660424,
+          0.738442037839686,
+          1.0021388785818752,
+          0.5375366454243528,
+          1.009988110543981,
+          1.3746090231397607,
+          0.5593195290460723,
+          0.31200406388855284,
+          0.12867640706536632,
+          0.33075750267230114,
+          1.0239466711522331,
+          1.0900638751700014,
+          1.046261031446262,
+          1.0084752405800117,
+          1.0213311318873437,
+          0.9763364112920312,
+          1.1411288325872875,
+          0.5000689054761739,
+          0.20706570360795307,
+          0.29286539091587,
+          0.34225373499097084,
+          -0.2096329568819496,
+          -0.4627503928960401,
+          0.3078189936065727,
+          0.006336361998125536,
+          0.4837944864629881,
+          -0.033651699251948754,
+          -0.233480190552467,
+          -0.059250623569903335,
+          -0.10493836028061239,
+          0.1641889838505184,
+          0.01149623231869813
+        ],
+        "std": [
+          0.30371101651767046,
+          0.03108938036017402,
+          2.5518158753424784,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.19239676219246438,
+          0.47839442851157693,
+          0.33158357680646205,
+          0.09637171917564069,
+          0.49113708486525137,
+          0.18251694732905813,
+          0.4513819156569255,
+          0.19630184151153593,
+          0.23015006369169655,
+          0.2280253808427345,
+          0.17631388975894968,
+          0.1930915463572297,
+          0.4624624345467852,
+          0.46002388604828287,
+          0.0910800436253689,
+          0.8583605131775224,
+          0.03907383800407582,
+          0.41014318097051256,
+          0.2093450635002118,
+          0.23667752620331578,
+          0.2595938917065293,
+          0.15288339565511494,
+          0.2666467652521534,
+          0.6420144562676287,
+          0.47668349759674544,
+          0.09932440513155086,
+          0.932950714836641,
+          0.19113638690358545,
+          0.5879256054646294,
+          0.2593060229862901,
+          0.2933810729348043,
+          0.28796893334038937,
+          0.21169314066772768
+        ]
+      },
+      "context": {
+        "mean": [
+          0.219201860849909,
+          0.17472050236680933,
+          0.3159264196579039,
+          0.03444823847164505,
+          0.07751844480281198,
+          0.039764013018664675,
+          0.17283346246312056,
+          0.08085279521403334,
+          0.258976999213625,
+          0.312680200331819,
+          0.37850630165808613,
+          0.40643546058607577,
+          0.5248927083333332,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.13012903595342518,
+          0.08731826662951868,
+          0.20255531501099758,
+          0.023690671867856766,
+          0.06402905258948528,
+          0.025937300738836076,
+          0.1200070618819653,
+          0.03710058366887478,
+          0.18100776544142488,
+          0.14281551060904066,
+          0.1984739142958207,
+          0.24759926869730706,
+          0.2795574931389501,
+          1.0,
+          1.0
+        ]
+      },
+      "clip": 10.0
+    }
+  },
+  "dimensions": {
+    "I": [
+      15,
+      17,
+      15
+    ],
+    "C": [
+      30,
+      15,
+      15
+    ],
+    "M": [
+      14,
+      40,
+      15
+    ]
+  },
+  "target_scales": {
+    "I": 0.010289908786578116,
+    "C": 0.00027651224413073117,
+    "M": 0.0004258077483380007
+  },
+  "selected": {
+    "epoch": 30,
+    "score": 0.13390036644254463,
+    "switch_fraction": 0.39544753086419754,
+    "gates": {
+      "I": {
+        "mean_gain": 0.3891691892068094,
+        "switch_fraction": 0.9733796296296297,
+        "per_configuration": {
+          "S0": -0.03396508923749313,
+          "S1": 0.9936975891442409,
+          "S2": -0.005376864563379096,
+          "S3": 0.0011374484248078904,
+          "S4": 2.7171073722908092,
+          "S5": 0.03494499234079492,
+          "S6": -0.20502274553849645,
+          "S7": 0.0,
+          "S8": 0.0
+        },
+        "threshold_scaled": 0.02,
+        "disabled": false,
+        "lambda": 0.0,
+        "mean_raw_gain": 0.004004515459484629,
+        "per_configuration_raw_gain": {
+          "S0": -0.00034949767018179037,
+          "S1": 0.010225057553736814,
+          "S2": -5.532744591495507e-05,
+          "S3": 1.1704240540710148e-05,
+          "S4": 0.02795878702421137,
+          "S5": 0.0003595807837344506,
+          "S6": -0.0021096653507649437,
+          "S7": 0.0,
+          "S8": 0.0
+        }
+      },
+      "C": {
+        "mean_gain": 0.012531910120824575,
+        "switch_fraction": 0.21296296296296297,
+        "per_configuration": {
+          "S0": 0.0014142533903903484,
+          "S1": 0.025316510756059573,
+          "S2": 0.01250286492156708,
+          "S3": -0.00048309671705721176,
+          "S4": 0.01018333400750702,
+          "S5": 5.2260196625837025e-08,
+          "S6": 0.06385327246875774,
+          "S7": 0.0,
+          "S8": 0.0
+        },
+        "threshold_scaled": 0.02,
+        "disabled": false,
+        "lambda": 0.0,
+        "mean_raw_gain": 3.4652265907538254e-06,
+        "per_configuration_raw_gain": {
+          "S0": 3.9105837874633026e-07,
+          "S1": 7.000325202717826e-06,
+          "S2": 3.4571952375259114e-06,
+          "S3": -1.335821573656785e-07,
+          "S4": 2.815816539148558e-06,
+          "S5": 1.445058424772346e-11,
+          "S6": 1.7656211665427236e-05,
+          "S7": 0.0,
+          "S8": 0.0
+        }
+      },
+      "M": {
+        "mean_gain": 0.0,
+        "switch_fraction": 0.0,
+        "per_configuration": {
+          "S0": 0.0,
+          "S1": 0.0,
+          "S2": 0.0,
+          "S3": 0.0,
+          "S4": 0.0,
+          "S5": 0.0,
+          "S6": 0.0,
+          "S7": 0.0,
+          "S8": 0.0
+        },
+        "threshold_scaled": 0.0,
+        "disabled": true,
+        "lambda": 0.0,
+        "mean_raw_gain": 0.0,
+        "per_configuration_raw_gain": {
+          "S0": 0.0,
+          "S1": 0.0,
+          "S2": 0.0,
+          "S3": 0.0,
+          "S4": 0.0,
+          "S5": 0.0,
+          "S6": 0.0,
+          "S7": 0.0,
+          "S8": 0.0
+        }
+      }
+    }
+  },
+  "checkpoints": [
+    "member_0.pt"
+  ],
+  "checkpoint_sha256": {
+    "member_0.pt": "c88fb2d19f42ffdf92e6b2521c2cf4723588fe3e3127bb731253f85b9a609504"
+  },
+  "training_states": {
+    "I": 2592,
+    "C": 1296,
+    "M": 2592
+  },
+  "validation_states": {
+    "I": 864,
+    "C": 432,
+    "M": 864
+  },
+  "loss": "legal-pair magnitude-weighted softplus ranking; NO regression; task/configuration equal",
+  "new_ppo_updates": 0,
+  "training_seconds_this_invocation": 1302.5052593800356,
+  "pilot": {
+    "protocol": "alpha08-single-ppo-all9-v1",
+    "configurations": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "population": 250,
+    "budget": 5000,
+    "milestones": [
+      5000
+    ],
+    "updates": 3,
+    "episodes_per_update": 9,
+    "training_seed_base": 270100000,
+    "optimizer_seed_base": 270200000,
+    "optimizer_steps": 48,
+    "minibatch_per_component": 32,
+    "learning_rate": 3e-05,
+    "critic_learning_rate": 0.001,
+    "clip_ratio": 0.2,
+    "target_kl": 0.03,
+    "reference_kl_coefficient": 0.02,
+    "value_coefficient": 0.5,
+    "max_grad_norm": 1.0,
+    "temperature_grid": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "calibration_states_per_component_per_configuration": 48,
+    "calibration_target_mean_top_probability": 0.75,
+    "uniform_exploration": 0.01,
+    "reward": "terminal HV(policy) minus terminal HV(frozen shared greedy), same training instance/algorithm seed/scenarios; frozen training normalization",
+    "advantage": "paired terminal return minus old critic, standardized per component with equal episode weights, fixed for this update",
+    "weighting": "each optimizer step averages I/C/M losses equally; episodes are sampled equally within each component",
+    "critic": "value head learns paired terminal return; critic gradient does not modify shared actor representation",
+    "tuning": "First validation instance of every S0-S8 configuration, three common seeds; frozen-training HV.",
+    "confirmation": "Second validation instance of every S0-S8 configuration, three common seeds; selected checkpoint and u0 greedy; no reselection.",
+    "selection": "Select among u0,u1,u2,u3 by configuration-equal mean paired final HV difference versus u0 on tuning; ties earlier; u0 is eligible.",
+    "new_searches": "198 if u0 selected, otherwise 225, excluding final evaluation panels",
+    "new_objective_evaluations_maximum": 1125000,
+    "first_preview": "Complete tuning panel after update 1; no outcome-based early stopping.",
+    "final_test_opened": false,
+    "qualification": "Single member from initialization through all updates and deployment. All S0-S8 covered every update. Reused validation and 54 development pairs are development evidence; no independent-test claim.",
+    "training_member": 991001,
+    "validation_seeds": [
+      996001,
+      996002,
+      996003
+    ],
+    "screen_seeds": [
+      993001,
+      993002,
+      993003
+    ],
+    "development": "New P80 final searches; no P90 models, labels or search results reused.",
+    "invocation_seconds": 172800,
+    "task_timeout_seconds": 14400,
+    "temperatures": {
+      "I": 0.1,
+      "C": 0.25,
+      "M": 1.0
+    }
+  },
+  "fine_tuning_provenance": {
+    "alpha": 0.8,
+    "plan_sha256": "a9867e8b673d1b73b0691e0812ead8225b86cfd8ee4fd931db025c76eb81e807",
+    "training_configurations": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "member": 991001
+  },
+  "terminal_checkpoint": true,
+  "optimizer_sha256": "bacec5dd7dffbca00a81aa8c87b504ff078dd46ecd1a24f627cace18027ef09d"
+}

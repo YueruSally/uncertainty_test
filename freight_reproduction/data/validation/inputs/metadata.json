@@ -1,0 +1,106 @@
+{
+  "shared_model": {
+    "dimensions": {
+      "I": [
+        15,
+        17,
+        15
+      ],
+      "C": [
+        30,
+        15,
+        15
+      ],
+      "M": [
+        14,
+        40,
+        15
+      ]
+    },
+    "settings": {
+      "width": 16,
+      "configurations": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "gate_lambda": [
+        0.0
+      ],
+      "gate_threshold_scaled": [
+        0.0,
+        0.02,
+        0.05
+      ]
+    },
+    "target_scales": {
+      "I": 0.010289908786578116,
+      "C": 0.00027651224413073117,
+      "M": 0.0004258077483380007
+    },
+    "plan_sha256": "e5f4b7486a2d6d27feb74cd7783f406c579f70b6c46ce3dd69ab6815f6a844af",
+    "weights": {
+      "10": "cf6a62eeccf25e542e0c6eead9f2ecc5d582094b8caae1d2864f2c1642e56b64",
+      "20": "abb1a4cad6414a3661a1c2ec078111b641ee2358db70bf5868c8892d5e2af8c8",
+      "30": "eee86f548013663710a4a0272b9ec23dfb4d74bbcccc00c4c010c08ea5f05f47"
+    }
+  },
+  "independent_model": {
+    "dimensions": {
+      "I": [
+        15,
+        17,
+        15
+      ],
+      "C": [
+        30,
+        15,
+        15
+      ],
+      "M": [
+        14,
+        40,
+        15
+      ]
+    },
+    "settings": {
+      "width": 16,
+      "configurations": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "gate_lambda": [
+        0.0
+      ],
+      "gate_threshold_scaled": [
+        0.0,
+        0.02,
+        0.05
+      ]
+    },
+    "target_scales": {
+      "I": 0.010289908786578116,
+      "C": 0.00027651224413073117,
+      "M": 0.0004258077483380007
+    },
+    "plan_sha256": "8d4fc3a47f339ff9563499c704c9b8f4cef4c89a4a652a45e2d2d26a33a43454",
+    "weights": {
+      "10": "051fce6e1f796282c284043d6ed470b21921c3734e1371e5e297ddb6992aa5cf",
+      "20": "d3bf6f6517225d8bfb39c1b6acd02f1ce09f8ec13b5a87ec26f30a6a27330c7e",
+      "30": "1eab866d004aa0b79df7f5844332387d38aaf74560aab87bc903d1d13ce3ee6e"
+    }
+  }
+}

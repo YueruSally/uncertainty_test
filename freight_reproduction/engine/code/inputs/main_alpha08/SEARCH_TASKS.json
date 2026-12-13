@@ -1,0 +1,6050 @@
+[
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-001",
+    "instance": "joint-confirm-S0-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S0-002",
+    "instance": "joint-confirm-S0-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-001",
+    "instance": "joint-confirm-S1-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S1-002",
+    "instance": "joint-confirm-S1-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-001",
+    "instance": "joint-confirm-S2-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S2-002",
+    "instance": "joint-confirm-S2-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-001",
+    "instance": "joint-confirm-S3-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S3-002",
+    "instance": "joint-confirm-S3-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-001",
+    "instance": "joint-confirm-S4-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S4-002",
+    "instance": "joint-confirm-S4-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-001",
+    "instance": "joint-confirm-S5-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S5-002",
+    "instance": "joint-confirm-S5-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-001",
+    "instance": "joint-confirm-S6-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S6-002",
+    "instance": "joint-confirm-S6-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-001",
+    "instance": "joint-confirm-S7-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S7-002",
+    "instance": "joint-confirm-S7-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-001",
+    "instance": "joint-confirm-S8-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_RULE",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_LEARN",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_RULE",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_LEARN",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "I_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "C_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_RULE",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "M_LEARN",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_HEURISTIC",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_INDEPENDENT",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_RANDOM_RATE_CONTROLLED",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "ICM_SHARED_ZERO_THRESHOLD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table5/joint-confirm-S8-002",
+    "instance": "joint-confirm-S8-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-001",
+    "instance": "single-large-S10-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-002",
+    "instance": "single-large-S10-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S10-003",
+    "instance": "single-large-S10-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-001",
+    "instance": "single-large-S11-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-002",
+    "instance": "single-large-S11-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S11-003",
+    "instance": "single-large-S11-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-001",
+    "instance": "single-large-S9-001",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-002",
+    "instance": "single-large-S9-002",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "BASE",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "BASE",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "BASE",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "ICM_TERMINAL_PPO",
+    "seed": 264000003
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000001
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000002
+  },
+  {
+    "dataset": "main_alpha08",
+    "group_folder": "Table6/single-large-S9-003",
+    "instance": "single-large-S9-003",
+    "method": "NSGA2_STANDARD",
+    "seed": 264000003
+  }
+]

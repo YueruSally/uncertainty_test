@@ -1,0 +1,16 @@
+{
+  "python": "3.10.9",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "hostname": "lnx-grid-41.lunet.lboro.ac.uk",
+  "packages": {
+    "numpy": "1.23.5",
+    "scipy": "1.10.0",
+    "pandas": "2.2.3",
+    "openpyxl": "3.1.5",
+    "torch": "1.12.1",
+    "matplotlib": "3.7.0",
+    "networkx": "3.4.2"
+  },
+  "captured_utc": "2026-11-30T11:43:58.238936+00:00",
+  "qualification": "Installed packaging environment; source search commits and runtimes are retained separately"
+}

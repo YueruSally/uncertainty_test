@@ -1,0 +1,8459 @@
+[
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0000",
+    "decision_fingerprint": "f759c2168e32db3bc921ed5da60580922ec3fc5902e5bbcefbcb7678377ce72f",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Nanjing",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1845,
+            "nodes": [
+              "Lianyungang",
+              "Qingdao",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5247,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 2862,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Munich",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Nuremberg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5389,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 3062,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5127,
+            "nodes": [
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 2401,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 0.47963117489895185,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.5203688251010482,
+            "path_id": 247,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1097,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 114,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 0.2622024536405334,
+            "path_id": 1645,
+            "nodes": [
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.30749849728922873,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Tianjin",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.4302990490702379,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9477892.243142603,
+      "emission": 7572161594.206959,
+      "makespan": 745.6077721568208
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.0,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.09,
+      "1": 0.65,
+      "2": 0.0,
+      "3": 1.0,
+      "4": 0.36,
+      "5": 0.99,
+      "6": 0.91,
+      "7": 0.56,
+      "8": 0.16,
+      "9": 0.91,
+      "10": 0.69,
+      "11": 0.8,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.27,
+      "15": 0.98,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.99,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.59,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.98,
+      "26": 0.98,
+      "27": 0.99,
+      "28": 0.72,
+      "29": 0.92
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.996260759011742,
+      "late_teu_h": 45314.84104750291,
+      "max_observed_late_h": 246.30800469334224,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.0,
+      "mean_arrival_h_sum": 13488.028484819288,
+      "wait_teu_h": 316306.1520316312,
+      "trans_teu_h": 46650.99376200613,
+      "trans_cost": 1156210.3209273615,
+      "carbon_cost": 92539.49641491802,
+      "scenario_cost_mean": 9147043.419785332,
+      "scenario_emission_mean": 7567799857.2796755,
+      "scenario_time_mean": 626.7895235359108,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0001",
+    "decision_fingerprint": "d08e88ead001b77c791ed2d402cfe96303d343416ba7e908cbe8e276ef0e53c5",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 852,
+            "nodes": [
+              "Chongqing",
+              "Suzhou",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": 1815,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Duisburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 3062,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Suzhou",
+              "Shanghai",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 0.29642866024552306,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.5139560381263485,
+            "path_id": 1540,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.18961530162812848,
+            "path_id": 1405,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1221,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1028,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Kazan",
+              "Minsk",
+              "Lodz",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 3338,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Ningbo",
+              "Rotterdam",
+              "Hamburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 0.27464119116894936,
+            "path_id": 3471,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.28729375220600095,
+            "path_id": 3554,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.43806505662504974,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Minsk",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Tianjin",
+              "Erenhot",
+              "Moscow",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9614549.966764651,
+      "emission": 8241761888.895992,
+      "makespan": 738.951036741243
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.2,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.28,
+      "1": 0.65,
+      "2": 0.99,
+      "3": 1.0,
+      "4": 0.59,
+      "5": 0.99,
+      "6": 1.0,
+      "7": 0.66,
+      "8": 0.2,
+      "9": 0.99,
+      "10": 1.0,
+      "11": 0.76,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.27,
+      "15": 0.99,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.8,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.47,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.94,
+      "26": 0.98,
+      "27": 0.97,
+      "28": 0.72,
+      "29": 0.94
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.9701333333333333,
+      "late_teu_h": 25892.67451224296,
+      "max_observed_late_h": 203.1494325952233,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.2,
+      "mean_arrival_h_sum": 13033.951662781803,
+      "wait_teu_h": 268656.20213513554,
+      "trans_teu_h": 45013.37583554034,
+      "trans_cost": 1125286.959673987,
+      "carbon_cost": 99924.8122383984,
+      "scenario_cost_mean": 9311423.686537512,
+      "scenario_emission_mean": 8236687901.104339,
+      "scenario_time_mean": 596.6643467650046,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0002",
+    "decision_fingerprint": "2d7b06e9a6469583e3a5c8f592ef1f23ed508baed4177b9515f07d51356fe325",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 852,
+            "nodes": [
+              "Chongqing",
+              "Suzhou",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Nanjing",
+              "Lianyungang",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Munich",
+              "Prague",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Munich",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Duisburg",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Antwerp",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 3062,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1517,
+            "nodes": [
+              "Qingdao",
+              "Shenyang",
+              "Tianjin",
+              "Erenhot",
+              "Moscow",
+              "Minsk",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 0.47963117489895185,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.5203688251010482,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Warsaw",
+              "Malaszewicze",
+              "Duisburg"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9688193.953010038,
+      "emission": 8184265192.822813,
+      "makespan": 650.6763645102183
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.0,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.5,
+      "1": 0.65,
+      "2": 0.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.99,
+      "6": 0.91,
+      "7": 0.66,
+      "8": 0.99,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.8,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.3,
+      "15": 0.99,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.99,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.47,
+      "22": 1.0,
+      "23": 0.99,
+      "24": 1.0,
+      "25": 0.98,
+      "26": 0.88,
+      "27": 0.97,
+      "28": 0.72,
+      "29": 0.94
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.98756,
+      "late_teu_h": 30356.07164059251,
+      "max_observed_late_h": 275.2589242475701,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.0,
+      "mean_arrival_h_sum": 13001.485833910283,
+      "wait_teu_h": 282470.17438108724,
+      "trans_teu_h": 45928.01772296478,
+      "trans_cost": 1137883.5189752935,
+      "carbon_cost": 111043.36691246681,
+      "scenario_cost_mean": 9345057.82328428,
+      "scenario_emission_mean": 8181329724.795603,
+      "scenario_time_mean": 551.2346679756863,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0003",
+    "decision_fingerprint": "9565e29e5198221c966d4d1013458cde2132c7faaf44a24ffa4d2f8077280446",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Khorgos",
+              "Almaty",
+              "Minsk",
+              "Malaszewicze",
+              "Warsaw",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Lianyungang",
+              "Hamburg",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Munich",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Antwerp",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 4587,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Nuremberg",
+              "Munich",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 0.6415085772211804,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Hamburg",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          },
+          {
+            "share": 0.3584914227788196,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Nanjing",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Ningbo",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 0.2622024536405334,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.30749849728922873,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Tianjin",
+              "Erenhot",
+              "Moscow",
+              "Minsk",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.4302990490702379,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9562519.286582168,
+      "emission": 7148029184.605556,
+      "makespan": 769.1814990974564
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.01,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.47,
+      "1": 0.63,
+      "2": 0.01,
+      "3": 1.0,
+      "4": 0.33,
+      "5": 0.29,
+      "6": 0.88,
+      "7": 0.56,
+      "8": 0.16,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.79,
+      "12": 0.15,
+      "13": 1.0,
+      "14": 0.27,
+      "15": 0.98,
+      "16": 0.67,
+      "17": 0.84,
+      "18": 0.81,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.59,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.98,
+      "26": 0.98,
+      "27": 0.89,
+      "28": 0.72,
+      "29": 0.04
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.93028,
+      "late_teu_h": 58701.28038789071,
+      "max_observed_late_h": 275.1584863118875,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.01,
+      "mean_arrival_h_sum": 14081.683750584145,
+      "wait_teu_h": 356387.6546347196,
+      "trans_teu_h": 45447.25065440985,
+      "trans_cost": 1129465.5327204927,
+      "carbon_cost": 94755.06801739485,
+      "scenario_cost_mean": 9092568.270877093,
+      "scenario_emission_mean": 7144035475.284179,
+      "scenario_time_mean": 646.745451422164,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0004",
+    "decision_fingerprint": "4a832988e6a2b3e121df3e985658be3d411d95b7adcf9fef7aeab886583065c4",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Khorgos",
+              "Almaty",
+              "Minsk",
+              "Warsaw",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 4564,
+            "nodes": [
+              "Hefei",
+              "Lianyungang",
+              "Hamburg",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Shanghai",
+              "Hamburg",
+              "Prague",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5389,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Tianjin",
+              "Lianyungang",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Antwerp",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1221,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 3824,
+            "nodes": [
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9458293.02235733,
+      "emission": 8282590585.08623,
+      "makespan": 746.8765605046168
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.16,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.16,
+      "1": 0.5,
+      "2": 0.99,
+      "3": 1.0,
+      "4": 0.33,
+      "5": 0.94,
+      "6": 0.91,
+      "7": 0.66,
+      "8": 0.16,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.84,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.28,
+      "15": 0.95,
+      "16": 1.0,
+      "17": 0.99,
+      "18": 0.97,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 1.0,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.98,
+      "26": 0.98,
+      "27": 0.96,
+      "28": 0.46,
+      "29": 0.92
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.9296862539718709,
+      "late_teu_h": 30766.94068504716,
+      "max_observed_late_h": 215.8518408247072,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.16,
+      "mean_arrival_h_sum": 12782.919955127298,
+      "wait_teu_h": 277617.83824940916,
+      "trans_teu_h": 40256.03999999999,
+      "trans_cost": 1073360.0,
+      "carbon_cost": 85202.34367118876,
+      "scenario_cost_mean": 9179473.010348968,
+      "scenario_emission_mean": 8278154835.787333,
+      "scenario_time_mean": 602.7508000363279,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0005",
+    "decision_fingerprint": "f9915ef24596ea807b07e7d0a12e6112f8785b135503792c0d6abebae58e9676",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 0.8333333333333334,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Nanjing",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.16666666666666669,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": 1815,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5247,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5389,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Tianjin",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 0.29642866024552306,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.5139560381263485,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Antwerp",
+              "Rotterdam",
+              "Duisburg",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.18961530162812848,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Nanjing",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 0.47963117489895185,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.5203688251010482,
+            "path_id": 247,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1097,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 114,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Berlin",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Minsk",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9591380.01803153,
+      "emission": 7873703631.030193,
+      "makespan": 741.0236387446527
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.0,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.09,
+      "1": 0.65,
+      "2": 0.0,
+      "3": 1.0,
+      "4": 0.36,
+      "5": 0.99,
+      "6": 0.88,
+      "7": 0.56,
+      "8": 0.05,
+      "9": 0.99,
+      "10": 1.0,
+      "11": 0.8,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.27,
+      "15": 0.99,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.99,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.59,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.98,
+      "26": 0.98,
+      "27": 0.97,
+      "28": 0.72,
+      "29": 0.92
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.83884,
+      "late_teu_h": 43519.93177865427,
+      "max_observed_late_h": 271.34540332784127,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.0,
+      "mean_arrival_h_sum": 13319.536460221763,
+      "wait_teu_h": 305873.00364103104,
+      "trans_teu_h": 45434.742031114496,
+      "trans_cost": 1144315.2420728547,
+      "carbon_cost": 91864.97686955777,
+      "scenario_cost_mean": 9241222.922109857,
+      "scenario_emission_mean": 7870409828.317685,
+      "scenario_time_mean": 607.7072819004512,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0008",
+    "decision_fingerprint": "faa1655d1c09db9baf593c7582511461412659a152ad4bc2683d652d3d7544a8",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Xiangyang",
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Xiangyang",
+              "Erenhot",
+              "Moscow",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 498,
+            "nodes": [
+              "Lianyungang",
+              "Nanjing",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5247,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Tianjin",
+              "Shenyang",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Bratislava",
+              "Vienna",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5127,
+            "nodes": [
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 234,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Xiangyang",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Urumqi",
+              "Alashankou",
+              "Dostyk",
+              "Altynkol",
+              "Bishkek",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Prague",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9770765.50972176,
+      "emission": 8646781246.228928,
+      "makespan": 640.5128376256702
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.03,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.5,
+      "1": 0.65,
+      "2": 0.03,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.98,
+      "6": 0.91,
+      "7": 0.56,
+      "8": 0.32,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.8,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.91,
+      "15": 0.99,
+      "16": 1.0,
+      "17": 0.99,
+      "18": 0.99,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.53,
+      "22": 1.0,
+      "23": 0.99,
+      "24": 1.0,
+      "25": 0.94,
+      "26": 0.98,
+      "27": 0.99,
+      "28": 0.72,
+      "29": 0.95
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.9769200000000001,
+      "late_teu_h": 31196.90111272922,
+      "max_observed_late_h": 234.62458917170272,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.03,
+      "mean_arrival_h_sum": 12806.803791033017,
+      "wait_teu_h": 284871.3115256406,
+      "trans_teu_h": 36284.82000000001,
+      "trans_cost": 1008394.0,
+      "carbon_cost": 94250.16692376322,
+      "scenario_cost_mean": 9421773.094998833,
+      "scenario_emission_mean": 8643510490.667768,
+      "scenario_time_mean": 544.9873455475966,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0009",
+    "decision_fingerprint": "d32ca1961ebde8f2ebf09eda8ad42f120532aa9546d7e202743006b6defeb71a",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Suzhou",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Lianyungang",
+              "Hamburg",
+              "Berlin",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": 1815,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Munich",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 0.33032022585742965,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          },
+          {
+            "share": 0.6696797741425703,
+            "path_id": 4335,
+            "nodes": [
+              "Ningbo",
+              "Shanghai",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5469,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Antwerp",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Zhengzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 0.29642866024552306,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.5139560381263485,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "rail",
+              "road"
+            ]
+          },
+          {
+            "share": 0.18961530162812848,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Nuremberg",
+              "Munich",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 0.6415085772211804,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Hamburg",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          },
+          {
+            "share": 0.3584914227788196,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 0.38410658676148896,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road"
+            ]
+          },
+          {
+            "share": 0.3103655143060117,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Qingdao",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.3055278989324993,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 0.47963117489895185,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          },
+          {
+            "share": 0.5203688251010482,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "water",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9762525.556737129,
+      "emission": 7324875873.911053,
+      "makespan": 767.3294312466514
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.0,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.54,
+      "1": 0.65,
+      "2": 0.0,
+      "3": 1.0,
+      "4": 0.59,
+      "5": 0.99,
+      "6": 0.76,
+      "7": 0.56,
+      "8": 0.04,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.8,
+      "12": 0.15,
+      "13": 1.0,
+      "14": 0.3,
+      "15": 0.99,
+      "16": 0.83,
+      "17": 0.84,
+      "18": 0.93,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.05,
+      "22": 1.0,
+      "23": 0.6,
+      "24": 1.0,
+      "25": 0.94,
+      "26": 0.98,
+      "27": 0.89,
+      "28": 0.72,
+      "29": 0.04
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.8985915999689954,
+      "late_teu_h": 64530.81357793713,
+      "max_observed_late_h": 277.4374715467893,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.0,
+      "mean_arrival_h_sum": 14203.227171243434,
+      "wait_teu_h": 375067.45911836124,
+      "trans_teu_h": 43639.7985174378,
+      "trans_cost": 1096319.823187154,
+      "carbon_cost": 97076.2243798966,
+      "scenario_cost_mean": 9349208.755377293,
+      "scenario_emission_mean": 7319754166.762115,
+      "scenario_time_mean": 641.6170824752758,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0010",
+    "decision_fingerprint": "11cc26601d41832224426dbf95cf207cc99b6ceade67b21e578f3ca82e91f610",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Xiangyang",
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Nanjing",
+              "Lianyungang",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Nanjing",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 0.238900943433073,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water",
+              "water"
+            ]
+          },
+          {
+            "share": 0.761099056566927,
+            "path_id": 1852,
+            "nodes": [
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg",
+              "Munich",
+              "Nuremberg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Hamburg",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5389,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam"
+            ],
+            "modes": [
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Suzhou",
+              "Shanghai",
+              "Hamburg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 0.29642866024552306,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Nuremberg",
+              "Munich",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.5139560381263485,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Lianyungang",
+              "Hamburg",
+              "Budapest",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          },
+          {
+            "share": 0.18961530162812848,
+            "path_id": 1405,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Rotterdam",
+              "Duisburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Nanjing",
+              "Erenhot",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Ningbo",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Warsaw",
+              "Malaszewicze",
+              "Duisburg"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Rotterdam",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Shanghai",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "rail",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 9641010.392617727,
+      "emission": 8066721779.23746,
+      "makespan": 653.1115631543639
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.01,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.72,
+      "1": 0.63,
+      "2": 0.01,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.98,
+      "6": 0.92,
+      "7": 0.66,
+      "8": 0.1,
+      "9": 0.91,
+      "10": 1.0,
+      "11": 0.8,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 0.28,
+      "15": 0.98,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.93,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 0.3,
+      "22": 1.0,
+      "23": 0.98,
+      "24": 1.0,
+      "25": 0.94,
+      "26": 0.98,
+      "27": 0.97,
+      "28": 0.72,
+      "29": 0.92
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.8515723589807375,
+      "late_teu_h": 39627.100946667895,
+      "max_observed_late_h": 275.1584863118875,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.01,
+      "mean_arrival_h_sum": 13185.934381718189,
+      "wait_teu_h": 304647.33842028934,
+      "trans_teu_h": 42000.28161579418,
+      "trans_cost": 1082204.9179680801,
+      "carbon_cost": 100564.40579207048,
+      "scenario_cost_mean": 9345569.925839573,
+      "scenario_emission_mean": 8064130351.58561,
+      "scenario_time_mean": 561.709222149197,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  },
+  {
+    "method": "ICM_SHARED_SUPERVISED",
+    "source_run": "joint-confirm-S7-001",
+    "source_solution_id": "joint-confirm-S7-001-solution-0011",
+    "decision_fingerprint": "45d26919a3b600aabb88df93413888b73ac49bf4bec29186e2fafcde380e55c6",
+    "decision": [
+      {
+        "origin": "Chongqing",
+        "destination": "Lodz",
+        "batch_id": 5,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Chongqing",
+              "Xiangyang",
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Kazan",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Hefei",
+        "destination": "Prague",
+        "batch_id": 24,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Hefei",
+              "Xiangyang",
+              "Erenhot",
+              "Moscow",
+              "Prague"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Berlin",
+        "batch_id": 26,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Hamburg",
+              "Duisburg",
+              "Berlin"
+            ],
+            "modes": [
+              "water",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Nuremberg",
+        "batch_id": 3,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Lianyungang",
+              "Nanjing",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Lianyungang",
+        "destination": "Rotterdam",
+        "batch_id": 10,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1850,
+            "nodes": [
+              "Lianyungang",
+              "Erenhot",
+              "Moscow",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Nanjing",
+        "destination": "Vienna",
+        "batch_id": 11,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Nanjing",
+              "Lianyungang",
+              "Rotterdam",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Berlin",
+        "batch_id": 28,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 5330,
+            "nodes": [
+              "Ningbo",
+              "Suzhou",
+              "Zhengzhou",
+              "Dalian",
+              "Qingdao",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Warsaw",
+              "Lodz",
+              "Berlin"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "road",
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Nuremberg",
+        "batch_id": 15,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 2899,
+            "nodes": [
+              "Ningbo",
+              "Hefei",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Moscow",
+              "Budapest",
+              "Prague",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "road",
+              "road",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Prague",
+        "batch_id": 23,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 4187,
+            "nodes": [
+              "Ningbo",
+              "Rotterdam",
+              "Prague"
+            ],
+            "modes": [
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Ningbo",
+        "destination": "Rotterdam",
+        "batch_id": 29,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Ningbo",
+              "Suzhou",
+              "Xiangyang",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Moscow",
+              "Duisburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Budapest",
+        "batch_id": 16,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shenyang",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Moscow",
+              "Bratislava",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "rail",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Hamburg",
+        "batch_id": 25,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Hamburg"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Qingdao",
+        "destination": "Vienna",
+        "batch_id": 8,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Qingdao",
+              "Shanghai",
+              "Hamburg",
+              "Berlin",
+              "Prague",
+              "Vienna"
+            ],
+            "modes": [
+              "water",
+              "water",
+              "rail",
+              "rail",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Shanghai",
+        "destination": "Munich",
+        "batch_id": 27,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Shanghai",
+              "Qingdao",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Minsk",
+              "Hamburg",
+              "Nuremberg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Lodz",
+        "batch_id": 13,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 1,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 288,
+            "nodes": [
+              "Suzhou",
+              "Erenhot",
+              "Moscow",
+              "Lodz",
+              "Prague",
+              "Berlin",
+              "Antwerp",
+              "Rotterdam",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road",
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Munich",
+        "batch_id": 2,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 234,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Rotterdam",
+              "Antwerp",
+              "Duisburg",
+              "Munich"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Suzhou",
+        "destination": "Rotterdam",
+        "batch_id": 7,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Suzhou",
+              "Shanghai",
+              "Hamburg",
+              "Rotterdam"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 6,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 1047,
+            "nodes": [
+              "Wuhan",
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Yekaterinburg",
+              "Berlin",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Budapest",
+        "batch_id": 20,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Malaszewicze",
+              "Budapest"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Duisburg",
+        "batch_id": 4,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Erenhot",
+              "Moscow",
+              "Hamburg",
+              "Duisburg"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Wuhan",
+        "destination": "Vienna",
+        "batch_id": 17,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Wuhan",
+              "Lianyungang",
+              "Rotterdam",
+              "Bratislava",
+              "Vienna"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Lodz",
+        "batch_id": 22,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Urumqi",
+              "Alashankou",
+              "Dostyk",
+              "Altynkol",
+              "Bishkek",
+              "Moscow",
+              "Lodz"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road",
+              "rail"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Xi'an",
+        "destination": "Nuremberg",
+        "batch_id": 0,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Xi'an",
+              "Lianyungang",
+              "Hamburg",
+              "Antwerp",
+              "Duisburg",
+              "Nuremberg"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Budapest",
+        "batch_id": 18,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Yiwu",
+              "Ningbo",
+              "Rotterdam",
+              "Prague",
+              "Budapest"
+            ],
+            "modes": [
+              "road",
+              "water",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Yiwu",
+        "destination": "Duisburg",
+        "batch_id": 14,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": 2646,
+            "nodes": [
+              "Yiwu",
+              "Zhengzhou",
+              "Manzhouli",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Volgograd",
+              "Duisburg"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Lodz",
+        "batch_id": 9,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Erenhot",
+              "Moscow",
+              "Minsk",
+              "Lodz"
+            ],
+            "modes": [
+              "road",
+              "rail",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Prague",
+        "batch_id": 21,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Tianjin",
+              "Zabaykalsk",
+              "Novosibirsk",
+              "Omsk",
+              "Yekaterinburg",
+              "Prague"
+            ],
+            "modes": [
+              "road",
+              "road",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Rotterdam",
+        "batch_id": 19,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Qingdao",
+              "Lianyungang",
+              "Rotterdam"
+            ],
+            "modes": [
+              "rail",
+              "road",
+              "water"
+            ]
+          }
+        ]
+      },
+      {
+        "origin": "Zhengzhou",
+        "destination": "Vienna",
+        "batch_id": 12,
+        "allocations": [
+          {
+            "share": 1.0,
+            "path_id": -1,
+            "nodes": [
+              "Zhengzhou",
+              "Manzhouli",
+              "Yekaterinburg",
+              "Prague",
+              "Nuremberg",
+              "Vienna"
+            ],
+            "modes": [
+              "rail",
+              "rail",
+              "road",
+              "road",
+              "road"
+            ]
+          }
+        ]
+      }
+    ],
+    "optimisation_objectives": {
+      "cost": 11357433.093498025,
+      "emission": 12636237847.796825,
+      "makespan": 634.8247428975112
+    },
+    "training_feasible": true,
+    "training_punctuality_diagnostic_min_on_time_probability": 0.03,
+    "training_punctuality_diagnostic_batch_on_time_probability": {
+      "0": 0.75,
+      "1": 0.99,
+      "2": 0.03,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.98,
+      "6": 1.0,
+      "7": 0.48,
+      "8": 0.16,
+      "9": 1.0,
+      "10": 1.0,
+      "11": 0.79,
+      "12": 1.0,
+      "13": 1.0,
+      "14": 1.0,
+      "15": 1.0,
+      "16": 1.0,
+      "17": 0.84,
+      "18": 0.99,
+      "19": 0.68,
+      "20": 1.0,
+      "21": 1.0,
+      "22": 1.0,
+      "23": 0.99,
+      "24": 1.0,
+      "25": 0.53,
+      "26": 0.96,
+      "27": 1.0,
+      "28": 1.0,
+      "29": 0.98
+    },
+    "training_violation": {
+      "miss_alloc": 0.0,
+      "miss_tt": 0.0,
+      "cap_excess": 0.0,
+      "border_cap_excess": 0.0,
+      "max_border_util": 0.9982285714285715,
+      "late_teu_h": 29130.682989887202,
+      "max_observed_late_h": 234.62458917170272,
+      "normalized_violation": 0.0,
+      "min_on_time_prob": 0.03,
+      "mean_arrival_h_sum": 11765.863569726007,
+      "wait_teu_h": 248230.08687869608,
+      "trans_teu_h": 41004.660000000025,
+      "trans_cost": 1357163.0,
+      "carbon_cost": 112201.98612511129,
+      "scenario_cost_mean": 11172049.082714861,
+      "scenario_emission_mean": 12633018448.05842,
+      "scenario_time_mean": 547.5394867350653,
+      "risk_metric": "ccp"
+    },
+    "random_seeds": {
+      "algorithm": 993002,
+      "path": 161000700,
+      "training": 162000007
+    },
+    "configuration": {
+      "population": 250,
+      "generations": 1000000,
+      "alpha": 1.0
+    }
+  }
+]

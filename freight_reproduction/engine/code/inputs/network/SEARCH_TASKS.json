@@ -1,0 +1,758 @@
+[
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-small",
+    "instance": "network-p80-S0-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-001-large",
+    "instance": "network-p80-S0-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-small",
+    "instance": "network-p80-S0-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S0-002-large",
+    "instance": "network-p80-S0-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-small",
+    "instance": "network-p80-S7-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-001-large",
+    "instance": "network-p80-S7-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-small",
+    "instance": "network-p80-S7-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S7-002-large",
+    "instance": "network-p80-S7-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-small",
+    "instance": "network-p80-S10-001-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-001-large",
+    "instance": "network-p80-S10-001-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-small",
+    "instance": "network-p80-S10-002-small",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "BASE",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "BASE",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "BASE",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "ICM_SHARED_SUPERVISED",
+    "seed": 993003
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993001
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993002
+  },
+  {
+    "dataset": "network",
+    "group_folder": "Table7/network-p80-S10-002-large",
+    "instance": "network-p80-S10-002-large",
+    "method": "NSGA2_STANDARD",
+    "seed": 993003
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "selected_update": 2,
+  "model": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_single_full_v1/ppo/checkpoints/update_002",
+  "bundle_sha256": "39ae253775e58e2d70b34932895beaa61b3c57c1e91dd6723c8daec4f758eab9",
+  "candidates": [
+    {
+      "update": 0,
+      "mean_difference_vs_shared": 0.0
+    },
+    {
+      "update": 1,
+      "mean_difference_vs_shared": -0.0018873661860225014
+    },
+    {
+      "update": 2,
+      "mean_difference_vs_shared": 0.0020256080062399464
+    },
+    {
+      "update": 3,
+      "mean_difference_vs_shared": -0.0003647866787479135
+    }
+  ],
+  "selection_includes_u0": true,
+  "selection_uses_evaluation_instances": false,
+  "alpha": 0.8,
+  "policy_training_searches": 27,
+  "paired_reference_searches": 27,
+  "calibration_searches": 9
+}

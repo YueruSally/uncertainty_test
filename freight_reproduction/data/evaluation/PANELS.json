@@ -1,0 +1,126 @@
+{
+  "joint-confirm-S0-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S0-001/network.xlsx",
+    "panels": {
+      "100": "bb5878b3f40bb3884a5d2062cea8b47f4eb1d0e633ab76d77f79b5a5ddee4301",
+      "1000": "ea227ce42609571396906ecfca621b966f4c25bf85fc3d30999a6588f098c222"
+    }
+  },
+  "joint-confirm-S0-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S0-002/network.xlsx",
+    "panels": {
+      "100": "f0029634245e454df9b7819b8cd44b05a75de0223207d4be86fe41758cc243fc",
+      "1000": "6f1ac3e004f8487ac4db72e189cc07b833143b028aa90bf1a488b35fb648322d"
+    }
+  },
+  "joint-confirm-S1-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S1-001/network.xlsx",
+    "panels": {
+      "100": "4d8a8ac73c48452a7663330653bd11b379d097f26c982ec5db9484fc5a3eac32"
+    }
+  },
+  "joint-confirm-S1-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S1-002/network.xlsx",
+    "panels": {
+      "100": "05539b4770b0f0f8431309ca1811eb221a6da34fffc0819acc19815b07081632"
+    }
+  },
+  "joint-confirm-S10-001": {
+    "workbook": "data/evaluation/s10_network.xlsx",
+    "panels": {
+      "1000": "60835be77360705306b834d7f67ef42ad8f0dad0d99c7db7b761cf1856dc74f2"
+    }
+  },
+  "joint-confirm-S10-002": {
+    "workbook": "data/evaluation/s10_network.xlsx",
+    "panels": {
+      "1000": "5e84d4fc3044f0831e4d85e27cc4f2350877a815d7af5a09a869617981fcd22b"
+    }
+  },
+  "joint-confirm-S2-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S2-001/network.xlsx",
+    "panels": {
+      "100": "c84e4c2e5388c5aac87ef325c21f1ca497dcdae6459e522627c3a8eb913d1d1e"
+    }
+  },
+  "joint-confirm-S2-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S2-002/network.xlsx",
+    "panels": {
+      "100": "deda2013f3e57362a8bc6de3c5dd70e94554636cc87b28793ee79b5b45b0c7a7"
+    }
+  },
+  "joint-confirm-S3-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S3-001/network.xlsx",
+    "panels": {
+      "100": "e0b38cc545bd69c0f5bcfba82601f6c7f61c7c4315f1bc7a3a18b9495451c759"
+    }
+  },
+  "joint-confirm-S3-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S3-002/network.xlsx",
+    "panels": {
+      "100": "13c28f1a36e046872409dfcc24c8257065de0c8a4f9cc6d4330ab231efc6552a"
+    }
+  },
+  "joint-confirm-S4-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S4-001/network.xlsx",
+    "panels": {
+      "100": "456c06ab033bef4e615ed6c5bc26547722bd51a873e3facbcefa0076c8bf7a47"
+    }
+  },
+  "joint-confirm-S4-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S4-002/network.xlsx",
+    "panels": {
+      "100": "8caf2b2a41e970358fb2ee07fe5ec888ad62be142bd5846c7045c7f14dea69ea"
+    }
+  },
+  "joint-confirm-S5-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S5-001/network.xlsx",
+    "panels": {
+      "100": "cb8c335339838193619c6d71076570fefa4227428c13ea423942e9091cff45d9"
+    }
+  },
+  "joint-confirm-S5-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S5-002/network.xlsx",
+    "panels": {
+      "100": "14134928a560a61a9fc9096a9e409f69d6c396d8028725949c3231c864ed3a25"
+    }
+  },
+  "joint-confirm-S6-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S6-001/network.xlsx",
+    "panels": {
+      "100": "67ce411aac542b6b5f9808258245558b93159d3a75d2e74cc3491049357fb545"
+    }
+  },
+  "joint-confirm-S6-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S6-002/network.xlsx",
+    "panels": {
+      "100": "d8c0ef0e2757fa6119f13c1d8d820244c83c286f825da9329f1c33453b61e4db"
+    }
+  },
+  "joint-confirm-S7-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S7-001/network.xlsx",
+    "panels": {
+      "100": "04dac09f2bd84e46808acdd61747bbc3549ab2e837a87b029f1827e16345fec1",
+      "1000": "863812405f29272c16c692c69e7ddcba734f4e20e6bc56589becb162bc4b4198"
+    }
+  },
+  "joint-confirm-S7-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S7-002/network.xlsx",
+    "panels": {
+      "100": "e6e8588b14f1fb4857e4ea894a87de634c757212137c30c118f2d47831b09c68",
+      "1000": "cb124371756f2c4453a5ef917c6f790e529be94571349235050274f05a9bd5de"
+    }
+  },
+  "joint-confirm-S8-001": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S8-001/network.xlsx",
+    "panels": {
+      "100": "d14b64f8d0e0e774c1217a18881f37788d7c4bc5168dd33d0075d3d40a32edb9"
+    }
+  },
+  "joint-confirm-S8-002": {
+    "workbook": "engine/code/inputs/main_alpha08/Table5/joint-confirm-S8-002/network.xlsx",
+    "panels": {
+      "100": "462af596074087265e18f1c63ac1aa19405460859f694fdfed6ef9d79722b25b"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 3,
+  "method": "M_LEARN",
+  "protocol": "nsga2-learning-components-v1",
+  "component": "BASE",
+  "evaluation_mode": "ccp",
+  "instance_id": "joint-confirm-S4-002",
+  "configuration": "S4",
+  "instance_digest": "9fe074e7666bfe02015ca146a8bccaf39470704e3941776f1e25ea0085a70d06",
+  "K": 20,
+  "deadline_window_alpha": 0.5,
+  "population": 250,
+  "generations": 1000000,
+  "alpha": 0.8,
+  "evaluation_budget": 5000,
+  "training_size": 100,
+  "scenario_digest": "d603b506302c8be0c05bd7cdd595375460641daf3fbf0b08b79a577f3a9a00fd",
+  "seeds": {
+    "algorithm": 993002,
+    "path": 241000400,
+    "training": 242000004
+  },
+  "uncertainty": {
+    "default_scenario_count": 200,
+    "mode_time_cv": {
+      "road": 0.15,
+      "rail": 0.1,
+      "water": 0.2
+    },
+    "mode_time_max_factor": {
+      "road": null,
+      "rail": null,
+      "water": null
+    },
+    "border_delay_cv": {
+      "road": 0.5,
+      "rail": 0.5,
+      "water": 0.5
+    },
+    "border_delay_max_factor": 3.5,
+    "border_mean_source": "node_border",
+    "border_include_customs": false,
+    "name": "transport_border_saa_v1",
+    "scenario_count": 100,
+    "distribution": "lognormal",
+    "transport_arc_independence": true,
+    "border_event_independence": true,
+    "transport_border_independence": true,
+    "frozen_saa": true,
+    "sampling_diagnostics": {
+      "transport_multiplier": {
+        "road": {
+          "sample_count": 81000,
+          "mean": 0.9990537251809428,
+          "cv": 0.14950840245770636,
+          "maximum": 1.774631304757933
+        },
+        "rail": {
+          "sample_count": 12800,
+          "mean": 0.9993769535093489,
+          "cv": 0.10003916559136203,
+          "maximum": 1.4373259027847727
+        },
+        "water": {
+          "sample_count": 4000,
+          "mean": 0.9965707882971501,
+          "cv": 0.19931036105305291,
+          "maximum": 1.9186678128606307
+        }
+      },
+      "border_multiplier": {
+        "road": {
+          "sample_count": 24800,
+          "mean": 1.005273598941808,
+          "cv": 0.4945709732889198,
+          "maximum": 3.5
+        },
+        "rail": {
+          "sample_count": 2600,
+          "mean": 0.988120549399709,
+          "cv": 0.4853006222697689,
+          "maximum": 3.4999999999999996
+        }
+      }
+    }
+  },
+  "operator_probabilities": {
+    "add": 0.2,
+    "del": 0.2,
+    "mod": 0.2,
+    "mode": 0.2,
+    "replace": 0.2
+  },
+  "crossover_rate": 0.9,
+  "mutation_rate": 0.15,
+  "external_archive_role": "reward-only; excluded from environmental selection",
+  "reward_definition": "scaled positive joint archive HV increment only",
+  "crossover_reward_mode": "archive_hv",
+  "counterfactual_training_evaluations_excluded_from_search_budget": false,
+  "reward_clipping": false,
+  "intermediate_post_crossover_evaluation": false,
+  "policy_training": false,
+  "policy_checkpoint": null,
+  "policy_inference": null,
+  "policy_candidate_representations": null,
+  "initialization_rule": null,
+  "initialization_rule_profile": null,
+  "crossover_rule_profile": null,
+  "crossover_rule_min_generation": null,
+  "crossover_rule_max_generation": null,
+  "learning_control": {
+    "version": 1,
+    "initialization_rule_prefilter": null,
+    "model_choice_probabilities": {},
+    "model_choice_event": null,
+    "i_forced_candidate_index": null,
+    "c_forced_joint_candidate_index": null,
+    "m_forced_candidate_index": null,
+    "m_forced_operator": null,
+    "m_forced_operator_min_generation": null,
+    "m_forced_operator_probability": 1.0,
+    "m_forced_operator_positive_probe": false,
+    "m_forced_operator_reversible_probe": false,
+    "m_forced_operator_probe_max_attempts": 1,
+    "m_forced_operator_probe_retry_events": 0,
+    "m_forced_operator_best_of": 1,
+    "m_forced_replace_selector": "base_random",
+    "m_continuation_event": null,
+    "m_continuation_seed": null,
+    "control_random_stream": "private-sha256-seeded"
+  },
+  "candidate_audit": null,
+  "network_encoding": "shared-network-tokens-v1",
+  "normalization": {
+    "minimum": [
+      2271.0307127845235,
+      1753565.5951083412,
+      0.3598377271326078
+    ],
+    "maximum": [
+      5190.436130235733,
+      5880118.022203964,
+      2.2356404992659735
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "objective_divisor": [
+      2325.52,
+      2325.52,
+      363.5
+    ],
+    "definition": "cost/total_teu, emission/total_teu, makespan/instance_horizon"
+  }
+}

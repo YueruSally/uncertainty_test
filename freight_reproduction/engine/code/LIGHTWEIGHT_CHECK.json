@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "output": "PASS frozen model load: shared\nPASS frozen model load: independent\nPASS frozen model load: ppo\nPASS portable search imports; no search/evaluation/training\nPASS portable evaluation imports; no search/evaluation/training\nPASS all packaged Python syntax\n",
+  "new_searches": 0,
+  "objective_evaluations": 0,
+  "training_updates": 0
+}

@@ -1,0 +1,4 @@
+configuration,median_ontime_change_pp,decreases,pairs,realisations,selector
+S0,-4.93,43,54,1000,minimum bound; decision_id; source_solution_id; front_row
+S7,-2.486666666666667,36,54,1000,minimum bound; decision_id; source_solution_id; front_row
+S10,-1.843,39,54,1000,minimum bound; decision_id; source_solution_id; front_row

@@ -1,0 +1,449 @@
+{
+  "completed": true,
+  "method": "M_LEARN",
+  "real_objective_evaluation_count": 5000,
+  "ccp_evaluation_count": 5000,
+  "component": "BASE",
+  "component_attempts": 0,
+  "effective_component_modifications": 0,
+  "no_eligible_candidate": 0,
+  "inference_seconds": 1.6184291811659932,
+  "feature_construction_seconds": 47.1558480579406,
+  "objective_evaluation_seconds": 29.49488163809292,
+  "ppo_update_seconds": 0.0,
+  "other_optimisation_seconds": 14.82712951285066,
+  "optimisation_seconds": 93.09628839005018,
+  "stop_reason": "evaluation_cap",
+  "evaluation_budget": 5000,
+  "generations_completed": 21,
+  "final_front_size": 24,
+  "final_hypervolume": 0.3063699289182353,
+  "final_hv_seconds": 0.0005660390015691519,
+  "final_front_uncertainty": {
+    "candidate_count": 24,
+    "objectives": {
+      "cost": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 388668.19013098633,
+        "maximum_scenario_standard_deviation": 440256.90888747387
+      },
+      "emission": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 3627435.604757299,
+        "maximum_scenario_standard_deviation": 4867998.11921085
+      },
+      "makespan": {
+        "candidates_with_scenarios": 24,
+        "mean_scenario_standard_deviation": 39.81694841364664,
+        "maximum_scenario_standard_deviation": 47.94703358372651
+      }
+    }
+  },
+  "reward_total": 0.0,
+  "positive_reward_actions": 0,
+  "decision_counts": {
+    "model_choice": 0,
+    "single_candidate": 0,
+    "policy_choice": 0,
+    "no_candidate": 0
+  },
+  "ppo_updates": 0,
+  "ppo_updates_before_run": 0,
+  "ppo_updates_total": 0,
+  "selection": {
+    "I": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "C": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "M": {
+      "calls": 424,
+      "fallbacks": 423,
+      "switches": 1,
+      "unsupported": 0
+    }
+  },
+  "audit_evaluations": {
+    "I": 0,
+    "C": 0,
+    "M": 0
+  },
+  "audit_seconds_by_component": {
+    "I": 0.0,
+    "C": 0.0,
+    "M": 0.0
+  },
+  "audit_states": {
+    "I": 0,
+    "C": 0,
+    "M": 0
+  },
+  "audit_phase_counts": {
+    "I": [
+      0,
+      0,
+      0
+    ],
+    "C": [
+      0,
+      0,
+      0
+    ],
+    "M": [
+      0,
+      0,
+      0
+    ]
+  },
+  "audit_seconds": 0.0,
+  "cache_hits": 1130,
+  "peak_rss_native_units": 455504,
+  "milestone_hv": [
+    {
+      "evaluation": 5000,
+      "generation": 20,
+      "hv": 0.3063699289182353,
+      "definition": "read-only environmental selection over current population plus evaluated pending offspring"
+    }
+  ],
+  "final_feasible_fraction": 1.0,
+  "input_range_checks": {
+    "I": {
+      "values": 0,
+      "clipped": 0
+    },
+    "C": {
+      "values": 0,
+      "clipped": 0
+    },
+    "M": {
+      "values": 1566680,
+      "clipped": 6061
+    }
+  },
+  "evaluation_order_digest": "a19619a59eb1d7d4a2cc09c8bf5d0ac4f4fe39112d33a2c8667fb39f9ea23777",
+  "initial_evaluation_digest": "cbb21b345796294032f07709735d17d28565fd2c160e4dec31d5c7a5f38b559d",
+  "hidden_candidate_objective_evaluations": 0,
+  "fixed_initial_slots_preserved": 0,
+  "progress_denominator": 50000,
+  "deferred_c_pairs": 0,
+  "instance": "joint-confirm-S6-002",
+  "configuration": "S6",
+  "instance_digest": "82cd652053f792d03b9318d01f5c2311f91da1049fb2dcaf5abd285021d7f086",
+  "seed": 993003,
+  "arm": "M_LEARN",
+  "phase": "evaluation",
+  "stochastic": false,
+  "plan_sha256": "a9867e8b673d1b73b0691e0812ead8225b86cfd8ee4fd931db025c76eb81e807",
+  "task_sha256": "ecb50984c45b58ec541580d077b1e2a70e4ada3844c9435ff08ca44fa41155aa",
+  "model_bundle_sha256": "2b3e17dd33f8e80977c2399c75815684f2be10bb46485f965a1ebcc898f8f874",
+  "trajectory_sha256": null,
+  "scenario_digest": "e7c8175ca6fd7867462481003cf27603f10b1b7158d25d5961db7dbebd7c7cd9",
+  "final_front_raw": [
+    [
+      13153383.682924444,
+      10219487863.048817,
+      556.3414429831366
+    ],
+    [
+      13922577.553903978,
+      11614555372.902008,
+      556.0769635370873
+    ],
+    [
+      13119398.676542716,
+      9062570234.504171,
+      681.7981354526164
+    ],
+    [
+      13851317.048185183,
+      11754938174.558008,
+      556.1238616470487
+    ],
+    [
+      13190647.395110138,
+      9038058245.63851,
+      645.7489490864705
+    ],
+    [
+      13476698.160452858,
+      9304920831.336046,
+      572.4740497875027
+    ],
+    [
+      13130817.328808468,
+      9290146163.0686,
+      671.5405883713178
+    ],
+    [
+      13626800.238462599,
+      9380627485.309437,
+      569.5165079658029
+    ],
+    [
+      13463047.513631517,
+      8842351165.012325,
+      652.8036983411948
+    ],
+    [
+      13334613.930187296,
+      9395954173.566988,
+      599.5516643669462
+    ],
+    [
+      13887611.916386878,
+      11618628557.068678,
+      556.0920038237851
+    ],
+    [
+      13544844.213763501,
+      8996882599.385101,
+      571.1651454542379
+    ],
+    [
+      12827658.213101024,
+      9481279726.973515,
+      558.3786220665498
+    ],
+    [
+      13908994.885096949,
+      12104797090.812943,
+      555.7992149890424
+    ],
+    [
+      13423686.612332296,
+      9369570899.08021,
+      595.8378165525372
+    ],
+    [
+      13666327.168611336,
+      11313573733.177273,
+      556.1492817023665
+    ],
+    [
+      13320383.040938228,
+      10101884199.707956,
+      556.16522345301
+    ],
+    [
+      13278075.245227242,
+      9934558307.187576,
+      557.6931772348014
+    ],
+    [
+      13683211.216829853,
+      12125429014.891563,
+      546.6467953276381
+    ],
+    [
+      13163446.30345122,
+      10102535447.954966,
+      557.2196325105217
+    ],
+    [
+      13011485.81379647,
+      9153439964.863766,
+      681.7388872525135
+    ],
+    [
+      13296308.867011359,
+      10383056839.442564,
+      556.2795784459139
+    ],
+    [
+      13150376.0610437,
+      10249643483.218763,
+      557.430063949226
+    ],
+    [
+      13367679.145417236,
+      9218377010.220303,
+      609.0003561264728
+    ]
+  ],
+  "final_solutions_sha256": "d7d987736d0096047d3807263d2f16418c0862b409b07f8a1d2f87fc1989d797",
+  "enabled_components": [
+    "M"
+  ],
+  "budget_fronts": [
+    {
+      "evaluation": 5000,
+      "actual_evaluations": 5000,
+      "hv": 0.3063699289182353,
+      "front_raw": [
+        [
+          13153383.682924444,
+          10219487863.048817,
+          556.3414429831366
+        ],
+        [
+          13922577.553903978,
+          11614555372.902008,
+          556.0769635370873
+        ],
+        [
+          13119398.676542716,
+          9062570234.504171,
+          681.7981354526164
+        ],
+        [
+          13851317.048185183,
+          11754938174.558008,
+          556.1238616470487
+        ],
+        [
+          13190647.395110138,
+          9038058245.63851,
+          645.7489490864705
+        ],
+        [
+          13476698.160452858,
+          9304920831.336046,
+          572.4740497875027
+        ],
+        [
+          13130817.328808468,
+          9290146163.0686,
+          671.5405883713178
+        ],
+        [
+          13626800.238462599,
+          9380627485.309437,
+          569.5165079658029
+        ],
+        [
+          13463047.513631517,
+          8842351165.012325,
+          652.8036983411948
+        ],
+        [
+          13334613.930187296,
+          9395954173.566988,
+          599.5516643669462
+        ],
+        [
+          13887611.916386878,
+          11618628557.068678,
+          556.0920038237851
+        ],
+        [
+          13544844.213763501,
+          8996882599.385101,
+          571.1651454542379
+        ],
+        [
+          12827658.213101024,
+          9481279726.973515,
+          558.3786220665498
+        ],
+        [
+          13908994.885096949,
+          12104797090.812943,
+          555.7992149890424
+        ],
+        [
+          13423686.612332296,
+          9369570899.08021,
+          595.8378165525372
+        ],
+        [
+          13666327.168611336,
+          11313573733.177273,
+          556.1492817023665
+        ],
+        [
+          13320383.040938228,
+          10101884199.707956,
+          556.16522345301
+        ],
+        [
+          13278075.245227242,
+          9934558307.187576,
+          557.6931772348014
+        ],
+        [
+          13683211.216829853,
+          12125429014.891563,
+          546.6467953276381
+        ],
+        [
+          13163446.30345122,
+          10102535447.954966,
+          557.2196325105217
+        ],
+        [
+          13011485.81379647,
+          9153439964.863766,
+          681.7388872525135
+        ],
+        [
+          13296308.867011359,
+          10383056839.442564,
+          556.2795784459139
+        ],
+        [
+          13150376.0610437,
+          10249643483.218763,
+          557.430063949226
+        ],
+        [
+          13367679.145417236,
+          9218377010.220303,
+          609.0003561264728
+        ]
+      ],
+      "controller_seconds": 91.17531890800456,
+      "definition": "Only the final feasible nondominated decision front is used for reporting"
+    }
+  ],
+  "hostname": "lnx-grid-41.lunet.lboro.ac.uk",
+  "worker_wall_seconds": 93.114540354989,
+  "environment": {
+    "python": "3.10.9",
+    "numpy": "1.23.5",
+    "torch": "1.12.1",
+    "cpu_count": 8,
+    "load_average": [
+      1.041015625,
+      1.0302734375,
+      0.95947265625
+    ],
+    "nice": 10,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "alpha": 0.8,
+  "commit": "f370f285add8f493b3e152ae36ce9e69c426a269",
+  "network": "expanded",
+  "eligibility": {
+    "I": {
+      "calls": 0,
+      "eligible": 0,
+      "switches": 0
+    },
+    "C": {
+      "calls": 0,
+      "eligible": 0,
+      "switches": 0
+    },
+    "M": {
+      "calls": 424,
+      "eligible": 424,
+      "switches": 1
+    }
+  },
+  "random_selection": null,
+  "zero_disabled_components": null,
+  "peak_memory_mib": 444.828125
+}

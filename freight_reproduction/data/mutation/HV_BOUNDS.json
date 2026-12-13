@@ -1,0 +1,515 @@
+{
+  "Table5/joint-confirm-S0-001": {
+    "minimum": [
+      5942255.668567823,
+      4858967480.180586,
+      469.92448445490413
+    ],
+    "maximum": [
+      8265862.967352077,
+      10715284563.895342,
+      688.2547073763586
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S0-002": {
+    "minimum": [
+      5385666.067166307,
+      4334114835.508378,
+      483.3178094367697
+    ],
+    "maximum": [
+      8080478.795271549,
+      10964322329.709044,
+      692.5890868781225
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S1-001": {
+    "minimum": [
+      3492107.9476570073,
+      2091505658.2971087,
+      356.86450357224396
+    ],
+    "maximum": [
+      4267517.1063129455,
+      5714918351.906346,
+      688.8041078351855
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S1-002": {
+    "minimum": [
+      3986296.823015043,
+      2983710094.444042,
+      387.42177590762003
+    ],
+    "maximum": [
+      5178643.370082562,
+      7002231139.559097,
+      639.0571969986395
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S2-001": {
+    "minimum": [
+      2952368.575622901,
+      2307128443.324005,
+      372.7308724309255
+    ],
+    "maximum": [
+      3939162.115472561,
+      5433784777.797182,
+      765.6961423337737
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S2-002": {
+    "minimum": [
+      3144537.568434744,
+      2632141473.6627274,
+      445.802110919569
+    ],
+    "maximum": [
+      3814868.186431435,
+      4783273889.335755,
+      683.6092801822042
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S3-001": {
+    "minimum": [
+      3065328.3188420148,
+      2421726190.224412,
+      443.9212756050945
+    ],
+    "maximum": [
+      4565010.417246875,
+      6258025050.792187,
+      723.0243279907188
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S3-002": {
+    "minimum": [
+      3279715.709937806,
+      2665303113.641729,
+      358.7396751607327
+    ],
+    "maximum": [
+      4832822.911077892,
+      6918722084.84287,
+      807.5330167884581
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S4-001": {
+    "minimum": [
+      7501982.371422205,
+      4822180317.321454,
+      417.4392171074002
+    ],
+    "maximum": [
+      9245740.097119054,
+      11553669110.643698,
+      766.6585942653787
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S4-002": {
+    "minimum": [
+      7503114.759102993,
+      4505151777.6531925,
+      347.5812607318197
+    ],
+    "maximum": [
+      9415195.661983125,
+      12853025978.552921,
+      649.9853085970677
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S5-001": {
+    "minimum": [
+      5934910.876391214,
+      5077363404.074877,
+      479.2659244652758
+    ],
+    "maximum": [
+      9014147.280096807,
+      13243681945.60767,
+      766.103180143741
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S5-002": {
+    "minimum": [
+      5684376.426542881,
+      4606327790.435474,
+      514.2942401450752
+    ],
+    "maximum": [
+      7764809.106553169,
+      8886768731.251722,
+      740.5232854198765
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S6-001": {
+    "minimum": [
+      11895734.157366177,
+      8198804535.475499,
+      501.9109805076914
+    ],
+    "maximum": [
+      14143714.00692541,
+      17409330250.6008,
+      766.9100906394724
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S6-002": {
+    "minimum": [
+      12292910.735284133,
+      8104471344.489444,
+      514.0547797665103
+    ],
+    "maximum": [
+      14621382.859682804,
+      16599599979.655464,
+      789.5488565899659
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S7-001": {
+    "minimum": [
+      8937596.052892901,
+      6900834379.794272,
+      524.4451248467234
+    ],
+    "maximum": [
+      11237021.816591723,
+      13804913737.453526,
+      766.8737454289843
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S7-002": {
+    "minimum": [
+      9693974.755516792,
+      7799765446.365073,
+      535.0488853074448
+    ],
+    "maximum": [
+      11846899.118821224,
+      14689728480.235815,
+      747.6320905720701
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S8-001": {
+    "minimum": [
+      8877206.47490068,
+      7299644246.955863,
+      514.790450463973
+    ],
+    "maximum": [
+      12599463.812995601,
+      16170918514.638239,
+      725.623248514489
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table5/joint-confirm-S8-002": {
+    "minimum": [
+      8465656.918129588,
+      6949015449.610367,
+      531.0251234064166
+    ],
+    "maximum": [
+      11492979.492616897,
+      14198687999.363024,
+      723.2765533970398
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S10-001": {
+    "minimum": [
+      16788692.47886083,
+      15263123769.401722,
+      572.4787004479065
+    ],
+    "maximum": [
+      19324630.72711562,
+      22451476807.72885,
+      774.6728721602422
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S10-002": {
+    "minimum": [
+      16718327.457129506,
+      14425321560.939898,
+      600.107748316806
+    ],
+    "maximum": [
+      19524410.10989922,
+      23496721813.087337,
+      784.5642772311411
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S10-003": {
+    "minimum": [
+      17289554.053975914,
+      17472959514.65188,
+      579.5485530711468
+    ],
+    "maximum": [
+      20439430.126134902,
+      24916522021.251198,
+      853.4573318721978
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S11-001": {
+    "minimum": [
+      17063878.604065605,
+      16891659925.975655,
+      599.6914085413514
+    ],
+    "maximum": [
+      19718910.059378162,
+      23586621096.88673,
+      781.4852367721246
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S11-002": {
+    "minimum": [
+      16621534.466045713,
+      17040805898.040712,
+      612.6274667600433
+    ],
+    "maximum": [
+      19256575.10145627,
+      24015881879.154785,
+      819.2133859499527
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S11-003": {
+    "minimum": [
+      16844465.753546145,
+      16950926212.759558,
+      609.5155595515835
+    ],
+    "maximum": [
+      19353786.47432547,
+      22408805419.281178,
+      781.7048587562056
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S9-001": {
+    "minimum": [
+      21218707.099517178,
+      16310611522.152498,
+      610.8713541734257
+    ],
+    "maximum": [
+      24039078.458095536,
+      24262257185.873753,
+      775.8440748440822
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S9-002": {
+    "minimum": [
+      20969681.839303404,
+      16148400753.966793,
+      579.726114306196
+    ],
+    "maximum": [
+      24011097.300581552,
+      24690446479.961494,
+      800.489079317587
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  },
+  "Table6/single-large-S9-003": {
+    "minimum": [
+      20144155.97033821,
+      15117755512.94755,
+      572.0614190990456
+    ],
+    "maximum": [
+      22688411.392681193,
+      23917119741.712852,
+      793.2102597333056
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "divisor": 1.331,
+    "definition": "All original P80 methods plus standard NSGA-II; all seeds and fresh100/1000/5000 final-plan P80 values"
+  }
+}

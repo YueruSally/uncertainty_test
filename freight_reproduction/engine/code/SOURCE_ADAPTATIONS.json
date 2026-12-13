@@ -1,0 +1,140 @@
+[
+  {
+    "path": "code/expanda/component_joint_b5000_v1/search_b5000.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/component_joint_b5000_v1/search_b5000.py",
+    "source_sha256": "2d2e23965802695f469706b8ca15807101b315ee761b935f842dfdb193e7ea36",
+    "release_sha256": "e4386f1411b85626e2a2360f3bb46a95ac1fc21809c3cfc768d06f12ffeb04bd",
+    "removed_functions": [
+      "run_search"
+    ]
+  },
+  {
+    "path": "code/expanda/fixed_q90_s0_s11_v1/common.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/common.py",
+    "source_sha256": "9a714866be5253bf54a7c90fb439f34fdb81e6ade08e61b34cc6c8140bdba6ee",
+    "release_sha256": "49e2add89d72b055c94fbdf979a13acdced00aa08ffe9632c949ef4bc717d129",
+    "removed_functions": []
+  },
+  {
+    "path": "code/expanda/fixed_q90_s0_s11_v1/evaluate.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/fixed_q90_s0_s11_v1/evaluate.py",
+    "source_sha256": "4b74c52374ffb550142f9825bca60b0fba8a8cd7899da2f741eb0b66091723b9",
+    "release_sha256": "e7a7f03d31a4259ebcdb356b2ce20c37e13b30b700726ef04cf87e712c29e4f4",
+    "removed_functions": [
+      "pack_specs",
+      "load_pack",
+      "evaluate_packs"
+    ]
+  },
+  {
+    "path": "code/expanda/formal_icm_s0_v1/src/baseline_uncertainty.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/baseline_uncertainty.py",
+    "source_sha256": "bc0789171b9846851f868905f12a568659252b22e98d14a79f30ed59a4aa73b8",
+    "release_sha256": "0c43cbc94459a55b9209dcd9f476046199a8164649cbdeba701cdc448a88f007",
+    "removed_functions": []
+  },
+  {
+    "path": "code/expanda/formal_icm_s0_v1/src/experiment.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/experiment.py",
+    "source_sha256": "9b61d6bd714d887dcd91093845f1e71659cb5c0a8650f50e330f897de259316f",
+    "release_sha256": "3a8443ddf0756748e640220c6c0c40a8b764215807cca59cc2d8a6ffad02c60f",
+    "removed_functions": []
+  },
+  {
+    "path": "code/expanda/formal_icm_s0_v1/src/support/multi_instance_catalog.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/multi_instance_catalog.py",
+    "source_sha256": "f6de3651d379fe38ac25270c3897aef18c7a8102e2514b6c604adcf7f4f0d532",
+    "release_sha256": "47570b6152ddcf1389d8f4b4e1a98fab821a151804221893a840ad70609860a1",
+    "removed_functions": []
+  },
+  {
+    "path": "code/expanda/formal_icm_s0_v1/src/support/run_ccp_candidate_pool.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/run_ccp_candidate_pool.py",
+    "source_sha256": "e3122212e2b536a3d7de06f328cff63db2d4d8135e6121fe7b1067f00080b0ec",
+    "release_sha256": "a45295cdf290d57f3ae37b609859a6074821f815b46280ca229afc904d1672fa",
+    "removed_functions": [
+      "scenario_slice",
+      "assign_ranks",
+      "CandidateRecord",
+      "pool_scenario_paretos",
+      "reduce_candidate",
+      "re_evaluate_pool",
+      "candidate_json",
+      "run_candidate_pool_workflow",
+      "build_parser",
+      "main"
+    ]
+  },
+  {
+    "path": "code/expanda/formal_icm_s0_v1/src/support/run_ev_ccp_oos_pilot.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/formal_icm_s0_v1/src/support/run_ev_ccp_oos_pilot.py",
+    "source_sha256": "d1ed16c8c26af7fb5f39f35eb5e4b7090b75fa6d28855e5b6df7b9f3c91f317a",
+    "release_sha256": "8fb4a6810270fa7003bcffbee53d070d328f660c8fbc014a32526a5b12eb491c",
+    "removed_functions": [
+      "scenario_prefix",
+      "summarise",
+      "generalisation_delta",
+      "build_parser",
+      "main"
+    ]
+  },
+  {
+    "path": "code/expanda/joint_icm_multiscale_terminal_v1/bridge.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/bridge.py",
+    "source_sha256": "ce9d0e3bf20f87b2a91a33ccf4ac63981a3975d245310613a4e70aa08771ba2f",
+    "release_sha256": "99ea02b8c44c3d7f8e50ba3f478715dc1b46bd518e390e4c3a49a2944d42e988",
+    "removed_functions": [
+      "fit_independent",
+      "files"
+    ]
+  },
+  {
+    "path": "code/expanda/joint_icm_multiscale_terminal_v1/search.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_terminal_v1/search.py",
+    "source_sha256": "2adb661b2226661266e3f566863954b3ce4e5527efc7a2d59fe846cc1d709883",
+    "release_sha256": "0d579530b9d59127a65e2da5378a379772281979cb96c6e45ed4761eb4f35e78",
+    "removed_functions": [
+      "run_search"
+    ]
+  },
+  {
+    "path": "code/expanda/joint_icm_multiscale_v1/bootstrap.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/bootstrap.py",
+    "source_sha256": "e1277985451db83ed3348b0ea9f56a60e49750427117a1b5a13a1487f3cbee94",
+    "release_sha256": "0681075ecfeea2aad6cb7f760c01a932e08964f8fbfa7b05d3fd605830326067",
+    "removed_functions": [
+      "runtime_files"
+    ]
+  },
+  {
+    "path": "code/expanda/joint_icm_multiscale_v1/collection.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/joint_icm_multiscale_v1/collection.py",
+    "source_sha256": "9596c9dc32dc2372aaf7fdbf6966296ab928b921b53eb3f55a18293a1eca0462",
+    "release_sha256": "d38714d52f29d3c764fbd5d7be8cf98adf83b3c069a622b939cbf1a6b1020b59",
+    "removed_functions": [
+      "work",
+      "jobs",
+      "completed_dataset"
+    ]
+  },
+  {
+    "path": "code/expanda/network_transfer_b5000_v1/inputs.py",
+    "source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/network_transfer_b5000_v1/inputs.py",
+    "source_sha256": "5406ae4c43ca4c5b6d3532d6076e265d9ee8126d5ac086fd3d664fcd4c861711",
+    "release_sha256": "992b1316024a4d2538cfeac9ab06ad23cff25ba0be58984c28be6ea095dc2fac",
+    "removed_functions": [
+      "digest",
+      "canonical",
+      "write",
+      "freeze",
+      "csv_write",
+      "verify",
+      "copy_frozen",
+      "path_key",
+      "dump_paths",
+      "save_scenarios",
+      "network",
+      "prepare_inputs"
+    ]
+  }
+]

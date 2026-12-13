@@ -1,0 +1,136 @@
+{
+  "kind": "network",
+  "alpha": 0.8,
+  "sizes": [
+    100,
+    1000,
+    5000
+  ],
+  "groups": [
+    {
+      "table": "Table7",
+      "instance": "network-p80-S0-001-small",
+      "configuration": "S0",
+      "network": "small",
+      "folder": "Table7/network-p80-S0-001-small",
+      "bounds_unit": "S0",
+      "inputs_sha256": "b8d3aa2d49996f043a73987b37d2010b62279a2809cae76f235c0d47db7b5179",
+      "p80_sha256": "e4d6c3eba330f5d9b7234e554715a62c56269624339fc64cbe89ac7402aab6f8"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S0-001-large",
+      "configuration": "S0",
+      "network": "large",
+      "folder": "Table7/network-p80-S0-001-large",
+      "bounds_unit": "S0",
+      "inputs_sha256": "b0d2c9d67c6dab6d6e3d232d66fb1297a4808a27ff730c85fba6dfe1dd8d33c0",
+      "p80_sha256": "5298ffaac2b1985ef2ef8d9bbcd6136072fd93083c5da921ee38929bab65f7e4"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S0-002-small",
+      "configuration": "S0",
+      "network": "small",
+      "folder": "Table7/network-p80-S0-002-small",
+      "bounds_unit": "S0",
+      "inputs_sha256": "6c24e5ce9f6c93bff347578221d98cc54fb5ce3704659e42da6d320d7ae901e7",
+      "p80_sha256": "1c863f1aa2c1b249e5fa8330325d1e822db5ac70151d7fc81dc62ac898c38635"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S0-002-large",
+      "configuration": "S0",
+      "network": "large",
+      "folder": "Table7/network-p80-S0-002-large",
+      "bounds_unit": "S0",
+      "inputs_sha256": "c6ae2ff691a526e17b06811dc9d1f23c1ca91d3de18eb5c680d5021dc9ee037d",
+      "p80_sha256": "0e3d2c2935e7799d8d0404a1671defd62250e6dc5083352616a0b2aa42acd662"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S7-001-small",
+      "configuration": "S7",
+      "network": "small",
+      "folder": "Table7/network-p80-S7-001-small",
+      "bounds_unit": "S7",
+      "inputs_sha256": "e152a196b58bebe572c3454e013ff22b1a62cf7efbc5921a22862f6ac7a47954",
+      "p80_sha256": "c89412b61d0882463405dec7a6a4868b29abedb74597f5c4b66ad662a7cc5ffe"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S7-001-large",
+      "configuration": "S7",
+      "network": "large",
+      "folder": "Table7/network-p80-S7-001-large",
+      "bounds_unit": "S7",
+      "inputs_sha256": "ec607f9ff3ef36a38bd0542a309b962d32d65e24745e44e1cd8cf0c23efef330",
+      "p80_sha256": "8ba17c5316b619f17c9dbafa40c43aabcf514de3eecc665813c1b3b0de112737"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S7-002-small",
+      "configuration": "S7",
+      "network": "small",
+      "folder": "Table7/network-p80-S7-002-small",
+      "bounds_unit": "S7",
+      "inputs_sha256": "a8a9b2a41d543ca74d46017c484c9c622c299ff2a282afe4167948701b535361",
+      "p80_sha256": "3297540a5ffaaaa490c8607b7af40764674cec843e2eb57e2a82a2c382744b69"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S7-002-large",
+      "configuration": "S7",
+      "network": "large",
+      "folder": "Table7/network-p80-S7-002-large",
+      "bounds_unit": "S7",
+      "inputs_sha256": "01b598cffcc07403e74e7df4da383a6e53b44275352c1cd24b0137adbca061e5",
+      "p80_sha256": "e93df7de7d9779340ac71129ac654b588e467102aa7af0669e92bc9b67c27336"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S10-001-small",
+      "configuration": "S10",
+      "network": "small",
+      "folder": "Table7/network-p80-S10-001-small",
+      "bounds_unit": "S10",
+      "inputs_sha256": "0e659e58996ea6888f9eff022638652426b1eec556547a80a2d21b53907a4a75",
+      "p80_sha256": "1e548a21caeba75857de70600b99e661d04f7db10ce25e75a725c86a620a0bcc"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S10-001-large",
+      "configuration": "S10",
+      "network": "large",
+      "folder": "Table7/network-p80-S10-001-large",
+      "bounds_unit": "S10",
+      "inputs_sha256": "56025d1ef4a14b853955ae11fd84b10aaf76808995e9bfafcc4b4e1dc790c2d9",
+      "p80_sha256": "1d0945f919d62a63ea9b3a43a0c90f58e67aba408e0491ba3ad498f13f7c62aa"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S10-002-small",
+      "configuration": "S10",
+      "network": "small",
+      "folder": "Table7/network-p80-S10-002-small",
+      "bounds_unit": "S10",
+      "inputs_sha256": "438f3d83412ef1bcf3dd518c4bd61113a36677421307f50382247d83b0ae1201",
+      "p80_sha256": "c74a023ec53874e83f19f35c1c406e36bbda7a65c844357dd3bfdd429dad305f"
+    },
+    {
+      "table": "Table7",
+      "instance": "network-p80-S10-002-large",
+      "configuration": "S10",
+      "network": "large",
+      "folder": "Table7/network-p80-S10-002-large",
+      "bounds_unit": "S10",
+      "inputs_sha256": "8bfffd5d3dd5693e5460c96dd419a0da77f71118396367b59f8ab68ac691e278",
+      "p80_sha256": "544e7b560c2cbf40ec60a9eb31e4124d445b8b97b0ca8bb8029221df929face4"
+    }
+  ],
+  "standard_method": "NSGA2_STANDARD",
+  "expected_searches": 108,
+  "bounds_scope": "per configuration, both networks, all three methods/instances/seeds/fresh sizes",
+  "independent": true,
+  "nested": false
+}
