@@ -1,0 +1,56 @@
+PASS: archived EV and CCP calibrated for all six pairs
+REUSED completed search joint-confirm-S10-001 993001 Enhanced_EV
+score joint-confirm-S10-001 993001 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993001/Enhanced_EV/score.log
+DONE joint-confirm-S10-001 993001 Enhanced_EV HV1000 0.37289678772661594 HV100 0.3601216237984343 vs Table15 EV (%) -11.912752715620456
+search joint-confirm-S10-001 993001 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993001/Enhanced_CCP/search.log
+score joint-confirm-S10-001 993001 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993001/Enhanced_CCP/score.log
+DONE joint-confirm-S10-001 993001 Enhanced_CCP HV1000 0.38758783705827526 HV100 0.38321035579450413 vs Table15 EV (%) -8.442371264403349
+search joint-confirm-S10-001 993001 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993001/Shared_C_off/search.log
+score joint-confirm-S10-001 993001 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993001/Shared_C_off/score.log
+DONE joint-confirm-S10-001 993001 Shared_C_off HV1000 0.4271814242960578 HV100 0.4288566520274082 vs Table15 EV (%) 0.910592409950306
+search joint-confirm-S10-001 993002 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/search.log
+score joint-confirm-S10-001 993002 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/score.log
+DONE joint-confirm-S10-001 993002 Enhanced_EV HV1000 0.40469501858121154 HV100 0.39992234820377726 vs Table15 EV (%) -30.84121194613748
+search joint-confirm-S10-001 993002 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_CCP/search.log
+score joint-confirm-S10-001 993002 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_CCP/score.log
+DONE joint-confirm-S10-001 993002 Enhanced_CCP HV1000 0.429312351261393 HV100 0.42131824779250954 vs Table15 EV (%) -26.634328206256587
+search joint-confirm-S10-001 993002 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Shared_C_off/search.log
+score joint-confirm-S10-001 993002 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Shared_C_off/score.log
+DONE joint-confirm-S10-001 993002 Shared_C_off HV1000 0.5991356626988104 HV100 0.6003679704948827 vs Table15 EV (%) 2.386968975706538
+search joint-confirm-S10-001 993003 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Enhanced_EV/search.log
+score joint-confirm-S10-001 993003 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Enhanced_EV/score.log
+DONE joint-confirm-S10-001 993003 Enhanced_EV HV1000 0.6403826542467175 HV100 0.6133959066057264 vs Table15 EV (%) 23.702181489000807
+search joint-confirm-S10-001 993003 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Enhanced_CCP/search.log
+score joint-confirm-S10-001 993003 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Enhanced_CCP/score.log
+DONE joint-confirm-S10-001 993003 Enhanced_CCP HV1000 0.4425019026749951 HV100 0.4406307314975942 vs Table15 EV (%) -14.522277717969578
+search joint-confirm-S10-001 993003 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Shared_C_off/search.log
+score joint-confirm-S10-001 993003 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993003/Shared_C_off/score.log
+DONE joint-confirm-S10-001 993003 Shared_C_off HV1000 0.48235485920201276 HV100 0.4759016799828196 vs Table15 EV (%) -6.823915452087414
+search joint-confirm-S10-002 993001 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Enhanced_EV/search.log
+score joint-confirm-S10-002 993001 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Enhanced_EV/score.log
+DONE joint-confirm-S10-002 993001 Enhanced_EV HV1000 0.29475170679051305 HV100 0.2970363086917575 vs Table15 EV (%) -46.7128171442065
+search joint-confirm-S10-002 993001 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Enhanced_CCP/search.log
+score joint-confirm-S10-002 993001 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Enhanced_CCP/score.log
+DONE joint-confirm-S10-002 993001 Enhanced_CCP HV1000 0.32421989776516996 HV100 0.32864576280122226 vs Table15 EV (%) -41.385360696220545
+search joint-confirm-S10-002 993001 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Shared_C_off/search.log
+score joint-confirm-S10-002 993001 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993001/Shared_C_off/score.log
+DONE joint-confirm-S10-002 993001 Shared_C_off HV1000 0.6209342510456711 HV100 0.6260532576610252 vs Table15 EV (%) 12.256642504914028
+search joint-confirm-S10-002 993002 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Enhanced_EV/search.log
+score joint-confirm-S10-002 993002 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Enhanced_EV/score.log
+DONE joint-confirm-S10-002 993002 Enhanced_EV HV1000 0.43150694238917775 HV100 0.43935015712493003 vs Table15 EV (%) -23.293544985893266
+search joint-confirm-S10-002 993002 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Enhanced_CCP/search.log
+score joint-confirm-S10-002 993002 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Enhanced_CCP/score.log
+DONE joint-confirm-S10-002 993002 Enhanced_CCP HV1000 0.4743955187526911 HV100 0.48859506637436717 vs Table15 EV (%) -15.669494639839264
+search joint-confirm-S10-002 993002 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Shared_C_off/search.log
+score joint-confirm-S10-002 993002 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993002/Shared_C_off/score.log
+DONE joint-confirm-S10-002 993002 Shared_C_off HV1000 0.4794420224517946 HV100 0.48465940011345104 vs Table15 EV (%) -14.772407314127866
+search joint-confirm-S10-002 993003 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_EV/search.log
+score joint-confirm-S10-002 993003 Enhanced_EV /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_EV/score.log
+DONE joint-confirm-S10-002 993003 Enhanced_EV HV1000 0.36267971784771846 HV100 0.35112814530535663 vs Table15 EV (%) -24.835417594924436
+search joint-confirm-S10-002 993003 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_CCP/search.log
+score joint-confirm-S10-002 993003 Enhanced_CCP /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_CCP/score.log
+DONE joint-confirm-S10-002 993003 Enhanced_CCP HV1000 0.45618990475861365 HV100 0.47473813566822465 vs Table15 EV (%) -5.455634817192201
+search joint-confirm-S10-002 993003 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Shared_C_off/search.log
+score joint-confirm-S10-002 993003 Shared_C_off /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Shared_C_off/score.log
+DONE joint-confirm-S10-002 993003 Shared_C_off HV1000 0.36223800881764917 HV100 0.36605717137754723 vs Table15 EV (%) -24.926960830335375
+COMPLETE 18 /home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/PER_RUN.csv

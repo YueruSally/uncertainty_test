@@ -1,0 +1,575 @@
+{
+  "instance": "joint-confirm-S10-002",
+  "seed": 993003,
+  "arm": "Enhanced_CCP",
+  "task": {
+    "tag": "a80_80_80",
+    "entry": {
+      "schema_version": 2,
+      "alpha_definition": "LT=ET+max(alpha*sampled_source_window,1 hour)",
+      "release_time_definition": {
+        "minimum_h": 0.0,
+        "maximum_h": 168.0,
+        "step_h": 7.0,
+        "split_disjoint_slot_parity": true
+      },
+      "quantity_definition": {
+        "minimum_teu": 81.0,
+        "maximum_teu": 150.0,
+        "split_disjoint_centi_teu_parity": true
+      },
+      "od_pool": "train",
+      "instance_id": "joint-confirm-S10-002",
+      "configuration": "S10",
+      "K": 50,
+      "deadline_window_alpha": 1.0,
+      "split": "train",
+      "development_role": "screen",
+      "instance_seed": 240001000,
+      "path_seed": 241001000,
+      "algorithm_seed": 993001,
+      "ccp100_seed": 242000010,
+      "oos5000_seed": null,
+      "source_data_sha256": "62515c3bb4aca8b88fd1bd287ef8eb804494dfff23d04f4e798efecab09d4b83",
+      "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
+      "batch_signature": "5f1b6b3f21d6301929dbd446b85879ea233fdc97b6eae3437867f2d4e5818e53",
+      "batches": [
+        {
+          "batch_id": 0,
+          "origin": "Qingdao",
+          "destination": "Vienna",
+          "quantity": 107.08,
+          "ET": 84.0,
+          "LT": 540.0,
+          "penalty_per_teu_h": 51.97,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 1,
+          "origin": "Wuhan",
+          "destination": "Munich",
+          "quantity": 148.1,
+          "ET": 84.0,
+          "LT": 540.0,
+          "penalty_per_teu_h": 30.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 2,
+          "origin": "Yiwu",
+          "destination": "Berlin",
+          "quantity": 100.46,
+          "ET": 126.0,
+          "LT": 527.0,
+          "penalty_per_teu_h": 96.29,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 3,
+          "origin": "Suzhou",
+          "destination": "Duisburg",
+          "quantity": 132.64,
+          "ET": 14.0,
+          "LT": 391.0,
+          "penalty_per_teu_h": 45.95,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 4,
+          "origin": "Chongqing",
+          "destination": "Duisburg",
+          "quantity": 83.16,
+          "ET": 140.0,
+          "LT": 476.0,
+          "penalty_per_teu_h": 30.9,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 5,
+          "origin": "Zhengzhou",
+          "destination": "Lodz",
+          "quantity": 88.28,
+          "ET": 70.0,
+          "LT": 507.0,
+          "penalty_per_teu_h": 64.64,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 6,
+          "origin": "Yiwu",
+          "destination": "Duisburg",
+          "quantity": 127.32,
+          "ET": 126.0,
+          "LT": 522.0,
+          "penalty_per_teu_h": 49.71,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 7,
+          "origin": "Xi'an",
+          "destination": "Duisburg",
+          "quantity": 135.98,
+          "ET": 112.0,
+          "LT": 570.0,
+          "penalty_per_teu_h": 49.71,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 8,
+          "origin": "Lianyungang",
+          "destination": "Warsaw",
+          "quantity": 102.86,
+          "ET": 28.0,
+          "LT": 484.0,
+          "penalty_per_teu_h": 65.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 9,
+          "origin": "Wuhan",
+          "destination": "Vienna",
+          "quantity": 111.68,
+          "ET": 28.0,
+          "LT": 400.0,
+          "penalty_per_teu_h": 94.39,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 10,
+          "origin": "Lianyungang",
+          "destination": "Warsaw",
+          "quantity": 127.52,
+          "ET": 0.0,
+          "LT": 454.0,
+          "penalty_per_teu_h": 65.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 11,
+          "origin": "Suzhou",
+          "destination": "Nuremberg",
+          "quantity": 148.56,
+          "ET": 56.0,
+          "LT": 458.0,
+          "penalty_per_teu_h": 51.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 12,
+          "origin": "Xi'an",
+          "destination": "Vienna",
+          "quantity": 90.46,
+          "ET": 126.0,
+          "LT": 522.0,
+          "penalty_per_teu_h": 45.95,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 13,
+          "origin": "Yiwu",
+          "destination": "Budapest",
+          "quantity": 128.96,
+          "ET": 140.0,
+          "LT": 580.0,
+          "penalty_per_teu_h": 43.22,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 14,
+          "origin": "Hefei",
+          "destination": "Rotterdam",
+          "quantity": 139.2,
+          "ET": 28.0,
+          "LT": 484.0,
+          "penalty_per_teu_h": 92.33,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 15,
+          "origin": "Lianyungang",
+          "destination": "Hamburg",
+          "quantity": 131.88,
+          "ET": 140.0,
+          "LT": 608.0,
+          "penalty_per_teu_h": 66.06,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 16,
+          "origin": "Nanjing",
+          "destination": "Nuremberg",
+          "quantity": 138.86,
+          "ET": 0.0,
+          "LT": 403.0,
+          "penalty_per_teu_h": 68.88888888888889,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 17,
+          "origin": "Wuhan",
+          "destination": "Warsaw",
+          "quantity": 136.74,
+          "ET": 28.0,
+          "LT": 493.0,
+          "penalty_per_teu_h": 93.03,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 18,
+          "origin": "Tianjin",
+          "destination": "Munich",
+          "quantity": 123.34,
+          "ET": 126.0,
+          "LT": 594.0,
+          "penalty_per_teu_h": 53.33333333333333,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 19,
+          "origin": "Hefei",
+          "destination": "Prague",
+          "quantity": 142.32,
+          "ET": 28.0,
+          "LT": 475.0,
+          "penalty_per_teu_h": 64.64,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 20,
+          "origin": "Zhengzhou",
+          "destination": "Prague",
+          "quantity": 135.22,
+          "ET": 168.0,
+          "LT": 632.0,
+          "penalty_per_teu_h": 96.29,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 21,
+          "origin": "Zhengzhou",
+          "destination": "Duisburg",
+          "quantity": 124.52,
+          "ET": 70.0,
+          "LT": 567.0,
+          "penalty_per_teu_h": 94.39,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 22,
+          "origin": "Zhengzhou",
+          "destination": "Lodz",
+          "quantity": 107.2,
+          "ET": 70.0,
+          "LT": 471.0,
+          "penalty_per_teu_h": 66.81,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 23,
+          "origin": "Xi'an",
+          "destination": "Duisburg",
+          "quantity": 89.22,
+          "ET": 98.0,
+          "LT": 511.0,
+          "penalty_per_teu_h": 84.44444444444444,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 24,
+          "origin": "Ningbo",
+          "destination": "Budapest",
+          "quantity": 123.14,
+          "ET": 112.0,
+          "LT": 615.0,
+          "penalty_per_teu_h": 66.81,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 25,
+          "origin": "Nanjing",
+          "destination": "Budapest",
+          "quantity": 101.58,
+          "ET": 98.0,
+          "LT": 470.0,
+          "penalty_per_teu_h": 43.22,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 26,
+          "origin": "Yiwu",
+          "destination": "Prague",
+          "quantity": 133.02,
+          "ET": 56.0,
+          "LT": 459.0,
+          "penalty_per_teu_h": 85.34,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 27,
+          "origin": "Nanjing",
+          "destination": "Duisburg",
+          "quantity": 99.5,
+          "ET": 70.0,
+          "LT": 483.0,
+          "penalty_per_teu_h": 76.66666666666666,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 28,
+          "origin": "Shanghai",
+          "destination": "Duisburg",
+          "quantity": 98.0,
+          "ET": 98.0,
+          "LT": 556.0,
+          "penalty_per_teu_h": 81.1,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 29,
+          "origin": "Ningbo",
+          "destination": "Vienna",
+          "quantity": 127.5,
+          "ET": 126.0,
+          "LT": 623.0,
+          "penalty_per_teu_h": 68.88888888888889,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 30,
+          "origin": "Zhengzhou",
+          "destination": "Prague",
+          "quantity": 90.14,
+          "ET": 28.0,
+          "LT": 430.0,
+          "penalty_per_teu_h": 64.64,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 31,
+          "origin": "Xi'an",
+          "destination": "Vienna",
+          "quantity": 93.3,
+          "ET": 56.0,
+          "LT": 493.0,
+          "penalty_per_teu_h": 45.95,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 32,
+          "origin": "Hefei",
+          "destination": "Rotterdam",
+          "quantity": 92.12,
+          "ET": 126.0,
+          "LT": 534.0,
+          "penalty_per_teu_h": 30.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 33,
+          "origin": "Ningbo",
+          "destination": "Duisburg",
+          "quantity": 100.2,
+          "ET": 112.0,
+          "LT": 520.0,
+          "penalty_per_teu_h": 62.71,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 34,
+          "origin": "Nanjing",
+          "destination": "Budapest",
+          "quantity": 107.58,
+          "ET": 168.0,
+          "LT": 564.0,
+          "penalty_per_teu_h": 85.82,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 35,
+          "origin": "Shanghai",
+          "destination": "Munich",
+          "quantity": 133.28,
+          "ET": 0.0,
+          "LT": 456.0,
+          "penalty_per_teu_h": 66.06,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 36,
+          "origin": "Lianyungang",
+          "destination": "Prague",
+          "quantity": 110.96,
+          "ET": 42.0,
+          "LT": 460.0,
+          "penalty_per_teu_h": 92.22222222222223,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 37,
+          "origin": "Yiwu",
+          "destination": "Nuremberg",
+          "quantity": 120.0,
+          "ET": 84.0,
+          "LT": 500.0,
+          "penalty_per_teu_h": 85.34,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 38,
+          "origin": "Chongqing",
+          "destination": "Prague",
+          "quantity": 101.62,
+          "ET": 168.0,
+          "LT": 682.0,
+          "penalty_per_teu_h": 99.28,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 39,
+          "origin": "Tianjin",
+          "destination": "Munich",
+          "quantity": 103.26,
+          "ET": 112.0,
+          "LT": 625.0,
+          "penalty_per_teu_h": 76.66666666666666,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 40,
+          "origin": "Hefei",
+          "destination": "Prague",
+          "quantity": 88.26,
+          "ET": 98.0,
+          "LT": 545.0,
+          "penalty_per_teu_h": 43.22,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 41,
+          "origin": "Chongqing",
+          "destination": "Lodz",
+          "quantity": 129.04,
+          "ET": 42.0,
+          "LT": 462.0,
+          "penalty_per_teu_h": 53.33333333333333,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 42,
+          "origin": "Nanjing",
+          "destination": "Berlin",
+          "quantity": 148.48,
+          "ET": 56.0,
+          "LT": 469.0,
+          "penalty_per_teu_h": 43.68,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 43,
+          "origin": "Lianyungang",
+          "destination": "Munich",
+          "quantity": 121.68,
+          "ET": 56.0,
+          "LT": 476.0,
+          "penalty_per_teu_h": 81.1,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 44,
+          "origin": "Wuhan",
+          "destination": "Budapest",
+          "quantity": 149.8,
+          "ET": 70.0,
+          "LT": 486.0,
+          "penalty_per_teu_h": 92.22222222222223,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 45,
+          "origin": "Suzhou",
+          "destination": "Munich",
+          "quantity": 109.62,
+          "ET": 56.0,
+          "LT": 424.0,
+          "penalty_per_teu_h": 65.0,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 46,
+          "origin": "Qingdao",
+          "destination": "Duisburg",
+          "quantity": 127.56,
+          "ET": 168.0,
+          "LT": 564.0,
+          "penalty_per_teu_h": 85.34,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 47,
+          "origin": "Chengdu",
+          "destination": "Rotterdam",
+          "quantity": 102.78,
+          "ET": 70.0,
+          "LT": 406.0,
+          "penalty_per_teu_h": 73.51,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 48,
+          "origin": "Suzhou",
+          "destination": "Budapest",
+          "quantity": 101.6,
+          "ET": 56.0,
+          "LT": 452.0,
+          "penalty_per_teu_h": 84.44444444444444,
+          "max_late_h": null
+        },
+        {
+          "batch_id": 49,
+          "origin": "Tianjin",
+          "destination": "Rotterdam",
+          "quantity": 99.06,
+          "ET": 154.0,
+          "LT": 574.0,
+          "penalty_per_teu_h": 70.4,
+          "max_late_h": null
+        }
+      ],
+      "instance_digest": "fe19efe3c22a8582d2dfdc3dee1fb5307e9fa6682b2df8c249d1acee9e88a970"
+    },
+    "seed": 993003
+  },
+  "plan": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/PLAN.json",
+  "tasks": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/TASKS.json",
+  "original_config": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/a80_80_80/joint-confirm-S10-002/993003/attempt_1796738785650002050/search/configuration.json",
+  "worker": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/code/expanda/s10_frozen_extension_v1/worker.py",
+  "controller": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/code/expanda/component_joint_b5000_v1/search_b5000.py",
+  "episode": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/code/expanda/formal_icm_s0_v1/src/support/transformer_ppo/episode.py",
+  "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_CCP/attempt/final_feasible_nondominated.json",
+  "configuration": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-002_993003/Enhanced_CCP/attempt/configuration.json",
+  "budget": 5000,
+  "evaluations": 4999,
+  "selection": {
+    "I": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "C": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    },
+    "M": {
+      "calls": 0,
+      "fallbacks": 0,
+      "switches": 0,
+      "unsupported": 0
+    }
+  },
+  "gates": {},
+  "optimisation_seconds": 64.03051670396235,
+  "episode_wall_seconds": 64.03518927609548
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "One union per S10 instance: all 28 formulations/seeds; optimisation bounds and independent mean/P80/P95 points on saved 1000/5000 samples; never change model feature normalisation",
+  "instances": {
+    "joint-confirm-S10-001": {
+      "minimum": [
+        17184900.13229946,
+        15496578606.297165,
+        493.1488095238095
+      ],
+      "maximum": [
+        20895783.688240826,
+        26327575143.926342,
+        969.1952221293151
+      ],
+      "reference": [
+        1.1,
+        1.1,
+        1.1
+      ],
+      "divisor": 1.331
+    },
+    "joint-confirm-S10-002": {
+      "minimum": [
+        17263460.760246642,
+        15913745092.979244,
+        544.6473767266141
+      ],
+      "maximum": [
+        21267603.83220062,
+        25644605710.629414,
+        987.7585775724701
+      ],
+      "reference": [
+        1.1,
+        1.1,
+        1.1
+      ],
+      "divisor": 1.331
+    }
+  }
+}

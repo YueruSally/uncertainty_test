@@ -1,0 +1,72 @@
+{
+  "EV": {
+    "100": {
+      "hv": 0.570038127890204,
+      "points": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993002/archive/EV_P80_100.csv",
+      "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/EV/joint-confirm-S10-001/993002/attempt_1796768862190249319/search/final_feasible_nondominated.json",
+      "bounds": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/HV_BOUNDS.json",
+      "bounds_key": "joint-confirm-S10-001",
+      "scenario_json": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/inputs/joint-confirm-S10-001/optimization_100.json",
+      "samples": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/inputs/joint-confirm-S10-001/optimization_100.npz",
+      "digest": "a3823b3aadc0d0f2e8f4ce2ef9fdb27c655155cf657dad9a45ebcc347d65cf6f",
+      "instance": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/instance.json",
+      "config": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/config.json",
+      "workbook": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/s10_network.xlsx",
+      "evaluation_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/frozen_evaluation.py",
+      "hv_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/confidence.py"
+    },
+    "1000": {
+      "hv": 0.5851678867854442,
+      "points": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993002/archive/EV_P80_1000.csv",
+      "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/EV/joint-confirm-S10-001/993002/attempt_1796768862190249319/search/final_feasible_nondominated.json",
+      "bounds": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/HV_BOUNDS.json",
+      "bounds_key": "joint-confirm-S10-001",
+      "scenario_json": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/scenarios/joint-confirm-S10-001_1000.json",
+      "samples": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/scenarios/joint-confirm-S10-001_1000.npz",
+      "digest": "60835be77360705306b834d7f67ef42ad8f0dad0d99c7db7b761cf1856dc74f2",
+      "instance": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/instance.json",
+      "config": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/config.json",
+      "workbook": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/s10_network.xlsx",
+      "evaluation_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/frozen_evaluation.py",
+      "hv_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/confidence.py",
+      "table15_hv": 0.5851678867854442,
+      "table15_csv": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/OOS_PER_RUN_HV.csv",
+      "table15_source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/EV/joint-confirm-S10-001/993002/attempt_1796768862190249319/evaluation_1000/EVALUATION.json"
+    }
+  },
+  "a80_80_80": {
+    "100": {
+      "hv": 0.5255304422950001,
+      "points": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993002/archive/a80_80_80_P80_100.csv",
+      "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/a80_80_80/joint-confirm-S10-001/993002/attempt_1796738012919507575/search/final_feasible_nondominated.json",
+      "bounds": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/HV_BOUNDS.json",
+      "bounds_key": "joint-confirm-S10-001",
+      "scenario_json": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/inputs/joint-confirm-S10-001/optimization_100.json",
+      "samples": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/inputs/joint-confirm-S10-001/optimization_100.npz",
+      "digest": "a3823b3aadc0d0f2e8f4ce2ef9fdb27c655155cf657dad9a45ebcc347d65cf6f",
+      "instance": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/instance.json",
+      "config": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/config.json",
+      "workbook": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/s10_network.xlsx",
+      "evaluation_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/frozen_evaluation.py",
+      "hv_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/confidence.py"
+    },
+    "1000": {
+      "hv": 0.5338459520857984,
+      "points": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993002/archive/a80_80_80_P80_1000.csv",
+      "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/a80_80_80/joint-confirm-S10-001/993002/attempt_1796738012919507575/search/final_feasible_nondominated.json",
+      "bounds": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/HV_BOUNDS.json",
+      "bounds_key": "joint-confirm-S10-001",
+      "scenario_json": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/scenarios/joint-confirm-S10-001_1000.json",
+      "samples": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/scenarios/joint-confirm-S10-001_1000.npz",
+      "digest": "60835be77360705306b834d7f67ef42ad8f0dad0d99c7db7b761cf1856dc74f2",
+      "instance": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/instance.json",
+      "config": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/instances/joint-confirm-S10-001/config.json",
+      "workbook": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/evaluation/s10_network.xlsx",
+      "evaluation_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/frozen_evaluation.py",
+      "hv_code": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/code/confidence.py",
+      "table15_hv": 0.5338459520857984,
+      "table15_csv": "/home/lunet/cokt2/freight_repair_f3b86f65/stage/freight_reproduction/data/s10/OOS_PER_RUN_HV.csv",
+      "table15_source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/a80_80_80/joint-confirm-S10-001/993002/attempt_1796738012919507575/evaluation_1000/EVALUATION.json"
+    }
+  }
+}
