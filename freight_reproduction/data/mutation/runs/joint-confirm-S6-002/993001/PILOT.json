@@ -2,7 +2,7 @@
   "first_M_generation": 10,
   "name": "joint-confirm-S6-002",
   "seed": 993001,
-  "record_sha256": "7ed4a7722869e92454b18e8cdadd521d8f9cdd19b71a32de5b3e5fe92c7704de",
+  "record_sha256": "cc7a6f80d3bcdf18d12ad01c6b6d82c6515a37d06ac31690c3c6461387845ade",
   "front_sha256": "2889910fcc956b48ac1e0b7442235c2d49312b93c516bdf070fe593d36b89e7c",
   "model_sha256": "2b3e17dd33f8e80977c2399c75815684f2be10bb46485f965a1ebcc898f8f874"
 }

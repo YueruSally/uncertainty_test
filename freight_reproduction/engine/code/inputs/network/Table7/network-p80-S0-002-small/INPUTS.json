@@ -223,8 +223,8 @@
         "max_late_h": null
       }
     ],
-    "workbook": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/inputs/networks/small.xlsx",
-    "input_folder": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/inputs/network-p80-S0-002/small",
+    "workbook": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/inputs/networks/small.xlsx",
+    "input_folder": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/inputs/network-p80-S0-002/small",
     "path_library_sha256": "b6738c8d69ae54912631f0bdd2ae2513cc04c1f60a6d15793a3f643919436d87",
     "scenarios_sha256": "6110a9cbd2d328ae553b5feb9730d42b06203d7934bf2d12b2875229e9476068",
     "scenario_metadata_sha256": "dc04f42e38f7b540e7d9c09482c0facadcff2b0def6282ff703b7a319612a3db",
@@ -400,8 +400,8 @@
       "search_seconds": 26.69391653605271,
       "actual_search_evaluations": 5000,
       "final_solutions": 72,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/BASE/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/BASE/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/BASE/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/BASE/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -416,8 +416,8 @@
       "search_seconds": 102.03976977802813,
       "actual_search_evaluations": 4999,
       "final_solutions": 108,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993001/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
       "source_model_bundle_sha256": "f84bf351a90d06da5e02f03c5122fb690a141cdb1bfcc7091a72cd0eb19a5fb5",
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -432,8 +432,8 @@
       "search_seconds": 26.85394504503347,
       "actual_search_evaluations": 5000,
       "final_solutions": 37,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/BASE/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/BASE/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/BASE/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/BASE/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -448,8 +448,8 @@
       "search_seconds": 97.23177386901807,
       "actual_search_evaluations": 4999,
       "final_solutions": 114,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993002/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
       "source_model_bundle_sha256": "f84bf351a90d06da5e02f03c5122fb690a141cdb1bfcc7091a72cd0eb19a5fb5",
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -464,8 +464,8 @@
       "search_seconds": 26.621800614055246,
       "actual_search_evaluations": 5000,
       "final_solutions": 83,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/BASE/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/BASE/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/BASE/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/BASE/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -480,8 +480,8 @@
       "search_seconds": 101.25040057697333,
       "actual_search_evaluations": 4999,
       "final_solutions": 157,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/ICM_SHARED_SUPERVISED/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_alpha08_network_scale_s0_s7_s10_v1/runs/network-p80-S0-002-small/seed_993003/ICM_SHARED_SUPERVISED/RUN_COMPLETE.json",
       "source_model_bundle_sha256": "f84bf351a90d06da5e02f03c5122fb690a141cdb1bfcc7091a72cd0eb19a5fb5",
       "source_commit": "b181c85907b1cc9833ff5776a083f8695c6fbf88"
     },
@@ -496,8 +496,8 @@
       "search_seconds": 46.275303508969955,
       "actual_search_evaluations": 5000,
       "final_solutions": 28,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993001/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993001/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993001/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993001/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "86918afbef882a77e23c30a3581371ad4d7bd4cc"
     },
@@ -512,8 +512,8 @@
       "search_seconds": 46.51105410698801,
       "actual_search_evaluations": 5000,
       "final_solutions": 39,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993002/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993002/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993002/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993002/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "86918afbef882a77e23c30a3581371ad4d7bd4cc"
     },
@@ -528,8 +528,8 @@
       "search_seconds": 46.352376141934656,
       "actual_search_evaluations": 5000,
       "final_solutions": 13,
-      "source_front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993003/final_feasible_nondominated.json",
-      "source_run": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993003/RUN_COMPLETE.json",
+      "source_front": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993003/final_feasible_nondominated.json",
+      "source_run": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_network_scale_p80_v1/searches/network-p80-S0-002-small/seed_993003/RUN_COMPLETE.json",
       "source_model_bundle_sha256": null,
       "source_commit": "86918afbef882a77e23c30a3581371ad4d7bd4cc"
     }

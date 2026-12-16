@@ -17,8 +17,8 @@
   "C_replacement_pct": "",
   "search_seconds": 55.6370009300299,
   "episode_wall_seconds": 55.64226477500051,
-  "search_source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/search.json",
-  "HV_source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/score.json",
-  "baseline_source": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/archive/score.json",
+  "search_source": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/search.json",
+  "HV_source": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/Enhanced_EV/score.json",
+  "baseline_source": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_resume_V3SxHK/joint-confirm-S10-001_993002/archive/score.json",
   "Enhanced_EV_source": ""
 }

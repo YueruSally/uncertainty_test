@@ -1,7 +1,7 @@
 {
   "python": "3.10.9",
   "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
-  "hostname": "lnx-grid-41.lunet.lboro.ac.uk",
+  "hostname": "<server>",
   "packages": {
     "numpy": "1.23.5",
     "scipy": "1.10.0",

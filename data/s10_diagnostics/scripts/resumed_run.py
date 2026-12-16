@@ -11,7 +11,7 @@ import textwrap
 import time
 
 D = Path(__file__).resolve().parent
-E = Path('/home/lunet/cokt2/uncertainty-learning-components/expanda')
+E = Path('<server>/uncertainty-learning-components/expanda')
 S = E / 'results/s10_confidence_ev_20261208T134640Z_15729'
 T = S / 'code/expanda/s10_frozen_extension_v1'
 P = E.parents[1] / 'freight_repair_f3b86f65/stage/freight_reproduction'

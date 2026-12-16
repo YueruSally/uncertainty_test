@@ -19,9 +19,9 @@
     "M.disabled": false,
     "M.threshold_scaled": 0.02
   },
-  "bounds": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha08_v1/results_20261128T112622961404Z/INSTANCE_BOUNDS.json",
+  "bounds": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha08_v1/results_20261128T112622961404Z/INSTANCE_BOUNDS.json",
   "bounds_sha256": "579a9f5dfeeb64f062f85e87633c6035d86ef21823dfa5b7baf653dc33814778",
-  "archived_hv": "/home/lunet/cokt2/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha08_v1/results_20261128T112622961404Z/PER_RUN_HV.csv",
+  "archived_hv": "<server>/uncertainty-learning-components/expanda/transformer_ppo_runs/diagnostics/ccp_standard_nsga2_alpha08_v1/results_20261128T112622961404Z/PER_RUN_HV.csv",
   "archived_hv_sha256": "5ea41c7444f2b40c5318d145d7e3fea926c87c78798dfca58ac948632bdbb89b",
   "rule": {
     "P80_order_statistic": 800,

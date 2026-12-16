@@ -516,7 +516,7 @@
       "definition": "Only the final feasible nondominated decision front is used for reporting"
     }
   ],
-  "hostname": "lnx-grid-41.lunet.lboro.ac.uk",
+  "hostname": "<server>",
   "worker_wall_seconds": 88.89845229301136,
   "environment": {
     "python": "3.10.9",

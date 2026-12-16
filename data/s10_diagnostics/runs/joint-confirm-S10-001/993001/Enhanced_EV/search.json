@@ -4,10 +4,10 @@
   "arm": "Enhanced_EV",
   "budget": 5000,
   "evaluations": 5000,
-  "front": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/final_feasible_nondominated.json",
-  "configuration": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/configuration.json",
-  "original_config": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/EV/joint-confirm-S10-001/993001/attempt_1796768862190249691/search/configuration.json",
-  "engine_receipt": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/COMPLETE.json",
+  "front": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/final_feasible_nondominated.json",
+  "configuration": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/configuration.json",
+  "original_config": "<server>/uncertainty-learning-components/expanda/results/s10_confidence_ev_20261208T134640Z_15729/tasks/EV/joint-confirm-S10-001/993001/attempt_1796768862190249691/search/configuration.json",
+  "engine_receipt": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/attempt/COMPLETE.json",
   "selection": {
     "I": {
       "calls": 0,
@@ -31,6 +31,6 @@
   "gates": {},
   "optimisation_seconds": 57.652784327976406,
   "episode_wall_seconds": null,
-  "original_driver": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/run.py",
-  "original_log": "/home/lunet/cokt2/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/search.log"
+  "original_driver": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/run.py",
+  "original_log": "<server>/uncertainty-learning-components/expanda/results/s10_diagnostic_uAfmio/joint-confirm-S10-001_993001/Enhanced_EV/search.log"
 }

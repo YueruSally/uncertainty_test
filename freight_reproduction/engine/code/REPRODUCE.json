@@ -572,7 +572,7 @@
       "task_timeout_seconds": 14400,
       "invocation_seconds": 172800,
       "max_stalled_generations": 20,
-      "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+      "source_catalog_default": "<server>/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
       "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
       "ppo": {
         "protocol": "alpha08-single-ppo-all9-v1",
@@ -736,7 +736,7 @@
       "task_timeout_seconds": 14400,
       "invocation_seconds": 172800,
       "max_stalled_generations": 20,
-      "source_catalog_default": "/home/lunet/cokt2/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
+      "source_catalog_default": "<server>/uncertainty-transformer-ppo/expanda/transformer_ppo_runs/instances/catalog.json",
       "source_catalog_digest": "9d4f557c7f61919c88a21df42dc6a2b56b36bcfdb812f8f45a81f9c8bf752087",
       "ppo": {
         "protocol": "alpha08-single-ppo-all9-v1",
